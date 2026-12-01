@@ -247,7 +247,7 @@ const CATS=[
  {id:"disaster",name:"災害・気象"},
  {id:"crime",name:"犯罪"},
  {id:"intl",name:"国際犯罪"},
- {id:"sports",name:"スポーツ"}];
+ {id:"sports",name:"スポーツ・文化"}];
 const NAME=Object.fromEntries(CATS.map(c=>[c.id,c.name]));
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
