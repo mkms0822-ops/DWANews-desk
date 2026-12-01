@@ -367,7 +367,7 @@ const card=a=>`<article class="card">${srcCard(a)}
  <div class="acts"><a class="more" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(a.source)}）</a>${shareBtn(a)}</div></article>`;
 
 
-const BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
+const BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
 const tm=d=>{const m=String(d||"").match(/T(\d{2}):(\d{2})/);const n=String(d||"").match(/-(\d{2})-(\d{2})/);return (n?`${+n[1]}/${+n[2]} `:"")+(m?`${m[1]}:${m[2]}`:"")};
 const brItems=BR.map(b=>`<li><a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer"><time>${esc(tm(b.date))}</time>${esc(b.text)}</a></li>`).join("");
 const tr=document.getElementById("tr");
