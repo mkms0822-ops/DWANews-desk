@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2245">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DWAニュースデスク">
+<script>try{var r=document.documentElement,t=localStorage.getItem("dwa-theme"),z=localStorage.getItem("dwa-fs");if(t==="light"||t==="dark")r.dataset.theme=t;if(z==="s"||z==="l")r.dataset.fs=z}catch(e){}</script>
+
 <title>DWAニュースデスク</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,6 +114,50 @@ a{color:inherit}
 .links ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);text-decoration:none;font-weight:700;font-size:15px}
 .links a:hover{border-color:var(--disaster)}
+/* 共有 */
+.acts{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:auto}
+.lead .acts{margin-top:6px}
+.arcl .acts{justify-content:flex-start;margin-top:6px}
+.shr{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.shr:hover,.shr[aria-expanded=true]{border-color:var(--focus);color:var(--focus)}
+.shr svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2}
+.shr svg circle{fill:currentColor;stroke:none}
+.shp{position:absolute;z-index:60;width:min(300px,calc(100vw - 16px));background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:2px}
+.shp[hidden]{display:none}
+.shp .shh{margin:2px 6px 6px;font-size:13px;color:var(--mut);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.shp a,.shp button{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;font:inherit;font-size:15px;font-weight:700;text-decoration:none;color:var(--ink);background:none;border:0;text-align:left;cursor:pointer}
+.shp a:hover,.shp button:hover,.shp a:focus-visible,.shp button:focus-visible{background:var(--sur)}
+.shp .shm{margin:4px 8px 2px;font-size:13px;color:var(--focus);min-height:1em}
+.shp textarea{font:inherit;font-size:14px;width:100%;min-height:80px;margin-top:4px}
+/* サイト設定 */
+.mtabs{flex-wrap:wrap}.mtabs button{font-size:14px;padding:0 6px;min-width:0}
+:root[data-fs=s] #main,:root[data-fs=s] footer{zoom:.9}
+:root[data-fs=l] #main,:root[data-fs=l] footer{zoom:1.18}
+.st h3{margin-top:14px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 6px}
+.seg label{flex:1 1 0;min-width:72px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:44px;border:2px solid var(--line);border-radius:10px;font-weight:700;cursor:pointer;background:var(--bg)}
+.seg input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+.sbtn{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:0 14px;margin:0 0 6px;font:inherit;font-size:16px;font-weight:700;border-radius:10px;border:2px solid var(--line);background:var(--sur);color:var(--ink);cursor:pointer;text-align:left}
+.sbtn:hover{border-color:var(--focus)}
+.sbtn svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.snote{font-size:14px;color:var(--mut);margin:0 0 12px;line-height:1.6}
+.snote:empty{display:none}
+@media print{
+ :root{color-scheme:light}
+ body{background:#fff;color:#000;font-size:11pt}
+ .bar,.tick,.mkt,.tvw,#ov,#shp,.shr,.ahint,.arch,footer .fl,.dwal,.src .th{display:none!important}
+ .mast{background:none}.bn{max-width:none}
+ #main,footer{zoom:1!important}
+ .top{grid-template-columns:1fr}
+ .card,.lead,.arcl li{break-inside:avoid}
+ .grid{grid-template-columns:1fr 1fr}
+ .src{min-height:0;padding:6px 10px}
+ a.more::after{content:" " attr(href);font-weight:400;font-size:9pt;word-break:break-all;color:#333}
+ .sec{break-before:auto}
+}
 /* カード共通 */
 .tag{display:inline-block;color:#fff;background:var(--c);font-weight:700;font-size:13px;padding:2px 10px;border-radius:4px;line-height:1.6}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;color:var(--mut);font-size:14px}
@@ -193,6 +245,7 @@ footer p{margin:0 0 6px;max-width:70em}
    <button type="button" role="tab" data-p="tools" aria-selected="true">ツール一覧</button>
    <button type="button" role="tab" data-p="privacy" aria-selected="false">プライバシー</button>
    <button type="button" role="tab" data-p="contact" aria-selected="false">お問い合わせ</button>
+   <button type="button" role="tab" data-p="settings" aria-selected="false">サイト設定</button>
   </div>
   <section data-panel="tools" id="tools"></section>
   <section data-panel="privacy" class="pp" hidden>
@@ -214,6 +267,28 @@ footer p{margin:0 0 6px;max-width:70em}
    <h4>5. 改定</h4>
    <p>本ポリシーは必要に応じて改定し、本ページでお知らせします。</p>
    <p style="color:var(--mut)">制定日：2026年12月1日<br>運営：DWA防災情報センター</p>
+  </section>
+  <section data-panel="settings" class="st pp" hidden>
+   <h3>文字の大きさ</h3>
+   <div class="seg" role="radiogroup" aria-label="文字の大きさ">
+    <label><input type="radio" name="fs" value="s"><span>小</span></label>
+    <label><input type="radio" name="fs" value="m"><span>中</span></label>
+    <label><input type="radio" name="fs" value="l"><span>大</span></label>
+   </div>
+   <h3>表示モード</h3>
+   <div class="seg" role="radiogroup" aria-label="表示モード">
+    <label><input type="radio" name="th" value="auto"><span>自動</span></label>
+    <label><input type="radio" name="th" value="light"><span>ライト</span></label>
+    <label><input type="radio" name="th" value="dark"><span>ダーク</span></label>
+   </div>
+   <p class="snote">「自動」はお使いの端末の設定（昼・夜）に合わせます。選んだ設定はこの端末に保存されます。</p>
+   <h3>アプリ・印刷・共有</h3>
+   <button type="button" class="sbtn" id="sInst"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>アプリとしてインストール</span></button>
+   <p class="snote" id="sInstN" aria-live="polite"></p>
+   <button type="button" class="sbtn" id="sPrint"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2M8 14h8v7H8z"/></svg><span>このページを印刷</span></button>
+   <p class="snote" id="sPrintN" aria-live="polite"></p>
+   <button type="button" class="sbtn" id="sCopy"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><span>このサイトのリンクをコピー</span></button>
+   <p class="snote" id="sCopyN" aria-live="polite"></p>
   </section>
   <section data-panel="contact" class="ct" hidden>
    <h3 style="margin-top:12px">お問い合わせ先</h3>
@@ -285,10 +360,11 @@ const cvar=c=>`--c:var(--${CATS.some(x=>x.id===c)?c:"politics"})`;
 const srcCard=a=>`<a class="src" style="${cvar(a.cat)}" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(a.source)}の元記事を開く">
  <span class="tx"><span class="who">出典 ・ ${esc(host(a.url))}</span><strong>${esc(a.source)}</strong>
  <span class="go"><span>${esc(NAME[a.cat]||"")}</span><span>元記事を読む ↗</span></span></span>${IMG[a.cat]?`<img class="th" src="${IMG[a.cat]}" alt="" loading="lazy" decoding="async">`:""}</a>`;
+const shareBtn=a=>`<button type="button" class="shr" data-u="${esc(safeUrl(a.url))}" data-t="${esc(a.title)}" data-s="${esc(a.source)}" aria-haspopup="menu" aria-label="「${esc(a.title)}」を共有"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>共有</button>`;
 const card=a=>`<article class="card">${srcCard(a)}
  <div class="meta"><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat]||"")}</span><time>${fmt(a.date)}</time></div>
  <h3>${hl(a.title)}</h3><p>${hl(a.summary)}</p>
- <a class="more" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(a.source)}）</a></article>`;
+ <div class="acts"><a class="more" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(a.source)}）</a>${shareBtn(a)}</div></article>`;
 
 
 const BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
@@ -324,7 +400,7 @@ function render(){
   html+=`<section class="top"><article class="lead">${srcCard(lead)}
    <div class="meta" style="margin-top:14px"><span class="tag" style="${cvar(lead.cat)}">${esc(NAME[lead.cat])}</span><time>${fmt(lead.date)}</time></div>
    <h2>${esc(lead.title)}</h2><p>${esc(lead.summary)}</p>
-   <a class="more" style="font-weight:700;color:var(--focus)" href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(lead.source)}）</a></article>
+   <div class="acts"><a class="more" style="font-weight:700;color:var(--focus)" href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(lead.source)}）</a>${shareBtn(lead)}</div></article>
    <aside class="heads"><h3>各分野の主なニュース</h3><ol>${heads.map(a=>`<li><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat])}</span> <time style="color:var(--mut);font-size:14px">${fmt(a.date)}</time><a href="#${esc(a.cat)}">${esc(a.title)}</a></li>`).join("")}</ol><div class="dwal"><h3>DWA防災情報センター 公式リンク</h3><ul><li><a href="https://www.youtube.com/@DWAbousai0111" target="_blank" rel="noopener noreferrer"><small>YouTube</small>DWA防災情報センター公式YouTubeチャンネル ↗</a></li><li><a href="https://lin.ee/w7P7hzG" target="_blank" rel="noopener noreferrer"><small>LINE</small>DWA防災情報センター公式LINE ↗</a></li><li><a href="https://www.instagram.com/bousai0111.info/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>DWA防災情報センター Instagram ↗</a></li><li><a href="https://note.com/disaster_warning" target="_blank" rel="noopener noreferrer"><small>note</small>DWA防災情報センター note ↗</a></li><li><a href="https://bousai0111.info/quiz.html#goods" target="_blank" rel="noopener noreferrer"><small>防災グッズ</small>防災グッズリンク集（Amazon） ↗</a></li><li><a href="https://mkms0822-ops.github.io/bouhan-goods-amazon-link/" target="_blank" rel="noopener noreferrer"><small>防犯グッズ</small>防犯グッズリンク集（Amazon） ↗</a></li></ul></div></aside></section>`;
   html+=CATS.slice(1).map(x=>{const l=arts.filter(a=>a.cat===x.id&&a!==lead);return l.length?`<section class="sec" id="s-${x.id}" style="${cvar(x.id)}"><h2>${x.name}<span>${l.length}件</span></h2>${x.id==="disaster"?linksBox():""}<div class="grid">${l.map(card).join("")}</div></section>`:""}).join("");
  }else{
@@ -338,7 +414,7 @@ const AF={cat:"all",from:"",to:"",n:60};
 const day=d=>String(d||"").slice(0,10);
 const wk=d=>{const m=day(d).match(/^(\d{4})-(\d{2})-(\d{2})$/);return m?"日月火水木金土"[new Date(+m[1],+m[2]-1,+m[3]).getDay()]:""};
 const arcItem=a=>`<li><div class="meta"><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat]||"")}</span><time>${fmt(a.date)}</time><span>${esc(a.source)}</span></div>
- <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${hl(a.title)} ↗</a></h3>${a.summary?`<p>${hl(a.summary)}</p>`:""}</li>`;
+ <h3><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${hl(a.title)} ↗</a></h3>${a.summary?`<p>${hl(a.summary)}</p>`:""}<div class="acts">${shareBtn(a)}</div></li>`;
 function renderArchive(main){
  if(AST!==2){main.innerHTML=`<section class="sec" style="--c:var(--ink)"><h2>アーカイブ<span>${arcCount()}件を保存</span></h2><p class="empty" aria-live="polite">アーカイブを読み込んでいます…（${ALD}/${(AIX.months||[]).length}か月分）</p></section>`;return}
  const L=AR.filter(a=>(AF.cat==="all"||a.cat===AF.cat)&&(!AF.from||day(a.date)>=AF.from)&&(!AF.to||day(a.date)<=AF.to)&&match(a));
@@ -398,8 +474,8 @@ document.querySelectorAll(".mtabs button").forEach(b=>b.addEventListener("click"
 document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openM(b.dataset.open)));
 
 /* 相場：TradingView ウィジェット（読み込めない環境では記載時点の値を表示） */
-(function(){
- const box=document.getElementById("tvw"),inner=box.querySelector(".tradingview-widget-container");
+function loadTV(){
+ const box=document.getElementById("tvw");if(!box)return;const inner=box.querySelector(".tradingview-widget-container");inner.innerHTML='<div class="tradingview-widget-container__widget"></div>';
  const root=document.documentElement.dataset.theme;
  const dark=root?root==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
  const cfg={symbols:[
@@ -419,8 +495,94 @@ document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",(
  sc.onload=()=>{box.hidden=false;document.getElementById("mkt").style.display="none"};
  sc.onerror=()=>{box.remove()};
  try{inner.appendChild(sc)}catch(e){box.remove()}
-})();
-window.addEventListener("hashchange",()=>{render();window.scrollTo({top:0})});
+}
+loadTV();
+
+/* 記事の共有 */
+const SITE_URL=(/^https?:$/.test(location.protocol)&&!/(^|\.)claude(usercontent)?\.(ai|com)$/.test(location.hostname))?location.origin+location.pathname:"";
+const shp=document.createElement("div");shp.id="shp";shp.className="shp";shp.setAttribute("role","menu");shp.hidden=true;document.body.appendChild(shp);
+let shBtn=null;
+function closeShare(){if(shp.hidden)return;shp.hidden=true;if(shBtn){shBtn.setAttribute("aria-expanded","false");shBtn.focus()}shBtn=null}
+function openShare(b){
+ const u=b.dataset.u,t=b.dataset.t,src=b.dataset.s;
+ const text=`${t}（${src}）`+(SITE_URL?`｜DWAニュースデスク ${SITE_URL}`:"｜DWAニュースデスク");
+ const e=encodeURIComponent;
+ const items=[
+  ["X（旧Twitter）",`https://x.com/intent/post?text=${e(text)}&url=${e(u)}`],
+  ["LINE",`https://social-plugins.line.me/lineit/share?url=${e(u)}&text=${e(text)}`],
+  ["Facebook",`https://www.facebook.com/sharer/sharer.php?u=${e(u)}`],
+  ["はてなブックマーク",`https://b.hatena.ne.jp/entry/panel/?url=${e(u)}`]];
+ shp.innerHTML=`<p class="shh">${esc(t)}</p>`+
+  (navigator.share&&window.top===window?`<button type="button" role="menuitem" data-act="native">スマホ・端末の共有メニュー</button>`:"")+
+  items.map(([n,h])=>`<a role="menuitem" href="${esc(h)}" target="_blank" rel="noopener noreferrer">${esc(n)}で共有</a>`).join("")+
+  `<button type="button" role="menuitem" data-act="copy">リンクをコピー</button><p class="shm" aria-live="polite"></p>`;
+ shp.hidden=false;shBtn=b;b.setAttribute("aria-expanded","true");
+ const r=b.getBoundingClientRect(),W=shp.offsetWidth,H=shp.offsetHeight;
+ let x=r.left+window.scrollX,y=r.bottom+window.scrollY+6;
+ x=Math.max(8+window.scrollX,Math.min(x,window.scrollX+document.documentElement.clientWidth-W-8));
+ if(r.bottom+H+12>window.innerHeight&&r.top>H+12)y=r.top+window.scrollY-H-6;
+ shp.style.left=x+"px";shp.style.top=y+"px";
+ const msg=shp.querySelector(".shm");
+ shp.querySelector('[data-act="copy"]').addEventListener("click",async()=>{
+  const body=`${t}（${src}）\n${u}`+(SITE_URL?`\nDWAニュースデスク ${SITE_URL}`:"");
+  try{await navigator.clipboard.writeText(body);msg.textContent="コピーしました"}
+  catch(err){const ta=document.createElement("textarea");ta.value=body;shp.appendChild(ta);ta.select();
+   try{document.execCommand("copy");msg.textContent="コピーしました"}catch(e2){msg.textContent="コピーできませんでした。下の文字を選んでコピーしてください"; ta.readOnly=true;return}ta.remove()}
+ });
+ const nb=shp.querySelector('[data-act="native"]');
+ if(nb)nb.addEventListener("click",async()=>{try{await navigator.share({title:t,text:`${t}（${src}）`,url:u});closeShare()}catch(err){if(err&&err.name!=="AbortError")msg.textContent="端末の共有メニューを開けませんでした"}});
+ (shp.querySelector('[role="menuitem"]')||shp).focus();
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest&&e.target.closest(".shr");
+ if(b){e.preventDefault();if(shBtn===b){closeShare();return}openShare(b);return}
+ if(!shp.hidden&&!shp.contains(e.target))closeShare();
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeShare()});
+window.addEventListener("resize",closeShare);
+
+/* サイト設定 */
+const IS_CLAUDE=!/^https?:$/.test(location.protocol)||/(^|\.)claude(usercontent)?\.(ai|com)$/.test(location.hostname);
+const ART_URL="https://claude.ai/artifact/HRANKL9bx2B16asiFfqQTc";
+const LS={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const R=document.documentElement;
+function applyFs(v){if(v==="s"||v==="l")R.dataset.fs=v;else delete R.dataset.fs}
+function applyTh(v){const prev=R.dataset.theme||"auto";if(v==="light"||v==="dark")R.dataset.theme=v;else delete R.dataset.theme;
+ const mc=document.querySelector('meta[name="theme-color"]');if(mc)mc.content="#0f2245";
+ if(prev!==(v||"auto")&&document.getElementById("tvw")&&!document.getElementById("tvw").hidden)loadTV()}
+const fsNow=LS.get("dwa-fs")||"m",thNow=LS.get("dwa-theme")||"auto";
+document.querySelectorAll('input[name="fs"]').forEach(i=>{i.checked=i.value===fsNow;i.addEventListener("change",()=>{applyFs(i.value);LS.set("dwa-fs",i.value)})});
+document.querySelectorAll('input[name="th"]').forEach(i=>{i.checked=i.value===thNow;i.addEventListener("change",()=>{applyTh(i.value);LS.set("dwa-theme",i.value)})});
+/* インストール */
+let instEvt=null;const instN=document.getElementById("sInstN");
+const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+if(!IS_CLAUDE&&"serviceWorker" in navigator){try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}}
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();instEvt=e;instN.textContent="このボタンからホーム画面・パソコンにインストールできます。"});
+window.addEventListener("appinstalled",()=>{instEvt=null;instN.textContent="インストールしました。ホーム画面やアプリ一覧から開けます。"});
+if(standalone())instN.textContent="いまアプリとして開いています（インストール済み）。";
+document.getElementById("sInst").addEventListener("click",async()=>{
+ if(instEvt){instEvt.prompt();try{const r=await instEvt.userChoice;instN.textContent=r.outcome==="accepted"?"インストールしました。":"インストールを取りやめました。"}catch(e){}instEvt=null;return}
+ if(standalone()){instN.textContent="すでにアプリとして開いています。";return}
+ if(IS_CLAUDE){instN.textContent="このページ（claude.ai）ではインストールできません。ご自身のサイトに置いた版で使えます。";return}
+ const ua=navigator.userAgent;
+ if(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))instN.textContent="Safariの共有ボタン（□に↑）から「ホーム画面に追加」を選んでください。";
+ else if(/Android/.test(ua))instN.textContent="ブラウザ右上のメニュー（︙）から「アプリをインストール」または「ホーム画面に追加」を選んでください。";
+ else instN.textContent="アドレスバー右端のインストールのアイコン、またはブラウザのメニューの「アプリをインストール」から追加できます（Chrome・Edge）。";
+});
+/* 印刷 */
+document.getElementById("sPrint").addEventListener("click",()=>{
+ const n=document.getElementById("sPrintN");
+ if(IS_CLAUDE){n.textContent="このページ（claude.ai）では印刷画面を開けません。ご自身のサイトに置いた版で使えます。";return}
+ closeM();setTimeout(()=>{try{window.print()}catch(e){n.textContent="印刷画面を開けませんでした。ブラウザのメニューから印刷してください。"}},150);
+});
+/* リンクコピー */
+document.getElementById("sCopy").addEventListener("click",async()=>{
+ const n=document.getElementById("sCopyN"),u=IS_CLAUDE?ART_URL:location.href.split("#")[0];
+ const txt=`DWAニュースデスク ${u}`;
+ try{await navigator.clipboard.writeText(txt);n.textContent=`コピーしました：${u}`}
+ catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e2){}ta.remove();n.textContent=ok?`コピーしました：${u}`:`コピーできませんでした。次のURLを選んでコピーしてください：${u}`}
+});
+window.addEventListener("hashchange",()=>{closeShare();render();window.scrollTo({top:0})});
 const qi=document.getElementById("q");
 qi.addEventListener("input",()=>{q=qi.value.trim();render()});
 document.getElementById("sf").addEventListener("submit",e=>e.preventDefault());
