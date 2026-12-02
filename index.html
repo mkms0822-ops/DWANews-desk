@@ -283,6 +283,8 @@ footer p{margin:0 0 6px;max-width:70em}
    <p style="color:var(--mut)">制定日：2026年12月1日／改定日：2026年12月2日<br>運営：DWA防災情報センター</p>
   </section>
   <section data-panel="settings" class="st pp" hidden>
+   <h3 id="notify">速報の通知（メール）</h3>
+   <div data-dwa-sub data-trk-area="settings"></div>
    <h3>文字の大きさ</h3>
    <div class="seg" role="radiogroup" aria-label="文字の大きさ">
     <label><input type="radio" name="fs" value="s"><span>小</span></label>
@@ -319,7 +321,7 @@ footer p{margin:0 0 6px;max-width:70em}
 </div>
 <main class="wrap" id="main"><p class="empty">記事を読み込んでいます…</p></main>
 <footer><div class="wrap">
-  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
+  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><a href="#notify" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">🔔 速報の通知を登録</a><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
   <p>記事の要約は Claude が各報道機関の記事をもとに独自にまとめたものです。正確な内容は必ず「元記事を読む」から出典でご確認ください。</p>
   <p>写真は掲載せず、出典カード（色面）から元記事へリンクしています。相場は記載時点の値で、リアルタイムではありません。</p>
   <p>© 2026 DWA防災情報センター</p>
@@ -480,7 +482,8 @@ const TOOLS=[
   ["DWA 犯罪抑止プロジェクト（特設ページ）","project.html","闇バイト・詐欺・住まい・ネットの防犯と相談先"],
   ["記事を投稿する","post.html","Googleアカウントでログインして、地域の取り組みや情報を投稿"],
   ["読者投稿を読む","#posts","編集部が確認して掲載した読者の記事"],
-  ["お問い合わせフォーム","contact.html","記事の修正依頼・掲載や取材のご依頼など"]]},
+  ["お問い合わせフォーム","contact.html","記事の修正依頼・掲載や取材のご依頼など"],
+  ["🔔 速報の通知を登録する","#notify","大きな災害や重大ニュースをメールでお知らせ（サイト設定）"]]},
  {g:"防犯・犯罪",c:"crime",items:[
   ["いまの犯罪リスク",A+"WWmvqb2kfiSrgUR6RsBGQf","最近の犯罪傾向と注意点"],
   ["2026年の事件データから学ぶ 本当に効く防犯対策","https://note.com/disaster_warning/n/nb6ee0293ee8a","事件データをもとにした防犯対策の解説（note）"]]},
@@ -501,10 +504,11 @@ const TOOLS=[
   ["DWA防災情報センター","https://bousai0111.info/","運営団体の公式サイト"],
   ["お問い合わせ","https://bousai0111.info/#section-contact","公式サイトのお問い合わせ窓口"]]}];
 document.getElementById("tools").innerHTML=TOOLS.map(g=>`<h3>${esc(g.g)}</h3><ul class="tl">${g.items.map(t=>{const ext=/^https?:/.test(t[1]);return `<li><a style="${cvar(g.c)}" href="${esc(t[1])}"${ext?' target="_blank" rel="noopener noreferrer"':""}><b>${esc(t[0])}${ext?" ↗":""}</b><small>${esc(t[2])}</small></a></li>`}).join("")}</ul>`).join("");
-document.getElementById("tools").addEventListener("click",e=>{const a=e.target.closest("a");if(a&&a.getAttribute("href").startsWith("#"))closeM()});
+document.getElementById("tools").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href");if(h==="#notify"){e.preventDefault();openNotify();return}if(h.startsWith("#"))closeM()});
 const ov=document.getElementById("ov"),mo=document.getElementById("mo");
 function panel(p){document.querySelectorAll(".mtabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.p===p));document.querySelectorAll("[data-panel]").forEach(x=>x.hidden=x.dataset.panel!==p)}
 function openM(p){panel(p||"tools");ov.hidden=false;document.body.style.overflow="hidden";document.getElementById("mc").focus()}
+function openNotify(){openM("settings");setTimeout(()=>{const i=document.querySelector('[data-panel=settings] .subw input[type=email]');if(i){i.scrollIntoView({block:"center"});i.focus()}},60)}
 function closeM(){ov.hidden=true;document.body.style.overflow="";mo.focus()}
 mo.addEventListener("click",()=>openM("tools"));
 document.getElementById("mc").addEventListener("click",closeM);
@@ -622,12 +626,13 @@ document.getElementById("sCopy").addEventListener("click",async()=>{
  try{await navigator.clipboard.writeText(txt);n.textContent=`コピーしました：${u}`}
  catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e2){}ta.remove();n.textContent=ok?`コピーしました：${u}`:`コピーできませんでした。次のURLを選んでコピーしてください：${u}`}
 });
-window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#privacy"){openM("privacy");return}render();window.scrollTo({top:0})});
+window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#privacy"){openM("privacy");return}if(location.hash==="#notify"){openNotify();return}render();window.scrollTo({top:0})});
 const qi=document.getElementById("q");
 qi.addEventListener("input",()=>{q=qi.value.trim();render()});
 document.getElementById("sf").addEventListener("submit",e=>e.preventDefault());
 render();
 if(location.hash==="#privacy")openM("privacy");
+if(location.hash==="#notify")openNotify();
 }
 </script>
 </body>

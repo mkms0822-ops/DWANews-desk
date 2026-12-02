@@ -29,12 +29,14 @@
   function mountSub(el) {
     const id = "sub" + Math.random().toString(36).slice(2, 7);
     el.classList.add("subw");
-    el.innerHTML = `<b>📩 速報をメールで受け取る</b>
-<p>大きな地震・災害や重大ニュースをメールでお知らせします。登録は無料、配信停止はメールのリンクからいつでもできます。</p>
+    el.innerHTML = `<b>🔔 速報の通知をメールで受け取る</b>
+<p>大きな地震・災害や重大ニュースを、メールでお知らせします（無料）。</p>
+<ol class="subs"><li>メールアドレスを入れて「登録する」を押す</li><li>届いた確認メールのリンクを押すと、登録完了</li></ol>
 <form novalidate><label for="${id}" class="hp">メールアドレス</label>
-<input id="${id}" type="email" name="email" autocomplete="email" inputmode="email" placeholder="メールアドレス" required>
+<input id="${id}" type="email" name="email" autocomplete="email" inputmode="email" placeholder="例：taro@example.com" required>
 <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-<button type="submit">登録する</button></form><p class="msg" aria-live="polite"></p>`;
+<button type="submit">登録する</button></form><p class="msg" aria-live="polite"></p>
+<p class="subn">配信の停止は、届くメールの末尾のリンクからいつでもできます。</p>`;
     const f = el.querySelector("form"), m = el.querySelector(".msg"), b = f.querySelector("button");
     f.addEventListener("submit", async e => {
       e.preventDefault();
@@ -43,7 +45,7 @@
       b.disabled = true; m.className = "msg"; m.textContent = "送信中…";
       try {
         const j = await post({ action: "subscribe", email, website: f.website.value });
-        m.className = "msg ok"; m.textContent = j.message || "確認メールを送信しました。"; f.reset();
+        m.className = "msg ok"; m.textContent = (j.message || "確認メールを送信しました。") + (/確認メール/.test(j.message || "確認メール") ? "（届かない場合は迷惑メールフォルダもご確認ください）" : ""); f.reset();
       } catch (err) { m.className = "msg ng"; m.textContent = err.message; }
       b.disabled = false;
     });
@@ -94,7 +96,7 @@ ${long ? `<p class="pv">${esc(String(p.body).slice(0, 150))}…</p><details><sum
     if (c(".dwal")) return "公式リンク:" + T((el.querySelector("small") || el).textContent);
     if (c(".links")) return "防災リンク:" + T(el.textContent);
     if (c(".pjl")) return "犯罪抑止プロジェクト（トップの案内）";
-    if (c(".subw")) return "速報メール登録";
+    if (c(".subw")) return c(".drw") ? "速報メール登録（サイト設定）" : c(".heads") ? "速報メール登録（トップ）" : "速報メール登録（" + ({ project: "特設ページ" }[PAGE] || "その他") + "）";
     if (c(".heads li")) return "各分野の主なニュース";
     if (c(".mtabs")) return "メニュー切替:" + T(el.textContent);
     if (c(".snav")) return "ナビ:" + T(el.textContent);

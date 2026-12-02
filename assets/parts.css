@@ -26,3 +26,7 @@
 .empty{padding:30px 0;text-align:center;color:var(--mut)}
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .pc .pv:has(+details[open]){display:none}
+.subw .subs{margin:0 0 10px;padding-left:1.4em;font-size:14px;line-height:1.6}
+.subw .subs li{margin:2px 0}
+.subw .subn{margin:8px 0 0;font-size:12px}
+.drw .subw{margin:0 0 6px}
