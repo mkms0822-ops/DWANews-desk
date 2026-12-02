@@ -51,6 +51,38 @@
     });
   }
 
+
+  /* 読者投稿の募集文コピー：<div data-dwa-recruit></div> に差し込む */
+  const RECRUIT_URL = "https://news.bousai0111.online/post.html";
+  const RECRUIT_TEXT = `【読者投稿を募集しています】DWAニュースデスク
+地域の防犯・防災の取り組み、気象や災害への備え、活動レポートなどを記事にしてお寄せください。Googleアカウントでログインして、写真付きで投稿できます（編集部が内容を確認してから掲載します）。
+▼投稿はこちら
+${RECRUIT_URL}`;
+  async function copyText(t, holder) {
+    try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
+    const ta = document.createElement("textarea");
+    ta.value = t; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;left:-9999px;top:0";
+    (holder || document.body).appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+    ta.remove(); return ok;
+  }
+  function mountRecruit(el) {
+    el.classList.add("rcw");
+    const canShare = !!navigator.share && !IS_CLAUDE;
+    el.innerHTML = `<b>📣 読者投稿の募集をシェア</b>
+<p>知り合いや地域のグループに、投稿の募集を知らせてください。ボタンを押すと、下の説明文とリンクがまとめてコピーされます。LINEやSNS、メールにそのまま貼り付けられます。</p>
+<pre class="rcp" tabindex="0" aria-label="コピーされる文章">${esc(RECRUIT_TEXT)}</pre>
+<div class="rcb"><button type="button" data-rc="all" data-trk="募集文コピー（説明文＋リンク）">📋 説明文とリンクをコピー</button><button type="button" data-rc="url" class="sub" data-trk="募集文コピー（リンクのみ）">🔗 リンクだけコピー</button>${canShare ? `<button type="button" data-rc="share" class="sub" data-trk="募集文コピー（端末で共有）">📤 共有…</button>` : ""}</div>
+<p class="msg" aria-live="polite"></p>`;
+    const m = el.querySelector(".msg");
+    el.querySelectorAll("[data-rc]").forEach(b => b.addEventListener("click", async () => {
+      const k = b.dataset.rc;
+      if (k === "share") { try { await navigator.share({ title: "DWAニュースデスク 読者投稿の募集", text: RECRUIT_TEXT.replace(RECRUIT_URL, "").trim(), url: RECRUIT_URL }); } catch (e) {} return; }
+      const ok = await copyText(k === "all" ? RECRUIT_TEXT : RECRUIT_URL, el);
+      m.className = "msg " + (ok ? "ok" : "ng");
+      m.textContent = ok ? (k === "all" ? "説明文とリンクをコピーしました。貼り付けて使えます。" : "リンクをコピーしました。") : "コピーできませんでした。上の文章を長押し（または選択）してコピーしてください。";
+    }));
+  }
   /* 読者投稿 */
   const PCAT = { "防犯の取り組み": "crime", "地域の防災・気象": "disaster", "活動レポート": "sports", "意見・提言": "politics", "その他": "intl" };
   const fmt = d => { const m = String(d || "").match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/); return m ? `${+m[2]}月${+m[3]}日${m[4] ? ` ${m[4]}:${m[5]}` : ""}` : ""; };
@@ -120,7 +152,7 @@ ${long ? `<p class="pv">${esc(String(p.body).slice(0, 150))}…</p><details><sum
       beacon({ t: "c", k: label(el) });
     }, true);
   }
-  window.DWA = { cfg: C, READY, PAGE, beacon, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
-  const run = () => document.querySelectorAll("[data-dwa-sub]").forEach(mountSub);
+  window.DWA = { cfg: C, READY, PAGE, beacon, mountRecruit, copyText, RECRUIT_TEXT, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
+  const run = () => { document.querySelectorAll("[data-dwa-sub]").forEach(mountSub); document.querySelectorAll("[data-dwa-recruit]").forEach(mountRecruit); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();

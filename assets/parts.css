@@ -30,3 +30,12 @@
 .subw .subs li{margin:2px 0}
 .subw .subn{margin:8px 0 0;font-size:12px}
 .drw .subw{margin:0 0 6px}
+/* 読者投稿の募集文コピー */
+.rcw{border:2px solid var(--sports,#00666e);border-radius:12px;padding:14px 16px;background:light-dark(#effafa,#0d2224)}
+.rcw b{display:block;font-size:17px}
+.rcw p{margin:4px 0 10px;font-size:14px;color:var(--mut);line-height:1.6}
+.rcw .rcp{margin:0 0 10px;padding:10px 12px;border:1px dashed var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;user-select:all}
+.rcw .rcb{display:flex;flex-wrap:wrap;gap:8px}
+.rcw button{font:inherit;font-weight:700;font-size:15px;min-height:46px;padding:0 16px;border-radius:10px;border:2px solid var(--sports,#00666e);background:var(--sports,#00666e);color:#fff;cursor:pointer}
+.rcw button.sub{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.rcw .msg{font-size:14px;margin:8px 0 0;color:var(--ink)}

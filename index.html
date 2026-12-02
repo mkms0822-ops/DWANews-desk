@@ -493,7 +493,7 @@ function render(){
  const c=cur(),main=document.getElementById("main");
  if(c==="archive"||q)loadArchive();
  if(c==="archive"){renderArchive(main);return}
- if(c==="posts"){renderPosts(main);return}
+ if(c==="posts"){renderPosts(main);if(window.DWA)main.querySelectorAll("[data-dwa-recruit]").forEach(DWA.mountRecruit);return}
  const list=arts.filter(a=>(c==="all"||a.cat===c)&&match(a));
  const an=q?AR.filter(match).length:0;
  const hint=an?`<p class="arch">アーカイブにも「${esc(q)}」に当てはまる過去記事が${an}件あります。<a href="#archive">アーカイブで見る →</a></p>`:"";
@@ -519,7 +519,7 @@ function render(){
 let PS=null,PE="",PL=0;
 function renderPosts(main){
  const W=window.DWA;
- const head=`<section class="sec" style="--c:var(--sports)"><h2>読者投稿<span>${PS&&PS.length?PS.length+"件":""}</span></h2><p class="arch">読者のみなさんから寄せられた防犯・防災の取り組みや地域の情報です。編集部が内容を確認して掲載しています。<a href="post.html">記事を投稿する →</a></p>`;
+ const head=`<section class="sec" style="--c:var(--sports)"><h2>読者投稿<span>${PS&&PS.length?PS.length+"件":""}</span></h2><p class="arch">読者のみなさんから寄せられた防犯・防災の取り組みや地域の情報です。編集部が内容を確認して掲載しています。<a href="post.html">記事を投稿する →</a></p><div data-dwa-recruit style="margin:0 0 18px"></div>`;
  if(!W||!W.READY){main.innerHTML=head+`<p class="empty">${W&&W.IS_CLAUDE?"このプレビュー（claude.ai）では読者投稿を表示できません。公開サイト（news.bousai0111.online）でご覧ください。":"読者投稿の受付は準備中です。"}</p></section>`;return}
  if(PS===null){main.innerHTML=head+`<p class="empty">読み込み中…</p></section>`;
   if(!PL){PL=1;W.loadPosts().then(l=>{PS=l}).catch(()=>{PS=[];PE="読者投稿を読み込めませんでした。時間をおいて再度お試しください。"}).finally(()=>{if(cur()==="posts")render()})}return}
@@ -563,6 +563,7 @@ const TOOLS=[
   ["DWA 犯罪抑止プロジェクト（特設ページ）","project.html","闇バイト・詐欺・住まい・ネットの防犯と相談先"],
   ["記事を投稿する","post.html","Googleアカウントでログインして、地域の取り組みや情報を投稿"],
   ["読者投稿を読む","#posts","編集部が確認して掲載した読者の記事"],
+  ["📣 投稿の募集文をコピー","#recruit","説明文とリンクをまとめてコピーして、LINEやSNSで募集を呼びかけ"],
   ["お問い合わせフォーム","contact.html","記事の修正依頼・掲載や取材のご依頼など"],
   ["🔔 速報の通知を登録する","#notify","大きな災害や重大ニュースをメールでお知らせ（サイト設定）"]]},
  {g:"防犯・犯罪",c:"crime",items:[
@@ -585,11 +586,12 @@ const TOOLS=[
   ["DWA防災情報センター","https://bousai0111.info/","運営団体の公式サイト"],
   ["お問い合わせ","https://bousai0111.info/#section-contact","公式サイトのお問い合わせ窓口"]]}];
 document.getElementById("tools").innerHTML=TOOLS.map(g=>`<h3>${esc(g.g)}</h3><ul class="tl">${g.items.map(t=>{const ext=/^https?:/.test(t[1]);return `<li><a style="${cvar(g.c)}" href="${esc(t[1])}"${ext?' target="_blank" rel="noopener noreferrer"':""}><b>${esc(t[0])}${ext?" ↗":""}</b><small>${esc(t[2])}</small></a></li>`}).join("")}</ul>`).join("");
-document.getElementById("tools").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href");if(h==="#notify"){e.preventDefault();openNotify();return}if(h.startsWith("#"))closeM()});
+document.getElementById("tools").addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const h=a.getAttribute("href");if(h==="#notify"){e.preventDefault();openNotify();return}if(h==="#recruit"){e.preventDefault();copyRecruit(a);return}if(h.startsWith("#"))closeM()});
 const ov=document.getElementById("ov"),mo=document.getElementById("mo");
 function panel(p){document.querySelectorAll(".mtabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.p===p));document.querySelectorAll("[data-panel]").forEach(x=>x.hidden=x.dataset.panel!==p)}
 function openM(p){panel(p||"tools");ov.hidden=false;document.body.style.overflow="hidden";document.getElementById("mc").focus()}
 function openNotify(){openM("settings");setTimeout(()=>{const i=document.querySelector('[data-panel=settings] .subw input[type=email]');if(i){i.scrollIntoView({block:"center"});i.focus()}},60)}
+async function copyRecruit(a){if(!window.DWA)return;const ok=await DWA.copyText(DWA.RECRUIT_TEXT);const sm=a.querySelector("small");if(sm){const o=sm.dataset.o||sm.textContent;sm.dataset.o=o;sm.textContent=ok?"✓ 説明文とリンクをコピーしました。LINEやSNSに貼り付けてください":"コピーできませんでした。「読者投稿」タブの募集文からコピーしてください";setTimeout(()=>sm.textContent=o,4000)}}
 function closeM(){ov.hidden=true;document.body.style.overflow="";mo.focus()}
 mo.addEventListener("click",()=>openM("tools"));
 document.getElementById("mc").addEventListener("click",closeM);
