@@ -9,6 +9,9 @@ DWAニュースデスク　ファイル構成とアップロード方法
   manifest.webmanifest  … アプリとしてインストールするための設定
   sw.js                 … インストール・オフライン表示用のプログラム
   icons/                … アプリのアイコン（4枚）
+  project.html / post.html / contact.html … 特設ページ・投稿・お問い合わせ
+  config.js / assets/   … 管理システム（スプレッドシート）との接続設定と共通部品
+  ※ 投稿・問い合わせ・速報メールの設定は「設定手順.txt」をご覧ください。
 
   ※ index.html と同じ場所に data.js と archive フォルダを置きます。
   ※ archive フォルダ名・ファイル名は変えないでください。

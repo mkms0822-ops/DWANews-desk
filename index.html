@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/parts.css">
 <style>
 /*
 VOICE: 落ち着いた報道紙。速報性より読みやすさ、誇張なし。
@@ -211,6 +212,8 @@ a{color:inherit}
 .card .more{margin-top:auto;font-size:15px;font-weight:700;color:var(--focus)}
 .empty{padding:40px 0;text-align:center;color:var(--mut)}
 mark{background:light-dark(#ffe58a,#6b5600);color:inherit;padding:0 2px}
+.pjl{display:block;margin-top:18px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,#2a1450,#6f3aa8);color:#fff;text-decoration:none}.pjl small{display:block;font-size:12px;font-weight:700;opacity:.85}.pjl b{display:block;font-size:17px;line-height:1.4}.pjl span{font-size:13px;opacity:.9}.pjl:hover{filter:brightness(1.1)}
+.heads [data-dwa-sub]{margin-top:18px}
 footer{margin-top:40px;background:var(--sur);border-top:1px solid var(--line);padding:24px 0 36px;font-size:14px;color:var(--mut)}
 footer p{margin:0 0 6px;max-width:70em}
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
@@ -251,22 +254,32 @@ footer p{margin:0 0 6px;max-width:70em}
   <section data-panel="privacy" class="pp" hidden>
    <h3 style="margin-top:12px">プライバシーポリシー</h3>
    <p>DWA防災情報センター（以下「当センター」）は、「DWAニュースデスク」（以下「本サイト」）における利用者の情報の取り扱いを次のとおり定めます。</p>
-   <h4>1. 取得する情報</h4>
-   <p>本サイトは、氏名・メールアドレス・電話番号など、個人を特定できる情報を取得しません。会員登録や入力フォームもありません。</p>
-   <h4>2. 端末内での処理</h4>
+   <h4>1. 取得する情報と利用目的</h4>
+   <p>ニュースを読むだけであれば、個人を特定できる情報は取得しません。次の機能を利用した場合に限り、入力された情報を取得します。</p>
+   <ul><li><b>お問い合わせフォーム</b>：お名前（任意）、メールアドレス（任意）、お問い合わせ内容。回答と対応の記録のために使います。</li>
+   <li><b>速報メール</b>：メールアドレス。登録の確認と速報の配信だけに使います。配信停止は各メールの末尾のリンクからいつでもでき、停止後は配信しません。</li>
+   <li><b>記事の投稿</b>：Googleアカウントでのログイン時に Google から提供されるメールアドレスと名前、投稿された文章・写真・掲載名。本人確認、内容の審査、掲載についての連絡のために使います。メールアドレスはサイトに表示しません。</li></ul>
+   <h4>2. 保管と管理</h4>
+   <ul><li>上記の情報は、当センターが管理する Google のサービス（Google スプレッドシート、Google ドライブ、Google Apps Script）に保管し、運営担当者のみが扱います。</li>
+   <li>投稿された写真は、掲載を決めたものに限りサイトで公開します。掲載しなかった写真は公開しません。</li>
+   <li>法令に基づく場合を除き、本人の同意なく第三者に提供しません。</li>
+   <li>保管している情報の確認・訂正・削除をご希望の場合は、お問い合わせ先までご連絡ください。</li></ul>
+   <h4>3. 端末内での処理</h4>
    <ul><li>キーワード検索の入力内容は、閲覧中のブラウザ内で記事を絞り込むためだけに使い、外部へ送信しません。</li>
-   <li>Cookie やブラウザ内保存（localStorage 等）は使用していません。</li></ul>
-   <h4>3. 外部サービス</h4>
-   <ul><li>文字の表示に Google Fonts を利用しています。読み込みの際、IPアドレスなどの通信情報が Google に送られることがあります。</li>
-   <li>本サイトは公開基盤（claude.ai）上で配信しており、アクセス記録が基盤側に残る場合があります。</li>
+   <li>文字の大きさと表示モードの設定は、この端末のブラウザ内（localStorage）に保存します。外部へは送信しません。</li>
+   <li>投稿する写真は、送信前にこの端末内で縮小します。</li></ul>
+   <h4>4. 外部サービス</h4>
+   <ul><li>文字の表示に Google Fonts、記事投稿のログインに Google アカウント（Google Identity Services）、相場の表示に TradingView を利用しています。読み込みの際、IPアドレスなどの通信情報が各社に送られることがあります。</li>
+   <li>本サイトは GitHub Pages（および claude.ai の公開基盤）上で配信しており、アクセス記録が配信基盤側に残る場合があります。</li>
    <li>記事の「元記事を読む」から移動した先のサイトでの情報の扱いは、各サイトの方針に従います。</li></ul>
-   <h4>4. 掲載内容について</h4>
-   <ul><li>記事の見出しと要約は、AI（Claude）が各報道機関の記事をもとに独自にまとめたものです。正確な内容は必ず出典の元記事でご確認ください。</li>
-   <li>記事の著作権は各報道機関に帰属します。本サイトは写真を転載せず、出典へのリンクで紹介しています。</li>
-   <li>相場の数値は記載時点のもので、投資判断の根拠とすることは想定していません。</li></ul>
-   <h4>5. 改定</h4>
+   <h4>5. 掲載内容について</h4>
+   <ul><li>ニュース記事の見出しと要約は、AI（Claude）が各報道機関の記事をもとに独自にまとめたものです。正確な内容は必ず出典の元記事でご確認ください。</li>
+   <li>記事の著作権は各報道機関に帰属します。本サイトは報道写真を転載せず、出典へのリンクで紹介しています。</li>
+   <li>読者投稿の内容は投稿者の見解であり、当センターが内容を保証するものではありません。</li>
+   <li>相場の数値は投資判断の根拠とすることを想定していません。</li></ul>
+   <h4>6. 改定</h4>
    <p>本ポリシーは必要に応じて改定し、本ページでお知らせします。</p>
-   <p style="color:var(--mut)">制定日：2026年12月1日<br>運営：DWA防災情報センター</p>
+   <p style="color:var(--mut)">制定日：2026年12月1日／改定日：2026年12月2日<br>運営：DWA防災情報センター</p>
   </section>
   <section data-panel="settings" class="st pp" hidden>
    <h3>文字の大きさ</h3>
@@ -294,7 +307,7 @@ footer p{margin:0 0 6px;max-width:70em}
    <h3 style="margin-top:12px">お問い合わせ先</h3>
    <dl>
     <dt>運営</dt><dd>DWA防災情報センター（古谷 浩二）</dd>
-    <dt>フォーム</dt><dd><a href="https://bousai0111.info/#section-contact" target="_blank" rel="noopener noreferrer">公式サイトのお問い合わせ ↗</a></dd>
+    <dt>フォーム</dt><dd><a href="contact.html">お問い合わせフォーム</a>（公式サイトの<a href="https://bousai0111.info/#section-contact" target="_blank" rel="noopener noreferrer">窓口 ↗</a>も利用できます）</dd>
     <dt>メール</dt><dd>dwa8791@bousai0111.info</dd>
     <dt>電話</dt><dd style="white-space:nowrap">090-8126-3532</dd>
     <dt>公式サイト</dt><dd><a href="https://bousai0111.info/" target="_blank" rel="noopener noreferrer">bousai0111.info ↗</a></dd>
@@ -305,11 +318,13 @@ footer p{margin:0 0 6px;max-width:70em}
 </div>
 <main class="wrap" id="main"><p class="empty">記事を読み込んでいます…</p></main>
 <footer><div class="wrap">
-  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
+  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
   <p>記事の要約は Claude が各報道機関の記事をもとに独自にまとめたものです。正確な内容は必ず「元記事を読む」から出典でご確認ください。</p>
   <p>写真は掲載せず、出典カード（色面）から元記事へリンクしています。相場は記載時点の値で、リアルタイムではありません。</p>
   <p>© 2026 DWA防災情報センター</p>
 </div></footer>
+<script src="config.js"></script>
+<script src="assets/dwa.js"></script>
 <script src="archive/manifest.js"></script>
 <script src="data.js"></script>
 <script>
@@ -369,19 +384,24 @@ const card=a=>`<article class="card">${srcCard(a)}
 
 const BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
 const tm=d=>{const m=String(d||"").match(/T(\d{2}):(\d{2})/);const n=String(d||"").match(/-(\d{2})-(\d{2})/);return (n?`${+n[1]}/${+n[2]} `:"")+(m?`${m[1]}:${m[2]}`:"")};
-const brItems=BR.map(b=>`<li><a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer"><time>${esc(tm(b.date))}</time>${esc(b.text)}</a></li>`).join("");
 const tr=document.getElementById("tr");
-tr.innerHTML=`<ul>${brItems}</ul><ul aria-hidden="true">${brItems.replace(/<a /g,'<a tabindex="-1" ')}</ul>`;
-const chars=BR.reduce((n,b)=>n+String(b.text).length+8,0);
-tr.style.setProperty("--dur",Math.max(30,Math.round(chars*0.28))+"s");
+function buildTicker(L){
+ const brItems=L.map(b=>`<li><a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer"><time>${esc(tm(b.date))}</time>${b.live?"🔴 ":""}${esc(b.text)}</a></li>`).join("");
+ tr.innerHTML=`<ul>${brItems}</ul><ul aria-hidden="true">${brItems.replace(/<a /g,'<a tabindex="-1" ')}</ul>`;
+ const chars=L.reduce((n,b)=>n+String(b.text).length+8,0);
+ tr.style.setProperty("--dur",Math.max(30,Math.round(chars*0.28))+"s");
+}
+buildTicker(BR);
+/* 管理画面（スプレッドシート）から配信した速報を先頭に追加 */
+if(window.DWA&&DWA.READY)DWA.get("breaking").then(j=>{const L=(j&&j.items||[]).filter(b=>b&&b.text);if(L.length)buildTicker([...BR.filter(b=>b.pin),...L,...BR.filter(b=>!b.pin)])}).catch(()=>{});
 const tp=document.getElementById("tp"),tk=document.getElementById("tick");
 tp.addEventListener("click",()=>{const p=tk.classList.toggle("paused");tp.setAttribute("aria-pressed",p);tp.textContent=p?"再生":"一時停止"});
 document.getElementById("upd").textContent=fmt(D.updated);document.getElementById("upd2").textContent=fmt(D.updated);
 document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc(m.name)}</span><b>${esc(m.value)}</b><span class="${m.up?"u":"d"}">${m.up?"▲":"▼"} ${esc(m.change)}</span><small>${esc(m.note)}</small></li>`).join("");
 
 const tabs=document.getElementById("tabs");
-const cur=()=>{const h=location.hash.slice(1);return h==="archive"?"archive":CATS.some(c=>c.id===h)?h:"all"};
-function renderTabs(){const c=cur();tabs.innerHTML=CATS.map(x=>`<a class="${x.id}" href="#${x.id}" style="${x.id==="all"?"":cvar(x.id)}" aria-current="${x.id===c}"><i></i>${x.name}<span style="font-weight:400;opacity:.8">${x.id==="all"?arts.length:arts.filter(a=>a.cat===x.id).length}</span></a>`).join("")+`<a class="arc" href="#archive" aria-current="${c==="archive"}"><i></i>アーカイブ<span style="font-weight:400;opacity:.8">${arcCount()}</span></a>`}
+const cur=()=>{const h=location.hash.slice(1);return h==="archive"||h==="posts"?h:CATS.some(c=>c.id===h)?h:"all"};
+function renderTabs(){const c=cur();tabs.innerHTML=CATS.map(x=>`<a class="${x.id}" href="#${x.id}" style="${x.id==="all"?"":cvar(x.id)}" aria-current="${x.id===c}"><i></i>${x.name}<span style="font-weight:400;opacity:.8">${x.id==="all"?arts.length:arts.filter(a=>a.cat===x.id).length}</span></a>`).join("")+`<a class="pst" href="#posts" style="--c:var(--sports)" aria-current="${c==="posts"}"><i></i>読者投稿</a><a class="arc" href="#archive" aria-current="${c==="archive"}"><i></i>アーカイブ<span style="font-weight:400;opacity:.8">${arcCount()}</span></a>`}
 const match=a=>!q||(a.title+a.summary+a.source).toLowerCase().includes(q.toLowerCase());
 
 function render(){
@@ -389,6 +409,7 @@ function render(){
  const c=cur(),main=document.getElementById("main");
  if(c==="archive"||q)loadArchive();
  if(c==="archive"){renderArchive(main);return}
+ if(c==="posts"){renderPosts(main);return}
  const list=arts.filter(a=>(c==="all"||a.cat===c)&&match(a));
  const an=q?AR.filter(match).length:0;
  const hint=an?`<p class="arch">アーカイブにも「${esc(q)}」に当てはまる過去記事が${an}件あります。<a href="#archive">アーカイブで見る →</a></p>`:"";
@@ -401,13 +422,25 @@ function render(){
    <div class="meta" style="margin-top:14px"><span class="tag" style="${cvar(lead.cat)}">${esc(NAME[lead.cat])}</span><time>${fmt(lead.date)}</time></div>
    <h2>${esc(lead.title)}</h2><p>${esc(lead.summary)}</p>
    <div class="acts"><a class="more" style="font-weight:700;color:var(--focus)" href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(lead.source)}）</a>${shareBtn(lead)}</div></article>
-   <aside class="heads"><h3>各分野の主なニュース</h3><ol>${heads.map(a=>`<li><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat])}</span> <time style="color:var(--mut);font-size:14px">${fmt(a.date)}</time><a href="#${esc(a.cat)}">${esc(a.title)}</a></li>`).join("")}</ol><div class="dwal"><h3>DWA防災情報センター 公式リンク</h3><ul><li><a href="https://www.youtube.com/@DWAbousai0111" target="_blank" rel="noopener noreferrer"><small>YouTube</small>DWA防災情報センター公式YouTubeチャンネル ↗</a></li><li><a href="https://lin.ee/w7P7hzG" target="_blank" rel="noopener noreferrer"><small>LINE</small>DWA防災情報センター公式LINE ↗</a></li><li><a href="https://www.instagram.com/bousai0111.info/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>DWA防災情報センター Instagram ↗</a></li><li><a href="https://note.com/disaster_warning" target="_blank" rel="noopener noreferrer"><small>note</small>DWA防災情報センター note ↗</a></li><li><a href="https://bousai0111.info/quiz.html#goods" target="_blank" rel="noopener noreferrer"><small>防災グッズ</small>防災グッズリンク集（Amazon） ↗</a></li><li><a href="https://mkms0822-ops.github.io/bouhan-goods-amazon-link/" target="_blank" rel="noopener noreferrer"><small>防犯グッズ</small>防犯グッズリンク集（Amazon） ↗</a></li></ul></div></aside></section>`;
+   <aside class="heads"><h3>各分野の主なニュース</h3><ol>${heads.map(a=>`<li><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat])}</span> <time style="color:var(--mut);font-size:14px">${fmt(a.date)}</time><a href="#${esc(a.cat)}">${esc(a.title)}</a></li>`).join("")}</ol><div class="dwal"><h3>DWA防災情報センター 公式リンク</h3><ul><li><a href="https://www.youtube.com/@DWAbousai0111" target="_blank" rel="noopener noreferrer"><small>YouTube</small>DWA防災情報センター公式YouTubeチャンネル ↗</a></li><li><a href="https://lin.ee/w7P7hzG" target="_blank" rel="noopener noreferrer"><small>LINE</small>DWA防災情報センター公式LINE ↗</a></li><li><a href="https://www.instagram.com/bousai0111.info/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>DWA防災情報センター Instagram ↗</a></li><li><a href="https://note.com/disaster_warning" target="_blank" rel="noopener noreferrer"><small>note</small>DWA防災情報センター note ↗</a></li><li><a href="https://bousai0111.info/quiz.html#goods" target="_blank" rel="noopener noreferrer"><small>防災グッズ</small>防災グッズリンク集（Amazon） ↗</a></li><li><a href="https://mkms0822-ops.github.io/bouhan-goods-amazon-link/" target="_blank" rel="noopener noreferrer"><small>防犯グッズ</small>防犯グッズリンク集（Amazon） ↗</a></li></ul></div><a class="pjl" href="project.html"><small>特設ページ</small><b>DWA 犯罪抑止プロジェクト</b><span>闇バイト・詐欺・住まい・ネットの防犯と相談先</span></a><div data-dwa-sub></div></aside></section>`;
   html+=CATS.slice(1).map(x=>{const l=arts.filter(a=>a.cat===x.id&&a!==lead);return l.length?`<section class="sec" id="s-${x.id}" style="${cvar(x.id)}"><h2>${x.name}<span>${l.length}件</span></h2>${x.id==="disaster"?linksBox():""}<div class="grid">${l.map(card).join("")}</div></section>`:""}).join("");
  }else{
   const t=c==="all"?"検索結果":NAME[c];
   html=hint+`<section class="sec" style="${c==="all"?"--c:var(--ink)":cvar(c)}"><h2>${esc(t)}<span>${list.length}件</span></h2>${c==="disaster"?linksBox():""}<div class="grid">${list.map(card).join("")}</div></section>`;
  }
  main.innerHTML=html;
+ if(window.DWA)main.querySelectorAll("[data-dwa-sub]").forEach(DWA.mountSub);
+}
+/* 読者投稿（スプレッドシートで「公開」にしたもの） */
+let PS=null,PE="",PL=0;
+function renderPosts(main){
+ const W=window.DWA;
+ const head=`<section class="sec" style="--c:var(--sports)"><h2>読者投稿<span>${PS&&PS.length?PS.length+"件":""}</span></h2><p class="arch">読者のみなさんから寄せられた防犯・防災の取り組みや地域の情報です。編集部が内容を確認して掲載しています。<a href="post.html">記事を投稿する →</a></p>`;
+ if(!W||!W.READY){main.innerHTML=head+`<p class="empty">${W&&W.IS_CLAUDE?"このプレビュー（claude.ai）では読者投稿を表示できません。公開サイト（news.bousai0111.online）でご覧ください。":"読者投稿の受付は準備中です。"}</p></section>`;return}
+ if(PS===null){main.innerHTML=head+`<p class="empty">読み込み中…</p></section>`;
+  if(!PL){PL=1;W.loadPosts().then(l=>{PS=l}).catch(()=>{PS=[];PE="読者投稿を読み込めませんでした。時間をおいて再度お試しください。"}).finally(()=>{if(cur()==="posts")render()})}return}
+ const l=PS.filter(p=>!q||[p.title,p.body,p.place,p.cat,p.name].join(" ").toLowerCase().includes(q.toLowerCase()));
+ main.innerHTML=head+(l.length?`<div class="pg">${l.map(W.postCard).join("")}</div>`:`<p class="empty">${PE||(q?"該当する投稿はありません。":"まだ掲載された投稿はありません。最初の投稿をお待ちしています。")}</p>`)+`</section>`;
 }
 /* アーカイブ：トップから外れた過去記事を検索 */
 const AF={cat:"all",from:"",to:"",n:60};
@@ -442,6 +475,11 @@ function renderArchive(main){
 
 const A="https://claude.ai/artifact/";
 const TOOLS=[
+ {g:"参加する・お知らせ",c:"crime",items:[
+  ["DWA 犯罪抑止プロジェクト（特設ページ）","project.html","闇バイト・詐欺・住まい・ネットの防犯と相談先"],
+  ["記事を投稿する","post.html","Googleアカウントでログインして、地域の取り組みや情報を投稿"],
+  ["読者投稿を読む","#posts","編集部が確認して掲載した読者の記事"],
+  ["お問い合わせフォーム","contact.html","記事の修正依頼・掲載や取材のご依頼など"]]},
  {g:"防犯・犯罪",c:"crime",items:[
   ["いまの犯罪リスク",A+"WWmvqb2kfiSrgUR6RsBGQf","最近の犯罪傾向と注意点"],
   ["2026年の事件データから学ぶ 本当に効く防犯対策","https://note.com/disaster_warning/n/nb6ee0293ee8a","事件データをもとにした防犯対策の解説（note）"]]},
@@ -461,7 +499,8 @@ const TOOLS=[
  {g:"公式サイト",c:"conflict",items:[
   ["DWA防災情報センター","https://bousai0111.info/","運営団体の公式サイト"],
   ["お問い合わせ","https://bousai0111.info/#section-contact","公式サイトのお問い合わせ窓口"]]}];
-document.getElementById("tools").innerHTML=TOOLS.map(g=>`<h3>${esc(g.g)}</h3><ul class="tl">${g.items.map(t=>`<li><a style="${cvar(g.c)}" href="${esc(t[1])}" target="_blank" rel="noopener noreferrer"><b>${esc(t[0])} ↗</b><small>${esc(t[2])}</small></a></li>`).join("")}</ul>`).join("");
+document.getElementById("tools").innerHTML=TOOLS.map(g=>`<h3>${esc(g.g)}</h3><ul class="tl">${g.items.map(t=>{const ext=/^https?:/.test(t[1]);return `<li><a style="${cvar(g.c)}" href="${esc(t[1])}"${ext?' target="_blank" rel="noopener noreferrer"':""}><b>${esc(t[0])}${ext?" ↗":""}</b><small>${esc(t[2])}</small></a></li>`}).join("")}</ul>`).join("");
+document.getElementById("tools").addEventListener("click",e=>{const a=e.target.closest("a");if(a&&a.getAttribute("href").startsWith("#"))closeM()});
 const ov=document.getElementById("ov"),mo=document.getElementById("mo");
 function panel(p){document.querySelectorAll(".mtabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.p===p));document.querySelectorAll("[data-panel]").forEach(x=>x.hidden=x.dataset.panel!==p)}
 function openM(p){panel(p||"tools");ov.hidden=false;document.body.style.overflow="hidden";document.getElementById("mc").focus()}
@@ -582,11 +621,12 @@ document.getElementById("sCopy").addEventListener("click",async()=>{
  try{await navigator.clipboard.writeText(txt);n.textContent=`コピーしました：${u}`}
  catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e2){}ta.remove();n.textContent=ok?`コピーしました：${u}`:`コピーできませんでした。次のURLを選んでコピーしてください：${u}`}
 });
-window.addEventListener("hashchange",()=>{closeShare();render();window.scrollTo({top:0})});
+window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#privacy"){openM("privacy");return}render();window.scrollTo({top:0})});
 const qi=document.getElementById("q");
 qi.addEventListener("input",()=>{q=qi.value.trim();render()});
 document.getElementById("sf").addEventListener("submit",e=>e.preventDefault());
 render();
+if(location.hash==="#privacy")openM("privacy");
 }
 </script>
 </body>

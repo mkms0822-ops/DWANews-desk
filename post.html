@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2245">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>try{var r=document.documentElement,t=localStorage.getItem("dwa-theme"),z=localStorage.getItem("dwa-fs");if(t==="light"||t==="dark")r.dataset.theme=t;if(z==="s"||z==="l")r.dataset.fs=z}catch(e){}</script>
+<title>記事を投稿する｜DWAニュースデスク</title>
+<meta name="description" content="防犯・防災の取り組みや地域の情報を、Googleアカウントでログインして投稿できます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dwa.css">
+<link rel="stylesheet" href="assets/parts.css">
+<script src="config.js"></script>
+<script src="assets/dwa.js"></script>
+</head>
+<body>
+<header class="sm"><div class="bn"><a href="index.html"><img src="assets/banner.jpg" alt="DWAニュースデスク トップへ" width="2419" height="400"></a></div></header>
+<nav class="snav" aria-label="サイト内"><div class="wrap">
+ <a class="home" href="index.html">← ニュース トップ</a>
+ <a href="project.html">犯罪抑止プロジェクト</a>
+ <a href="post.html" aria-current="page">記事を投稿する</a>
+ <a href="index.html#posts">読者投稿</a>
+ <a href="contact.html">お問い合わせ</a>
+</div></nav>
+<main class="wrap">
+<section class="ph" style="--c:var(--sports)">
+ <span class="kick">読者投稿</span>
+ <h1>あなたの地域の取り組みや情報を、記事にして届けませんか</h1>
+ <p>防犯・防災の取り組み、地域の気象や災害への備え、活動レポートなどを募集しています。Googleアカウントでログインして投稿でき、編集部が内容を確認したうえで掲載します。</p>
+</section>
+
+<div class="box s">
+ <h2>投稿のルール</h2>
+ <ul>
+  <li>ご自身が見聞きしたこと・取り組んだことを、事実に基づいて書いてください。</li>
+  <li>他人の氏名・住所・顔がはっきり写った写真・車のナンバーなど、個人を特定できる情報は載せないでください。</li>
+  <li>事件・事故の容疑者や被害者についての推測、誹謗中傷、差別的な表現は掲載できません。</li>
+  <li>写真はご自身で撮影したもの、または掲載の許可を得たものに限ります。</li>
+  <li>緊急の通報（事件・事故・火災など）は投稿ではなく、110番・119番へ連絡してください。</li>
+  <li>編集部の判断で、表現の調整・一部の削除・掲載の見送りをする場合があります。</li>
+ </ul>
+ <p class="note">ログインに使った Google アカウントのメールアドレスは、本人確認と編集部からの連絡のためだけに使い、サイトには表示しません。サイトには「掲載名」に入力した名前が表示されます。</p>
+</div>
+
+<div class="box" id="login">
+ <h2>1. Googleアカウントでログイン</h2>
+ <div id="gbtn" style="min-height:44px"></div>
+ <p class="msg" id="lmsg" aria-live="polite"></p>
+ <p id="who" class="note" hidden></p>
+</div>
+
+<form class="box f" id="pf" novalidate>
+ <h2>2. 投稿内容を書く</h2>
+ <fieldset id="pfs" disabled style="border:0;padding:0;margin:0">
+ <label for="cat" class="req">分野</label>
+ <select id="cat" name="cat">
+  <option>防犯の取り組み</option><option>地域の防災・気象</option><option>活動レポート</option><option>意見・提言</option><option>その他</option>
+ </select>
+ <label for="title" class="req">タイトル<span class="cnt" id="tc">0/80</span></label>
+ <input type="text" id="title" name="title" maxlength="80" placeholder="例：町内会で「闇バイト」防止の見守り講座を開きました">
+ <label for="body" class="req">本文<small>30〜3000文字</small><span class="cnt" id="bc">0/3000</span></label>
+ <textarea id="body" name="body" maxlength="3000" placeholder="いつ・どこで・何をしたか、気づいたことや読者に伝えたいことを書いてください。"></textarea>
+ <label for="place">地域<small>市区町村まで（任意）</small></label>
+ <input type="text" id="place" name="place" maxlength="40" placeholder="例：東京都練馬区">
+ <span class="lb">写真<small>1枚まで・任意（JPEG／PNG／WebP。自動で縮小します）</small></span>
+ <label class="drop" id="drop" for="img" style="margin:0;font-weight:400"><span id="dropt">ここをタップして写真を選ぶ</span><img id="prev" alt="選んだ写真のプレビュー" hidden></label>
+ <input type="file" id="img" accept="image/jpeg,image/png,image/webp" class="hp">
+ <button type="button" class="btn sub" id="imgx" hidden style="margin-top:8px;min-height:44px;font-size:15px">写真を外す</button>
+ <label for="ref">参考URL<small>関連する公式発表や記事など（任意）</small></label>
+ <input type="url" id="ref" name="ref" maxlength="500" placeholder="https://">
+ <label for="pen" class="req">掲載名<small>サイトに表示する名前。ニックネーム可</small></label>
+ <input type="text" id="pen" name="pen" maxlength="30" placeholder="例：練馬の防犯ボランティア">
+ <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+ <div class="ck"><input type="checkbox" id="agree"><label for="agree" style="margin:0">上の「投稿のルール」と<a href="index.html#privacy">プライバシーポリシー</a>に同意します</label></div>
+ <button type="submit" class="btn red" id="sb">投稿する</button>
+ </fieldset>
+ <p class="msg" id="pmsg" aria-live="polite"></p>
+</form>
+</main>
+<footer class="sf"><div class="wrap">
+ <p><a href="index.html">DWAニュースデスク トップ</a>｜<a href="project.html">犯罪抑止プロジェクト</a>｜<a href="post.html">記事を投稿する</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="index.html#privacy">プライバシーポリシー</a></p>
+ <p>© 2026 DWA防災情報センター</p>
+</div></footer>
+<script>
+(()=>{
+const $=id=>document.getElementById(id), D=window.DWA, CID=(D.cfg.GOOGLE_CLIENT_ID||"").trim();
+let token="", tokenExp=0, imgData="";
+const say=(el,t,ok)=>{el.className="msg"+(ok===true?" ok":ok===false?" ng":"");el.textContent=t};
+const decode=t=>{try{return JSON.parse(decodeURIComponent(escape(atob(t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/")))))}catch(e){return{}}};
+
+/* ログイン */
+function onCred(r){
+ token=r.credential;const p=decode(token);tokenExp=(p.exp||0)*1000;
+ $("who").hidden=false;$("who").textContent=`ログイン中：${p.name||""}（${p.email||""}）。このメールアドレスはサイトには表示されません。`;
+ say($("lmsg"),"ログインしました。下のフォームに記入してください。",true);
+ $("pfs").disabled=false;if(!$("pen").value&&p.given_name)$("pen").placeholder=`例：${p.given_name}`;
+}
+if(!D.READY||!/\.apps\.googleusercontent\.com$/.test(CID)){
+ say($("lmsg"),D.IS_CLAUDE?D.NOT_READY:"投稿の受付は準備中です。公開までしばらくお待ちください。",false);
+}else{
+ const s=document.createElement("script");s.src="https://accounts.google.com/gsi/client";s.async=true;
+ s.onload=()=>{google.accounts.id.initialize({client_id:CID,callback:onCred,ux_mode:"popup",auto_select:false,itp_support:true});
+  google.accounts.id.renderButton($("gbtn"),{theme:"filled_blue",size:"large",text:"signin_with",shape:"pill",locale:"ja"})};
+ s.onerror=()=>say($("lmsg"),"Googleのログイン部品を読み込めませんでした。通信環境をご確認ください。",false);
+ document.head.appendChild(s);
+}
+
+/* 文字数 */
+[["title","tc",80],["body","bc",3000]].forEach(([i,c,n])=>$(i).addEventListener("input",()=>$(c).textContent=$(i).value.length+"/"+n));
+
+/* 写真：端末内で縮小してから送る（長辺1600px・JPEG） */
+function setImg(file){
+ if(!file)return;
+ if(!/^image\/(jpeg|png|webp)$/.test(file.type)){say($("pmsg"),"JPEG・PNG・WebPの写真を選んでください。",false);return}
+ if(file.size>25*1024*1024){say($("pmsg"),"写真が大きすぎます（25MBまで）。",false);return}
+ const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{
+  const M=1600,k=Math.min(1,M/Math.max(im.width,im.height)),w=Math.round(im.width*k),h=Math.round(im.height*k);
+  const cv=document.createElement("canvas");cv.width=w;cv.height=h;const cx=cv.getContext("2d");cx.fillStyle="#fff";cx.fillRect(0,0,w,h);cx.drawImage(im,0,0,w,h);
+  imgData=cv.toDataURL("image/jpeg",.85);$("prev").src=imgData;$("prev").hidden=false;$("dropt").textContent="写真を選び直す";$("imgx").hidden=false;say($("pmsg"),"");
+ };im.onerror=()=>say($("pmsg"),"この写真は読み込めませんでした。別の写真をお試しください。",false);im.src=fr.result};fr.readAsDataURL(file);
+}
+$("img").addEventListener("change",e=>setImg(e.target.files[0]));
+$("imgx").addEventListener("click",()=>{imgData="";$("img").value="";$("prev").hidden=true;$("prev").removeAttribute("src");$("dropt").textContent="ここをタップして写真を選ぶ";$("imgx").hidden=true});
+const dr=$("drop");["dragover","dragenter"].forEach(t=>dr.addEventListener(t,e=>{e.preventDefault();dr.classList.add("on")}));
+["dragleave","drop"].forEach(t=>dr.addEventListener(t,()=>dr.classList.remove("on")));
+dr.addEventListener("drop",e=>{e.preventDefault();setImg(e.dataTransfer.files[0])});
+
+/* 送信 */
+$("pf").addEventListener("submit",async e=>{
+ e.preventDefault();const m=$("pmsg"),f=e.target;
+ if(!token)return say(m,"先にGoogleアカウントでログインしてください。",false);
+ if(Date.now()>tokenExp-60000){token="";$("pfs").disabled=true;say($("lmsg"),"ログインの有効期限が切れました。もう一度ログインしてください。",false);return say(m,"ログインし直してから、もう一度「投稿する」を押してください（入力内容は残っています）。",false)}
+ const v={title:$("title").value.trim(),body:$("body").value.trim(),pen:$("pen").value.trim()};
+ if(v.title.length<4){$("title").focus();return say(m,"タイトルを4文字以上で入力してください。",false)}
+ if(v.body.length<30){$("body").focus();return say(m,"本文を30文字以上で入力してください。",false)}
+ if(!v.pen){$("pen").focus();return say(m,"掲載名を入力してください。",false)}
+ if(!$("agree").checked)return say(m,"投稿のルールへの同意にチェックを入れてください。",false);
+ $("sb").disabled=true;say(m,"送信中…（写真付きの場合は少し時間がかかります）");
+ try{
+  const j=await D.post({action:"submit",idToken:token,cat:$("cat").value,title:v.title,body:v.body,place:$("place").value.trim(),ref:$("ref").value.trim(),penName:v.pen,image:imgData,agree:true,website:f.website.value});
+  say(m,`${j.message||"投稿を受け付けました。"}（受付番号：${j.id}）`,true);f.reset();$("imgx").click();$("tc").textContent="0/80";$("bc").textContent="0/3000";
+ }catch(err){say(m,err.message,false)}
+ $("sb").disabled=false;
+});
+})();
+</script>
+
+</body>
+</html>

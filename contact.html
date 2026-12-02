@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2245">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>try{var r=document.documentElement,t=localStorage.getItem("dwa-theme"),z=localStorage.getItem("dwa-fs");if(t==="light"||t==="dark")r.dataset.theme=t;if(z==="s"||z==="l")r.dataset.fs=z}catch(e){}</script>
+<title>お問い合わせ｜DWAニュースデスク</title>
+<meta name="description" content="DWAニュースデスクへのお問い合わせフォーム。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dwa.css">
+<link rel="stylesheet" href="assets/parts.css">
+<script src="config.js"></script>
+<script src="assets/dwa.js"></script>
+</head>
+<body>
+<header class="sm"><div class="bn"><a href="index.html"><img src="assets/banner.jpg" alt="DWAニュースデスク トップへ" width="2419" height="400"></a></div></header>
+<nav class="snav" aria-label="サイト内"><div class="wrap">
+ <a class="home" href="index.html">← ニュース トップ</a>
+ <a href="project.html">犯罪抑止プロジェクト</a>
+ <a href="post.html">記事を投稿する</a>
+ <a href="index.html#posts">読者投稿</a>
+ <a href="contact.html" aria-current="page">お問い合わせ</a>
+</div></nav>
+<main class="wrap">
+<section class="ph">
+ <span class="kick">お問い合わせ</span>
+ <h1>お問い合わせフォーム</h1>
+ <p>記事内容の誤りのご指摘、掲載・取材のご依頼、犯罪抑止プロジェクトへの参加のご相談などをお寄せください。内容を確認のうえ、必要に応じて担当者からご連絡します。</p>
+</section>
+
+<div class="box s"><p style="margin:0"><b>緊急の場合はこのフォームを使わないでください。</b> 事件・事故は <b>110番</b>、火事・救急は <b>119番</b>、急がない警察への相談は <b>#9110</b>（警察相談専用電話）へ。</p></div>
+
+<form class="box f" id="cf" novalidate>
+ <label for="kind" class="req">お問い合わせの種類</label>
+ <select id="kind">
+  <option>記事内容の誤り・修正依頼</option><option>掲載・取材のご依頼</option><option>犯罪抑止プロジェクトについて</option><option>読者投稿について</option><option>速報メールについて</option><option>その他</option>
+ </select>
+ <label for="name">お名前<small>任意・ニックネーム可</small></label>
+ <input type="text" id="name" maxlength="60" autocomplete="name">
+ <label for="email">メールアドレス<small>返信が必要な場合は入力してください</small></label>
+ <input type="email" id="email" maxlength="200" autocomplete="email" inputmode="email">
+ <label for="msg" class="req">お問い合わせ内容<span class="cnt" id="mc">0/4000</span></label>
+ <textarea id="msg" maxlength="4000" placeholder="記事の修正依頼の場合は、記事の見出しや日付もお書き添えください。"></textarea>
+ <input type="text" name="website" id="hp" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+ <div class="ck"><input type="checkbox" id="agree"><label for="agree" style="margin:0"><a href="index.html#privacy">プライバシーポリシー</a>に同意して送信します</label></div>
+ <button type="submit" class="btn" id="sb">送信する</button>
+ <p class="msg" id="cmsg" aria-live="polite"></p>
+</form>
+
+<div class="box">
+ <h2>そのほかの連絡先</h2>
+ <p style="margin:0">運営：DWA防災情報センター<br>メール：dwa8791@bousai0111.info<br>公式サイト：<a href="https://bousai0111.info/" target="_blank" rel="noopener noreferrer">bousai0111.info ↗</a></p>
+ <p class="note">報道機関の記事そのものの内容については、各報道機関へお問い合わせください。</p>
+</div>
+</main>
+<footer class="sf"><div class="wrap">
+ <p><a href="index.html">DWAニュースデスク トップ</a>｜<a href="project.html">犯罪抑止プロジェクト</a>｜<a href="post.html">記事を投稿する</a>｜<a href="contact.html">お問い合わせ</a>｜<a href="index.html#privacy">プライバシーポリシー</a></p>
+ <p>© 2026 DWA防災情報センター</p>
+</div></footer>
+<script>
+(()=>{
+const $=id=>document.getElementById(id),D=window.DWA,m=$("cmsg");
+const say=(t,ok)=>{m.className="msg"+(ok===true?" ok":ok===false?" ng":"");m.textContent=t};
+$("msg").addEventListener("input",()=>$("mc").textContent=$("msg").value.length+"/4000");
+if(!D.READY)say(D.IS_CLAUDE?D.NOT_READY:"フォームは準備中です。お急ぎの方は dwa8791@bousai0111.info へメールでご連絡ください。",false);
+$("cf").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const email=$("email").value.trim(),msg=$("msg").value.trim();
+ if(msg.length<5){$("msg").focus();return say("お問い合わせ内容を入力してください。",false)}
+ if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("email").focus();return say("メールアドレスの形式が正しくありません。",false)}
+ if(!$("agree").checked)return say("プライバシーポリシーへの同意にチェックを入れてください。",false);
+ $("sb").disabled=true;say("送信中…");
+ try{const j=await D.post({action:"contact",kind:$("kind").value,name:$("name").value.trim(),email,message:msg,website:$("hp").value});
+  say(`送信しました。受付番号：${j.id}`+(email?"（確認メールをお送りしました）":""),true);e.target.reset();$("mc").textContent="0/4000"}
+ catch(err){say(err.message,false)}
+ $("sb").disabled=false;
+});
+})();
+</script>
+
+</body>
+</html>

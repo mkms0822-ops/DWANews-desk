@@ -1,0 +1,28 @@
+/* DWAニュースデスク 共通部品（トップページとサブページの両方で読み込み） */
+:root{--ok:light-dark(#0a6e4c,#5fd3a5);--ng:light-dark(#b3261e,#ff8a80);--navy:#0f2245}
+.msg{margin:12px 0 0;font-weight:700;min-height:1.2em}
+.msg.ok{color:var(--ok)}.msg.ng{color:var(--ng)}
+.msg:empty{display:none}
+/* 速報メール登録（共通部品） */
+.subw{border:2px solid #c4161c;border-radius:12px;padding:14px 16px;background:light-dark(#fff4f3,#2a1210)}
+.subw b{display:block;font-size:17px}
+.subw p{margin:4px 0 10px;font-size:14px;color:var(--mut);line-height:1.6}
+.subw form{display:flex;flex-wrap:wrap;gap:8px}
+.subw input[type=email]{flex:1 1 200px;font:inherit;font-size:16px;min-height:46px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.subw button{flex:none;font:inherit;font-weight:700;font-size:16px;min-height:46px;padding:0 18px;border-radius:10px;border:2px solid #c4161c;background:#c4161c;color:#fff;cursor:pointer}
+.subw button:disabled{opacity:.55}
+.subw .msg{font-size:14px;margin-top:8px}
+/* 投稿カード */
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:20px}
+.pc{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.pc .im{aspect-ratio:16/10;background:var(--sur);display:block}
+.pc .im img{width:100%;height:100%;object-fit:cover;display:block}
+.pc .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.pc h3{font-size:18px;line-height:1.45;margin:0}
+.pc p{margin:0;font-size:15px;white-space:pre-wrap}
+.pc .mt{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--mut);align-items:center}
+.pc .tg{color:#fff;background:var(--c,var(--navy));font-weight:700;font-size:12px;padding:1px 8px;border-radius:4px}
+.pc details summary{cursor:pointer;color:var(--focus);font-weight:700;font-size:14px}
+.empty{padding:30px 0;text-align:center;color:var(--mut)}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pc .pv:has(+details[open]){display:none}

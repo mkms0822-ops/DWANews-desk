@@ -1,5 +1,5 @@
 // DWAニュースデスク サービスワーカー（オフラインでも最後に見た記事を表示。常にネットワークを優先）
-const CACHE = "dwa-news-v1";
+const CACHE = "dwa-news-v2";
 self.addEventListener("install", e => { self.skipWaiting(); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
