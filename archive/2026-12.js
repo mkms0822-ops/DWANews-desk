@@ -1,5 +1,23 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
-(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
+(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"]=[
+ {
+  "cat": "disaster",
+  "date": "2026-12-02T05:03",
+  "title": "米カリフォルニア州南部に記録的豪雨、ロサンゼルス市が非常事態宣言　州全域にも非常事態",
+  "summary": "大気の川（アトモスフェリック・リバー）による強い嵐が南カリフォルニアを襲い、ロサンゼルス市のバス市長が11月30日に非常事態を宣言して在宅勤務と外出自粛を求めた。米国立気象局は最も高い第4段階の大雨リスクを出し、山火事の焼け跡に近い地域には避難命令が出ている。カリフォルニア州は記録的なエルニーニョに備えて9月から州全域に非常事態を宣言しており、州も救助資源を動員している。川の中州に取り残された人や、橋から落ちたトレーラーの運転手らが救助された。",
+  "source": "AP（WCAX）",
+  "url": "https://www.wcax.com/2026/12/01/storm-pounding-southern-california-with-extreme-rains-causing-water-rescues/",
+  "archived": "2026-12-02"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-01T19:19",
+  "title": "「トクリュウ」対策法案が参院内閣委で可決、成立へ前進",
+  "summary": "匿名・流動型犯罪グループ対策として、指示役らのスマートフォンの通信内容を警察が遠隔で把握できるようにする警察官職務執行法の改正案が、参議院内閣委員会で可決された。解析には裁判官の許可状が必要で、通信の秘密との関係を懸念する反対意見もある。",
+  "source": "NHK（トクリュウ特集）",
+  "url": "https://news.web.nhk/newsweb/pl/editorial-nwa-0000000505",
+  "archived": "2026-12-02"
+ },
  {
   "cat": "politics",
   "date": "2026-12-01T19:07",
@@ -10,15 +28,6 @@
   "archived": "2026-12-02"
  },
  {
-  "cat": "crime",
-  "date": "2026-12-01T16:53",
-  "title": "国交相「ホームドアの整備が着実に進むよう働きかけ」馬喰町駅事件受け",
-  "summary": "井林国土交通大臣は、2030年度までに全国の鉄道駅で4000番線にホームドアを整備する目標を挙げ、鉄道事業者への働きかけと支援を続ける考えを示した。事件を受け、駅の安全対策をめぐる議論が広がっている。",
-  "source": "テレビ朝日系（ANN）",
-  "url": "https://news.yahoo.co.jp/articles/5ea4048c7426944920c07aa6d3cbbe17ba4be43e",
-  "archived": "2026-12-02"
- },
- {
   "cat": "politics",
   "date": "2026-12-01T15:34",
   "title": "金正恩総書記が北京入り、北朝鮮指導者として44年ぶりの国賓訪問",
@@ -26,24 +35,6 @@
   "source": "The Korea Times",
   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china",
   "archived": "2026-12-01"
- },
- {
-  "cat": "economy",
-  "date": "2026-12-01T13:56",
-  "title": "米議会でエヌビディアCEO聴取へ、東京市場は様子見ムード",
-  "summary": "米議会で予定されるジェンスン・フアンCEOへの聴取を見極めたいとして、日経平均は上値追いに慎重な展開。電気・ガスや非鉄が上昇率上位となった。",
-  "source": "財経新聞",
-  "url": "https://www.zaikei.co.jp/article/20261201/879932.html",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "disaster",
-  "date": "2026-12-01T12:26",
-  "title": "中国・新疆で4日まで降雪続く見通し、一部で積雪20〜45センチ増",
-  "summary": "中国中央気象台によると、アルタイや天山山脈の高地などで局地的に強い雪となる見込み。交通や農牧業への影響に注意を呼びかけている。",
-  "source": "AlertChina",
-  "url": "https://www.alertchina.com/alertchina-20261201-08/",
-  "archived": "2026-12-02"
  },
  {
   "cat": "crime",
@@ -64,24 +55,6 @@
   "archived": "2026-12-02"
  },
  {
-  "cat": "disaster",
-  "date": "2026-12-01T07:25",
-  "title": "北日本は寒冷前線で雨や雷雨、北海道は雪や吹雪に",
-  "summary": "寒冷前線の通過で東北・北陸・北海道は広く雨となり、竜巻などの突風や落雷、ひょうに注意。北海道は次第に雪に変わり、夕方以降は気温が急に下がる。",
-  "source": "tenki.jp",
-  "url": "https://tenki.jp/forecaster/deskpart/2026/12/01/41495.html",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "disaster",
-  "date": "2026-12-01T06:30",
-  "title": "季節外れの暖かさ、西〜東日本で20℃以上が続出　宮崎は24℃予想",
-  "summary": "1日は全国的に気温が平年を大きく上回り、九州から東北南部で20℃を超える所が相次ぐ見込み。朝晩との気温差が大きく、空気の乾燥による火の元にも注意が必要。",
-  "source": "tenki.jp",
-  "url": "https://tenki.jp/forecaster/kubo_tomoko/2026/12/01/41494.html",
-  "archived": "2026-12-02"
- },
- {
   "cat": "crime",
   "date": "2026-12-01T06:00",
   "title": "車ごとキャベツ畑に転落、25歳男を酒酔い運転容疑で逮捕",
@@ -89,14 +62,5 @@
   "source": "西日本新聞",
   "url": "https://www.nishinippon.co.jp/",
   "archived": "2026-12-01"
- },
- {
-  "cat": "politics",
-  "date": "2026-12-01T06:00",
-  "title": "首相の国会出席の少なさに野党から批判、SNS発信の強化も論点に",
-  "summary": "2月の衆院選後、首相の国会出席時間が大きく減ったとして、立憲の蓮舫議員らが批判。首相が週末のX発信を強めていることへの懸念も報じられている。",
-  "source": "女性自身（Yahoo!ニュース）",
-  "url": "https://news.yahoo.co.jp/articles/efbb2ebe44a38027e6698802d83282be8855409d",
-  "archived": "2026-12-02"
  }
 ];

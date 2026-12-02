@@ -1,69 +1,6 @@
 // DWAニュースデスク アーカイブ 2026-11（記事の日付が2026-11のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-11"] = [
  {
-  "cat": "conflict",
-  "date": "2026-11-30T22:00",
-  "title": "ゼレンスキー氏、ロシアが数日内に大規模攻撃を準備と警告",
-  "summary": "ウクライナ大統領は30日の演説で、ロシアが近く都市への大規模攻撃を行う可能性を示す情報があると述べた。米国との協議では安全の保証が焦点となっている。",
-  "source": "The Kyiv Independent",
-  "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "politics",
-  "date": "2026-11-30T18:56",
-  "title": "米議会がレームダック会期入り、政府閉鎖の期限迫る",
-  "summary": "中間選挙後の第119議会が約3週間の会期に入った。つなぎ予算の期限が近づくなか、民主党は次期上院トップをめぐりシューマー氏とヴァンホーレン氏が争う。",
-  "source": "The Hill",
-  "url": "https://thehill.com/homenews/administration/6247461-live-updates-trump-congress-lame-duck/",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "politics",
-  "date": "2026-11-30T18:42",
-  "title": "定数削減法案、特別委で可決 中道・参政・みらい・共産は反対",
-  "summary": "衆院政治改革特別委員会で30日、比例のみ31議席を減らす法案が可決。複数政党が共同で比例名簿を出せる「統一名簿方式」の導入も盛り込まれた。",
-  "source": "ABEMA TIMES",
-  "url": "https://times.abema.tv/articles/-/10293392",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "conflict",
-  "date": "2026-11-30T15:00",
-  "title": "ロシア軍、ウクライナ6州の高圧変電所を夜間攻撃",
-  "summary": "30日未明、変電所のほか病院や住宅、企業も被害を受けた。ハルキウでは無人機攻撃で7人が負傷した。",
-  "source": "Ukrinform",
-  "url": "https://www.ukrinform.net/rubric-ato",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "conflict",
-  "date": "2026-11-30T12:00",
-  "title": "イラン外相「米国との間接協議に新たな進展なし」",
-  "summary": "アラグチ外相が協議の停滞を表明。サウジ主導連合とイエメンのフーシ派も攻撃の応酬を続けている。",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "disaster",
-  "date": "2026-11-30T11:48",
-  "title": "インド北部ラダック地方でM5.5の地震",
-  "summary": "30日朝、ヒマラヤ地域のラダック・レー周辺で地震があり、広い範囲で揺れを感じた。目立った人的・建物被害の報告はなく、当局が安全点検を続けている。",
-  "source": "VolcanoDiscovery",
-  "url": "https://www.volcanodiscovery.com/earthquakes/news/434631/World-earthquake-report-for-30-Nov-2026.html",
-  "archived": "2026-12-02"
- },
- {
-  "cat": "conflict",
-  "date": "2026-11-30T04:57",
-  "title": "イスラエルがガザ安定化部隊の試験展開を承認、ハマスは「真の停戦」要求",
-  "summary": "国際安定化部隊のガザ入りが認められ、ハマスは武装解除への関与を改めて表明しつつ、実質的な停戦を求めた。南部ハンユニスでは空爆による死傷者も報じられている。",
-  "source": "AP（ClickOnDetroit）",
-  "url": "https://www.clickondetroit.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
-  "archived": "2026-12-02"
- },
- {
   "cat": "sports",
   "date": "2026-11-22T19:29",
   "title": "大相撲九州場所、大の里が決定戦制し2場所連続7度目の優勝",
