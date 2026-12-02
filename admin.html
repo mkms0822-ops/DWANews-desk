@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f2245">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<script>try{var r=document.documentElement,t=localStorage.getItem("dwa-theme");if(t==="light"||t==="dark")r.dataset.theme=t}catch(e){}</script>
+<title>管理画面｜DWAニュースデスク</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dwa.css">
+<link rel="stylesheet" href="assets/parts.css">
+<script src="config.js"></script>
+<script src="assets/dwa.js"></script>
+<style>
+body{font-size:16px;line-height:1.65}
+.ah{background:#0f2245;color:#fff}
+.ah .wrap{max-width:1280px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding-top:10px;padding-bottom:10px}
+.ah h1{margin:0;font-size:20px;display:flex;align-items:center;gap:10px}
+.ah h1 span{background:#c4161c;font-size:13px;padding:2px 10px;border-radius:4px}
+.ah .me{margin-left:auto;font-size:14px;opacity:.9;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ah a,.ah button{color:#fff;font:inherit;font-size:14px;font-weight:700;background:none;border:2px solid rgba(255,255,255,.5);border-radius:8px;min-height:40px;padding:0 12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.at{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+.at .wrap{max-width:1280px;display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+.at button{flex:none;font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:6px}
+.at button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.at b{background:#c4161c;color:#fff;font-size:12px;border-radius:999px;padding:0 7px;min-width:20px;text-align:center}
+.at b:empty{display:none}
+main.wrap{max-width:1280px;padding-bottom:40px}
+.kp{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin:20px 0}
+.kp button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.kp button:focus-visible{outline:3px solid var(--focus)}
+.kp small{display:block;color:var(--mut);font-weight:700;font-size:14px}
+.kp strong{display:block;font-size:36px;line-height:1.2;font-variant-numeric:tabular-nums}
+.kp span{font-size:13px;color:var(--mut)}
+.bar2{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:18px 0 10px}
+.bar2 h2{margin:0;font-size:22px;margin-right:auto}
+.flt{display:flex;flex-wrap:wrap;gap:6px}
+.flt button{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 12px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sch{font:inherit;font-size:15px;min-height:40px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:min(260px,100%)}
+.it{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 12px;background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.it.wi{grid-template-columns:200px minmax(0,1fr)}
+@media(max-width:700px){.it.wi{grid-template-columns:minmax(0,1fr)}}
+.it .ph{all:unset;display:block;padding:0}
+.it .pim{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--sur);display:block}
+.it h3{margin:0;font-size:18px;line-height:1.45}
+.it .mt{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mut);align-items:center}
+.it .tx{margin:0;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}
+.it details summary{cursor:pointer;color:var(--focus);font-weight:700;font-size:14px}
+.st{display:inline-block;font-size:12px;font-weight:700;color:#fff;padding:1px 8px;border-radius:4px;background:var(--s)}
+.ops{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ops button,.ops a{font:inherit;font-size:14px;font-weight:700;min-height:40px;padding:0 12px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.ops button[aria-pressed=true]{background:var(--s);border-color:var(--s);color:#fff}
+.ops button:disabled{opacity:.5;cursor:wait}
+.memo{display:flex;gap:6px;flex-wrap:wrap}
+.memo input{flex:1 1 220px;font:inherit;font-size:14px;min-height:40px;padding:0 10px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.tb{width:100%;border-collapse:collapse;font-size:15px}
+.tb th,.tb td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tb th{font-size:13px;color:var(--mut)}
+.tb td.e{overflow-wrap:anywhere}
+.lg{max-width:520px;margin:40px auto;text-align:center}
+.lg .box{text-align:left}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;background:var(--ink);color:var(--bg);font-weight:700;padding:12px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.3);max-width:calc(100vw - 24px)}
+.toast[hidden]{display:none}
+.sf2 .f{margin:0}
+.pv2{border:2px dashed var(--line);border-radius:12px;padding:12px 14px;background:var(--sur)}
+.pv2 .tk{display:flex;align-items:center;gap:10px;background:light-dark(#fff4f3,#2a1210);border-bottom:2px solid #c4161c;border-radius:6px;overflow:hidden;font-weight:700}
+.pv2 .tk i{font-style:normal;background:#c4161c;color:#fff;padding:8px 12px}
+/* アクセス集計 */
+.sbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:18px 0 6px}
+.sbar h2{margin:0 auto 0 0;font-size:22px}
+.sbar select{font:inherit;font-size:15px;min-height:42px;padding:0 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.kp.s strong{font-size:30px}
+.kp.s button{cursor:default}
+.dlt{font-size:13px;font-weight:700}
+.ch{border:1px solid var(--line);border-radius:12px;padding:14px 16px 8px;margin:0 0 16px;background:var(--bg);position:relative}
+.ch h3{margin:0;font-size:17px}
+.ch .sub{margin:0 0 6px;font-size:13px;color:var(--mut)}
+.ch svg{display:block;width:100%;height:auto;overflow:visible}
+.ch svg text{fill:var(--mut);font-size:12px;font-family:inherit}
+.ch svg .gl{stroke:var(--line);stroke-width:1}
+.ch svg .bl{stroke:var(--mut);stroke-width:1}
+.ch svg .hz{fill:transparent;cursor:crosshair}
+.ch svg .bar{pointer-events:none}
+.ch svg .hz:hover+path,.ch svg .bar.on{filter:brightness(1.25)}
+.ch details{margin:4px 0 6px}.ch details summary{font-size:13px;color:var(--focus);font-weight:700;cursor:pointer}
+.ch table{font-size:13px;border-collapse:collapse;margin-top:6px}.ch td,.ch th{padding:3px 10px 3px 0;text-align:right}.ch th:first-child,.ch td:first-child{text-align:left}
+.tip{position:fixed;z-index:80;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;padding:6px 10px;border-radius:8px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.tip[hidden]{display:none}
+.rk{width:100%;border-collapse:collapse;font-size:15px}
+.rk td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ch .rk td,.ch .rk th{text-align:left;padding:7px 6px}
+.ch .rk td.n{text-align:right}
+.rk td.n{width:70px;text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.rk td.r{width:34px;color:var(--mut);font-size:13px}
+.rk .bw{height:10px;border-radius:0 4px 4px 0;background:var(--c,var(--politics));min-width:2px}
+.rk td.b{width:34%}
+.rk small{color:var(--mut);font-size:12px;margin-left:6px}
+.g2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+@media(max-width:900px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="ah"><div class="wrap">
+ <h1>DWAニュースデスク <span>管理画面</span></h1>
+ <div class="me" id="me" hidden><span id="meE"></span><button type="button" id="reload">↻ 最新にする</button><a id="sheetL" href="#" target="_blank" rel="noopener noreferrer">スプレッドシート ↗</a><a href="index.html" target="_blank" rel="noopener">サイト ↗</a><button type="button" id="logout">ログアウト</button></div>
+</div></header>
+
+<section id="login" class="wrap lg">
+ <div class="box">
+  <h2>管理者ログイン</h2>
+  <p>登録された管理者のGoogleアカウントでログインしてください。</p>
+  <div id="gbtn" style="min-height:44px"></div>
+  <p class="msg" id="lmsg" aria-live="polite"></p>
+ </div>
+</section>
+
+<div id="app" hidden>
+<nav class="at" aria-label="管理メニュー"><div class="wrap" role="tablist">
+ <button type="button" role="tab" data-t="home" aria-selected="true">概要</button>
+ <button type="button" role="tab" data-t="send" aria-selected="false">📣 速報配信</button>
+ <button type="button" role="tab" data-t="posts" aria-selected="false">📝 投稿審査<b id="nP"></b></button>
+ <button type="button" role="tab" data-t="contacts" aria-selected="false">✉️ 問い合わせ<b id="nC"></b></button>
+ <button type="button" role="tab" data-t="subs" aria-selected="false">👥 購読者</button>
+ <button type="button" role="tab" data-t="stats" aria-selected="false">📈 アクセス集計</button>
+</div></nav>
+<main class="wrap" id="main"></main>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="tip" id="tip" hidden></div>
+
+<script>
+(()=>{
+const D=window.DWA,esc=D.esc,$=id=>document.getElementById(id),CID=(D.cfg.GOOGLE_CLIENT_ID||"").trim();
+let token="",exp=0,DATA=null,TAB="home";
+const F={posts:"審査中",contacts:"未対応",subs:"すべて",q:""};
+const SC={"審査中":"#9a4a0b","公開":"#0a6e4c","非公開":"#4a5360","却下":"#b3261e","未対応":"#b3261e","対応中":"#9a4a0b","完了":"#0a6e4c","有効":"#0a6e4c","仮登録":"#9a4a0b","解除":"#4a5360"};
+const fmt=d=>{const m=String(d||"").match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);return m?`${+m[2]}/${+m[3]}${m[4]?` ${m[4]}:${m[5]}`:""}`:""};
+const st=s=>`<span class="st" style="--s:${SC[s]||"#4a5360"}">${esc(s)}</span>`;
+let tt;function toast(t){const e=$("toast");e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,3500)}
+const say=(el,t,ok)=>{el.className="msg"+(ok===true?" ok":ok===false?" ng":"");el.textContent=t};
+const decode=t=>{try{return JSON.parse(decodeURIComponent(escape(atob(t.split(".")[1].replace(/-/g,"+").replace(/_/g,"/")))))}catch(e){return{}}};
+
+/* ---- 通信 ---- */
+async function call(action,extra){
+ if(!token||Date.now()>exp-60000){logout("ログインの有効期限が切れました。もう一度ログインしてください。");throw new Error("再ログインが必要です")}
+ try{return await D.post(Object.assign({action,idToken:token},extra||{}))}
+ catch(e){if(/ログイン|管理者/.test(e.message))logout(e.message);throw e}
+}
+async function load(){
+ $("main").innerHTML=`<p class="empty">読み込み中…</p>`;
+ try{DATA=await call("admin_data");$("sheetL").href=DATA.info.sheet||"#";badges();render()}
+ catch(e){$("main").innerHTML=`<p class="empty">${esc(e.message)}</p>`}
+}
+function badges(){$("nP").textContent=DATA.posts.filter(p=>p.state==="審査中").length||"";$("nC").textContent=DATA.contacts.filter(c=>c.state==="未対応").length||""}
+
+/* ---- ログイン ---- */
+function onCred(r){
+ const p=decode(r.credential);token=r.credential;exp=(p.exp||0)*1000;
+ say($("lmsg"),"確認中…");
+ D.post({action:"admin_me",idToken:token}).then(j=>{
+  $("login").hidden=true;$("app").hidden=false;$("me").hidden=false;$("meE").textContent=j.email;load();
+ }).catch(e=>{token="";say($("lmsg"),e.message,false)});
+}
+function logout(msg){token="";DATA=null;$("app").hidden=true;$("me").hidden=true;$("login").hidden=false;if(msg)say($("lmsg"),msg,false);try{google.accounts.id.disableAutoSelect()}catch(e){}}
+$("logout").onclick=()=>logout("ログアウトしました。");
+$("reload").onclick=()=>{ST=null;if(TAB==="stats")loadStats(SV.month);else load()};
+if(!D.READY||!/\.apps\.googleusercontent\.com$/.test(CID))say($("lmsg"),D.IS_CLAUDE?"このプレビュー（claude.ai）では管理画面を使えません。公開サイトの admin.html から開いてください。":"config.js の設定（API_URL・GOOGLE_CLIENT_ID）が必要です。",false);
+else{const s=document.createElement("script");s.src="https://accounts.google.com/gsi/client";s.async=true;
+ s.onload=()=>{google.accounts.id.initialize({client_id:CID,callback:onCred,auto_select:true,itp_support:true});google.accounts.id.renderButton($("gbtn"),{theme:"filled_blue",size:"large",text:"signin_with",shape:"pill",locale:"ja"});google.accounts.id.prompt()};
+ s.onerror=()=>say($("lmsg"),"Googleのログイン部品を読み込めませんでした。",false);document.head.appendChild(s)}
+
+/* ---- タブ ---- */
+document.querySelectorAll(".at [data-t]").forEach(b=>b.onclick=()=>go(b.dataset.t));
+function go(t){if(t==='stats'&&!ST){TAB=t;document.querySelectorAll('.at [data-t]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));return loadStats('')}TAB=t;F.q="";document.querySelectorAll(".at [data-t]").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));render();window.scrollTo({top:0})}
+function render(){if(!DATA)return;({home,send,posts,contacts,subs,stats})[TAB]()}
+const flt=(k,opts)=>`<div class="flt">${opts.map(o=>`<button type="button" data-f="${k}" data-v="${esc(o)}" aria-pressed="${F[k]===o}">${esc(o)}<span style="font-weight:400"> ${cnt(k,o)}</span></button>`).join("")}</div>`;
+function cnt(k,o){const L=k==="posts"?DATA.posts:k==="contacts"?DATA.contacts:DATA.subs;return o==="すべて"?L.length:L.filter(x=>x.state===o).length}
+function wire(){
+ document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{F[b.dataset.f]=b.dataset.v;render()});
+ const q=$("q");if(q){q.oninput=()=>{F.q=q.value;const p=q.selectionStart;render();const n=$("q");n.focus();n.setSelectionRange(p,p)}}
+}
+const hit=(o,keys)=>!F.q||keys.map(k=>o[k]||"").join(" ").toLowerCase().includes(F.q.toLowerCase());
+
+/* 概要 */
+function home(){
+ const i=DATA.info,pp=DATA.posts.filter(p=>p.state==="審査中").length,cc=DATA.contacts.filter(c=>c.state==="未対応").length;
+ const last=DATA.news[0];
+ $("main").innerHTML=`<div class="kp">
+ <button data-go="posts" style="--c:var(--intl)"><small>審査待ちの投稿</small><strong>${pp}</strong><span>件　→ 投稿審査へ</span></button>
+ <button data-go="contacts" style="--c:var(--conflict)"><small>未対応の問い合わせ</small><strong>${cc}</strong><span>件　→ 問い合わせへ</span></button>
+ <button data-go="subs" style="--c:var(--economy)"><small>速報メール 有効登録者</small><strong>${i.active}</strong><span>人（確認待ち ${i.pending}人）</span></button>
+ <button data-go="send" style="--c:var(--politics)"><small>今日あと送れるメール</small><strong>${i.quota}</strong><span>通　→ 速報配信へ</span></button></div>
+ <div class="g2"><div class="box" style="margin:0"><h2>新しい問い合わせ</h2>${DATA.contacts.slice(0,5).map(c=>`<p style="margin:0 0 8px">${st(c.state)} <b>${esc(c.kind)}</b>　<span class="note">${fmt(c.date)}</span><br><span class="note">${esc(String(c.message).slice(0,60))}${String(c.message).length>60?"…":""}</span></p>`).join("")||`<p class="note">まだありません</p>`}</div>
+ <div class="box" style="margin:0"><h2>新しい投稿</h2>${DATA.posts.slice(0,5).map(p=>`<p style="margin:0 0 8px">${st(p.state)} <b>${esc(p.title)}</b><br><span class="note">${esc(p.name)}｜${fmt(p.date)}</span></p>`).join("")||`<p class="note">まだありません</p>`}
+ <h2 style="margin-top:18px">最後の速報</h2>${last?`<p style="margin:0"><b>${esc(last.title)}</b><br><span class="note">${fmt(last.date)}｜メール ${last.sent||0}通｜${last.site?"サイト表示":"サイト非表示"}</span></p>`:`<p class="note">まだ配信していません</p>`}</div></div>`;
+ document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
+}
+
+/* 速報配信 */
+function send(){
+ const i=DATA.info;
+ $("main").innerHTML=`<div class="g2" style="margin-top:20px"><form class="box f sf2" id="sf" novalidate style="margin:0">
+ <h2>📣 速報を配信する</h2>
+ <p class="note" style="margin:0">配信先（有効）<b>${i.active}</b>人／今日あと送れるメール <b>${i.quota}</b>通${i.active>i.quota?`<br><b style="color:var(--ng)">⚠ 今日の上限により ${i.quota}人までしか送れません。</b>`:""}</p>
+ <label for="t" class="req">見出し<span class="cnt" id="tc">0/100</span></label><input type="text" id="t" maxlength="100" placeholder="例：〇〇で震度5強　津波の心配なし">
+ <label for="b">本文<small>メールに載ります</small></label><textarea id="b" maxlength="3000" style="min-height:140px" placeholder="要点を2〜3文で。出典がある場合は報道機関名も。"></textarea>
+ <label for="u">リンクURL<small>元記事・公式発表など</small></label><input type="url" id="u" placeholder="https://">
+ <div class="ck"><input type="checkbox" id="site" checked><label for="site" style="margin:0">サイトの速報欄に表示（48時間）</label></div>
+ <div class="ck"><input type="checkbox" id="mail" checked><label for="mail" style="margin:0">登録者にメール配信</label></div>
+ <div class="ops"><button type="button" id="tst" class="btn sub" style="min-height:48px">自分あてにテスト送信</button><button type="submit" id="go" class="btn red" style="min-height:48px">配信する</button></div>
+ <p class="msg" id="smsg" aria-live="polite"></p></form>
+ <div><div class="pv2"><p class="note" style="margin:0 0 6px">サイトでの見え方（プレビュー）</p><div class="tk"><i>速報</i><span id="pvT">見出しを入力すると表示されます</span></div></div>
+ <div class="box" style="margin-top:16px"><h2>配信履歴</h2>${DATA.news.slice(0,30).map(n=>`<p style="margin:0 0 10px"><b>${esc(n.title)}</b><br><span class="note">${fmt(n.date)}｜メール ${n.sent||0}通｜${n.site?"サイト表示":"サイト非表示"}${n.by?`｜${esc(n.by)}`:""}</span></p>`).join("")||`<p class="note">まだ配信していません</p>`}</div></div></div>`;
+ const t=$("t");t.oninput=()=>{$("tc").textContent=t.value.length+"/100";$("pvT").textContent="🔴 "+(t.value||"見出しを入力すると表示されます")};
+ const form=test=>({title:t.value.trim(),body:$("b").value.trim(),url:$("u").value.trim(),toSite:$("site").checked,toMail:$("mail").checked,test});
+ const m=$("smsg"),busy=b=>{$("tst").disabled=$("go").disabled=b};
+ $("tst").onclick=async()=>{const f=form(true);if(!f.title)return say(m,"見出しを入力してください。",false);busy(true);say(m,"送信中…");
+  try{await call("admin_send",{form:f});say(m,`テストメールを ${$("meE").textContent} に送りました。`,true)}catch(e){say(m,e.message,false)}busy(false)};
+ $("sf").onsubmit=async e=>{e.preventDefault();const f=form(false);
+  if(!f.title)return say(m,"見出しを入力してください。",false);
+  if(f.url&&!/^https?:\/\//.test(f.url))return say(m,"リンクURLは http から始まる形で入力してください。",false);
+  if(!f.toSite&&!f.toMail)return say(m,"「サイトに表示」か「メール配信」のどちらかを選んでください。",false);
+  const n=f.toMail?Math.min(i.active,i.quota):0;
+  if(!confirm(`この内容で配信します。取り消しはできません。\n\n「${f.title}」\n\nサイト表示：${f.toSite?"する":"しない"}\nメール：${f.toMail?n+"人":"送らない"}`))return;
+  busy(true);say(m,"配信中…（人数が多いと1分ほどかかります）");
+  try{const r=await call("admin_send",{form:f});toast("配信しました");await load();go("send");say($("smsg"),`配信しました。メール ${r.sent}通${r.skipped?`（未送信 ${r.skipped}人：上限のため）`:""}／サイト表示：${r.toSite?"する（1〜2分で反映）":"しない"}`,true)}
+  catch(e2){say(m,e2.message,false);busy(false)}};
+}
+
+/* 投稿審査 */
+function posts(){
+ const L=DATA.posts.filter(p=>(F.posts==="すべて"||p.state===F.posts)&&hit(p,["title","body","name","account","place","cat"]));
+ $("main").innerHTML=`<div class="bar2"><h2>投稿審査</h2>${flt("posts",["審査中","公開","非公開","却下","すべて"])}<input class="sch" id="q" type="search" placeholder="投稿を検索" value="${esc(F.q)}"></div>
+ <p class="note" style="margin:0 0 12px">「公開」にすると写真が公開設定になり、2分ほどでサイトの「読者投稿」に載ります。投稿者にもお知らせメールが届きます。</p>
+ ${L.map(p=>{const img=p.thumb||p.image;return `<article class="it${img?" wi":""}" data-id="${esc(p.id)}">${img?`<div class="ph"><img class="pim" src="${esc(img)}" alt="投稿写真" loading="lazy" referrerpolicy="no-referrer"></div>`:""}<div style="display:grid;gap:8px">
+ <div class="mt">${st(p.state)}<span>${esc(p.cat)}</span><span>受付 ${fmt(p.date)}</span>${p.published?`<span>公開 ${fmt(p.published)}</span>`:""}<span>${esc(p.id)}</span></div>
+ <h3>${esc(p.title)}</h3>
+ <div class="mt"><span>掲載名：<b>${esc(p.name)}</b></span><span>アカウント：${esc(p.account)}</span>${p.place?`<span>📍${esc(p.place)}</span>`:""}${/^https?:/.test(p.ref||"")?`<a href="${esc(p.ref)}" target="_blank" rel="noopener noreferrer">参考URL ↗</a>`:""}</div>
+ <details${p.state==="審査中"?" open":""}><summary>本文（${String(p.body).length}字）</summary><p class="tx">${esc(p.body)}</p></details>
+ <div class="ops">${["公開","非公開","却下","審査中"].map(s=>`<button type="button" data-ps="${s}" style="--s:${SC[s]}" aria-pressed="${p.state===s}">${s==="公開"?"✓ 公開する":s==="審査中"?"審査中に戻す":s}</button>`).join("")}<a href="mailto:${esc(p.account)}?subject=${encodeURIComponent("【DWAニュースデスク】ご投稿について（"+p.id+"）")}">✉ 投稿者に連絡</a></div>
+ <div class="memo"><input type="text" value="${esc(p.memo||"")}" placeholder="管理メモ（サイトには出ません）" aria-label="管理メモ"><div class="ops"><button type="button" data-pm>メモを保存</button></div></div>
+ </div></article>`}).join("")||`<p class="empty">該当する投稿はありません。</p>`}`;
+ wire();
+ document.querySelectorAll("[data-ps]").forEach(b=>b.onclick=async()=>{const a=b.closest("[data-id]"),id=a.dataset.id,s=b.dataset.ps;
+  if(s==="公開"&&!confirm("この投稿をサイトに公開します。よろしいですか？"))return;
+  a.querySelectorAll("button").forEach(x=>x.disabled=true);
+  try{await call("admin_post",{id,state:s});const p=DATA.posts.find(x=>x.id===id);p.state=s;if(s==="公開"&&!p.published)p.published=new Date().toISOString().slice(0,16);toast(`「${s}」にしました`);badges();render()}
+  catch(e){toast(e.message);a.querySelectorAll("button").forEach(x=>x.disabled=false)}});
+ document.querySelectorAll("[data-pm]").forEach(b=>b.onclick=async()=>{const a=b.closest("[data-id]"),v=a.querySelector(".memo input").value;b.disabled=true;
+  try{await call("admin_post",{id:a.dataset.id,memo:v});DATA.posts.find(x=>x.id===a.dataset.id).memo=v;toast("メモを保存しました")}catch(e){toast(e.message)}b.disabled=false});
+}
+
+/* 問い合わせ */
+function contacts(){
+ const L=DATA.contacts.filter(c=>(F.contacts==="すべて"||c.state===F.contacts)&&hit(c,["kind","name","email","message","memo","id"]));
+ $("main").innerHTML=`<div class="bar2"><h2>問い合わせ</h2>${flt("contacts",["未対応","対応中","完了","すべて"])}<input class="sch" id="q" type="search" placeholder="問い合わせを検索" value="${esc(F.q)}"></div>
+ ${L.map(c=>`<article class="it" data-id="${esc(c.id)}"><div class="mt">${st(c.state)}<b style="color:var(--ink)">${esc(c.kind)}</b><span>${fmt(c.date)}</span><span>${esc(c.id)}</span></div>
+ <div class="mt"><span>お名前：${esc(c.name||"（なし）")}</span><span>メール：${c.email?`<a href="mailto:${esc(c.email)}?subject=${encodeURIComponent("Re: お問い合わせ（"+c.id+"）｜DWAニュースデスク")}">${esc(c.email)}</a>`:"（なし）"}</span></div>
+ <p class="tx">${esc(c.message)}</p>
+ <div class="ops">${["未対応","対応中","完了"].map(s=>`<button type="button" data-cs="${s}" style="--s:${SC[s]}" aria-pressed="${c.state===s}">${s}</button>`).join("")}${c.email?`<a href="mailto:${esc(c.email)}?subject=${encodeURIComponent("Re: お問い合わせ（"+c.id+"）｜DWAニュースデスク")}">✉ 返信する</a>`:""}</div>
+ <div class="memo"><input type="text" value="${esc(c.memo||"")}" placeholder="対応メモ（例：12/3 電話で回答済み）" aria-label="対応メモ"><div class="ops"><button type="button" data-cm>メモを保存</button></div></div></article>`).join("")||`<p class="empty">該当する問い合わせはありません。</p>`}`;
+ wire();
+ document.querySelectorAll("[data-cs]").forEach(b=>b.onclick=async()=>{const a=b.closest("[data-id]"),id=a.dataset.id,s=b.dataset.cs;a.querySelectorAll("button").forEach(x=>x.disabled=true);
+  try{await call("admin_contact",{id,state:s});DATA.contacts.find(x=>x.id===id).state=s;toast(`「${s}」にしました`);badges();render()}catch(e){toast(e.message);a.querySelectorAll("button").forEach(x=>x.disabled=false)}});
+ document.querySelectorAll("[data-cm]").forEach(b=>b.onclick=async()=>{const a=b.closest("[data-id]"),v=a.querySelector(".memo input").value;b.disabled=true;
+  try{await call("admin_contact",{id:a.dataset.id,memo:v});DATA.contacts.find(x=>x.id===a.dataset.id).memo=v;toast("メモを保存しました")}catch(e){toast(e.message)}b.disabled=false});
+}
+
+/* 購読者 */
+function subs(){
+ const i=DATA.info,L=DATA.subs.filter(s=>(F.subs==="すべて"||s.state===F.subs)&&hit(s,["email"]));
+ $("main").innerHTML=`<div class="bar2"><h2>速報メール 購読者</h2>${flt("subs",["すべて","有効","仮登録","解除"])}<input class="sch" id="q" type="search" placeholder="メールアドレスで検索" value="${esc(F.q)}"></div>
+ <p class="note" style="margin:0 0 10px">有効 ${i.active}人／確認待ち ${i.pending}人／解除 ${i.off}人。配信されるのは「有効」の人だけです。本人から削除の依頼があった場合は「削除」で記録ごと消せます。</p>
+ <div style="overflow-x:auto"><table class="tb"><thead><tr><th>メールアドレス</th><th>状態</th><th>登録</th><th>確認</th><th>解除</th><th>操作</th></tr></thead><tbody>
+ ${L.map(s=>`<tr data-e="${esc(s.email)}"><td class="e">${esc(s.email)}</td><td>${st(s.state)}</td><td>${fmt(s.date)}</td><td>${fmt(s.confirmed)}</td><td>${fmt(s.off)}</td><td><div class="ops">${s.state==="有効"?`<button type="button" data-ss="解除">配信停止</button>`:`<button type="button" data-ss="有効">有効にする</button>`}<button type="button" data-sd>削除</button></div></td></tr>`).join("")||`<tr><td colspan="6" class="empty">該当する登録者はいません。</td></tr>`}
+ </tbody></table></div>`;
+ wire();
+ document.querySelectorAll("[data-ss]").forEach(b=>b.onclick=async()=>{const r=b.closest("[data-e]"),e=r.dataset.e,s=b.dataset.ss;
+  if(s==="有効"&&!confirm(`${e} を配信先（有効）にします。\nご本人の同意が取れている場合だけ実行してください。`))return;b.disabled=true;
+  try{await call("admin_sub",{email:e,state:s});const x=DATA.subs.find(v=>v.email===e);x.state=s;if(s==="有効")x.off="";else x.off=new Date().toISOString().slice(0,16);recount();toast(`「${s}」にしました`);render()}catch(err){toast(err.message);b.disabled=false}});
+ document.querySelectorAll("[data-sd]").forEach(b=>b.onclick=async()=>{const e=b.closest("[data-e]").dataset.e;if(!confirm(`${e} の登録記録を削除します。元に戻せません。`))return;b.disabled=true;
+  try{await call("admin_sub",{email:e,remove:true});DATA.subs=DATA.subs.filter(v=>v.email!==e);recount();toast("削除しました");render()}catch(err){toast(err.message);b.disabled=false}});
+}
+
+/* ---- アクセス集計 ---- */
+let ST=null,SV={month:"",view:"month",cq:""};
+const nf=n=>Number(n||0).toLocaleString("ja-JP");
+const mlabel=m=>`${+m.slice(0,4)}年${+m.slice(5,7)}月`;
+function nice(v){if(v<=4)return 4;const p=Math.pow(10,Math.floor(Math.log10(v))),f=v/p;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p}
+/* 縦棒グラフ（1系列）。棒は基線から立ち上がり、上端だけ角丸。ホバーで値を表示 */
+function barChart(pts,o){
+ const W=820,H=o.h||220,L=44,R=8,Tp=12,B=26,iw=W-L-R,ih=H-Tp-B,n=pts.length||1,slot=iw/n,bw=Math.max(2,Math.min(40,slot-2)),mx=nice(Math.max(1,...pts.map(p=>p.v||0)));
+ const y=v=>Tp+ih-(v/mx)*ih;let g="";
+ for(let i=0;i<=4;i++){const v=mx*i/4,yy=y(v);g+=`<line class="${i?"gl":"bl"}" x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}"/><text x="${L-6}" y="${yy+4}" text-anchor="end">${nf(v)}</text>`}
+ const every=Math.ceil(n/(o.maxLabels||16));
+ pts.forEach((p,i)=>{const x=L+i*slot+(slot-bw)/2,v=p.v||0,top=y(v),base=Tp+ih,h=base-top,r=Math.min(4,bw/2,h);
+  if(i%every===0||i===n-1)g+=`<text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${esc(p.x)}</text>`;
+  g+=`<rect class="hz" x="${L+i*slot}" y="${Tp}" width="${slot}" height="${ih}" data-tip="${esc(p.tip||p.x)}：${nf(v)}${esc(o.unit||"")}"/>`;
+  if(v>0)g+=`<path class="bar" fill="${o.color}" d="M${x},${base}V${top+r}Q${x},${top} ${x+r},${top}H${x+bw-r}Q${x+bw},${top} ${x+bw},${top+r}V${base}Z"/>`});
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria)}">${g}</svg>`;
+}
+function chartBox(title,sub,pts,o){
+ return `<figure class="ch" style="margin:0 0 16px"><h3>${esc(title)}</h3><p class="sub">${esc(sub)}</p>${barChart(pts,Object.assign({aria:title},o))}
+ <details><summary>表で見る</summary><table><thead><tr><th>${esc(o.col||"期間")}</th><th>${esc(o.name||"回数")}</th></tr></thead><tbody>${pts.map(p=>`<tr><td>${esc(p.tip||p.x)}</td><td>${nf(p.v)}</td></tr>`).join("")}</tbody></table></details></figure>`;
+}
+function rankTable(list,o){
+ const mx=Math.max(1,...list.map(r=>r.n)),tot=list.reduce((a,r)=>a+r.n,0)||1;
+ return `<table class="rk"><tbody>${list.map((r,i)=>{const [a,b]=String(r.k).split("｜");return `<tr><td class="r">${i+1}</td><td>${esc(a)}${b?`<small>${esc(b)}</small>`:""}</td><td class="b"><div class="bw" style="width:${(r.n/mx*100).toFixed(1)}%;--c:${o.color}"></div></td><td class="n">${nf(r.n)}<br><small style="margin:0">${(r.n/tot*100).toFixed(1)}%</small></td></tr>`}).join("")||`<tr><td class="empty" colspan="4">まだデータがありません</td></tr>`}</tbody></table>`;
+}
+async function loadStats(month){
+ $("main").innerHTML=`<p class="empty">集計を読み込み中…</p>`;
+ try{ST=await call("admin_stats",{month:month||""});SV.month=ST.month;stats()}catch(e){$("main").innerHTML=`<p class="empty">${esc(e.message)}</p>`}
+}
+function stats(){
+ if(!ST||(SV.month&&ST.month!==SV.month&&!ST.loading)){if(!ST)return loadStats("");}
+ const S=ST,isY=SV.view==="year",cur=S.year.find(y=>y.m===S.month)||{pv:0,uv:0,clicks:0},idx=S.year.findIndex(y=>y.m===S.month),prev=idx>0?S.year[idx-1]:null;
+ const inProg=S.month===S.today.slice(0,7);const dl=(a,b)=>{if(inProg)return `<span class="dlt" style="color:var(--mut)">集計中（前月の合計 ${b!=null?nf(b):"—"}）</span>`;if(!b)return `<span class="dlt" style="color:var(--mut)">前月データなし</span>`;const d=a-b,p=b?Math.round(d/b*100):null;return `<span class="dlt" style="color:${d>=0?"var(--ok)":"var(--ng)"}">${d>=0?"▲":"▼"} ${nf(Math.abs(d))}${p!=null?`（${d>=0?"+":""}${p}%）`:""} 前月比</span>`};
+ const yT=S.year.reduce((a,y)=>({pv:a.pv+y.pv,uv:a.uv+y.uv,clicks:a.clicks+y.clicks}),{pv:0,uv:0,clicks:0});
+ let notrk=false;try{notrk=localStorage.getItem("dwa-notrack")==="1"}catch(e){}
+ const head=`<div class="sbar"><h2>📈 アクセス集計</h2>
+ <div class="flt"><button type="button" data-v="month" aria-pressed="${!isY}">月別</button><button type="button" data-v="year" aria-pressed="${isY}">12か月</button></div>
+ ${isY?"":`<label class="hp" for="msel">表示する月</label><select id="msel">${S.months.slice().reverse().map(m=>`<option value="${m}"${m===S.month?" selected":""}>${mlabel(m)}</option>`).join("")}</select>`}</div>`;
+ let html=head;
+ if(!isY){
+  const lastDay=S.month===S.today.slice(0,7)?+S.today.slice(8,10):S.days.length;
+  const shown=S.days;
+  html+=`<div class="kp s">
+  <button type="button" style="--c:var(--politics)"><small>ページ表示（PV）</small><strong>${nf(cur.pv)}</strong>${dl(cur.pv,prev&&prev.pv)}</button>
+  <button type="button" style="--c:var(--economy)"><small>訪問者（月）</small><strong>${nf(cur.uv)}</strong>${dl(cur.uv,prev&&prev.uv)}</button>
+  <button type="button" style="--c:var(--intl)"><small>ボタン・リンクのクリック</small><strong>${nf(cur.clicks)}</strong>${dl(cur.clicks,prev&&prev.clicks)}</button>
+  <button type="button" style="--c:var(--crime)"><small>1日平均PV</small><strong>${nf(Math.round(cur.pv/Math.max(1,lastDay)))}</strong><span>${mlabel(S.month)}の${lastDay}日間</span></button></div>
+  ${chartBox(`日別ページ表示（PV）｜${mlabel(S.month)}`,"1日ごとのページ表示回数",shown.map(d=>({x:String(+d.d.slice(8)),tip:`${+d.d.slice(5,7)}/${+d.d.slice(8)}`,v:d.pv})),{color:"var(--politics)",unit:"回",col:"日付",name:"PV",maxLabels:31})}
+  ${chartBox(`日別訪問者｜${mlabel(S.month)}`,"その日にサイトを開いたブラウザの数（同じ端末は1日1回と数えます）",shown.map(d=>({x:String(+d.d.slice(8)),tip:`${+d.d.slice(5,7)}/${+d.d.slice(8)}`,v:d.uv})),{color:"var(--economy)",unit:"人",col:"日付",name:"訪問者",h:180,maxLabels:31})}
+  <div class="g2"><div class="ch"><h3>ページ別の表示回数</h3><p class="sub">${mlabel(S.month)}</p>${rankTable(S.pages,{color:"var(--politics)"})}</div>
+  <div class="ch"><h3>ボタン・リンク別のクリック数</h3><p class="sub">${mlabel(S.month)}・上位60件（右の小さな文字はクリックされたページ）</p>
+  <input class="sch" id="cq" type="search" placeholder="ボタン名で絞り込み" value="${esc(SV.cq)}" style="width:100%;margin:0 0 8px">
+  ${rankTable(S.clicks.filter(r=>!SV.cq||r.k.toLowerCase().includes(SV.cq.toLowerCase())),{color:"var(--intl)"})}</div></div>`;
+ }else{
+  const ms=S.year.map(y=>({x:`${+y.m.slice(5)}月`,tip:mlabel(y.m),v:y.pv}));
+  html+=`<div class="kp s">
+  <button type="button" style="--c:var(--politics)"><small>12か月のPV合計</small><strong>${nf(yT.pv)}</strong><span>${mlabel(S.months[0])}〜${mlabel(S.months[11])}</span></button>
+  <button type="button" style="--c:var(--economy)"><small>訪問者（月）の合計</small><strong>${nf(yT.uv)}</strong><span>各月の訪問者数の合計</span></button>
+  <button type="button" style="--c:var(--intl)"><small>クリック合計</small><strong>${nf(yT.clicks)}</strong><span>ボタン・リンク</span></button>
+  <button type="button" style="--c:var(--crime)"><small>月平均PV</small><strong>${nf(Math.round(yT.pv/12))}</strong><span>12か月の平均</span></button></div>
+  ${chartBox("月別ページ表示（PV）｜直近12か月","1か月ごとのページ表示回数",ms,{color:"var(--politics)",unit:"回",col:"月",name:"PV"})}
+  ${chartBox("月別訪問者｜直近12か月","その月にサイトを開いたブラウザの数",S.year.map(y=>({x:`${+y.m.slice(5)}月`,tip:mlabel(y.m),v:y.uv})),{color:"var(--economy)",unit:"人",col:"月",name:"訪問者",h:180})}
+  ${chartBox("月別クリック数｜直近12か月","ボタン・リンクが押された回数",S.year.map(y=>({x:`${+y.m.slice(5)}月`,tip:mlabel(y.m),v:y.clicks})),{color:"var(--intl)",unit:"回",col:"月",name:"クリック",h:180})}
+  <div class="g2"><div class="ch"><h3>ページ別の表示回数（12か月）</h3><p class="sub">${mlabel(S.months[0])}〜${mlabel(S.months[11])}</p>${rankTable(S.yearPages,{color:"var(--politics)"})}</div>
+  <div class="ch"><h3>ボタン・リンク別のクリック数（12か月）</h3><p class="sub">上位60件</p>
+  <input class="sch" id="cq" type="search" placeholder="ボタン名で絞り込み" value="${esc(SV.cq)}" style="width:100%;margin:0 0 8px">
+  ${rankTable(S.yearClicks.filter(r=>!SV.cq||r.k.toLowerCase().includes(SV.cq.toLowerCase())),{color:"var(--intl)"})}</div></div>`;
+ }
+ html+=`<div class="box s"><h2 style="font-size:17px">集計について</h2><ul class="note" style="margin:0">
+ <li>集計は10分ごとにまとめて記録されます。この画面を開いたときは最新の分まで反映します。</li>
+ <li>データはスプレッドシートの「アクセス(日別)」に日ごとに、月が終わると「アクセス(月別)」に1か月分ずつ集積されます。日別の記録は約13か月分を残し、それより古いものは月別の集計だけが残ります。</li>
+ <li>氏名やIPアドレスなど個人を特定する情報は記録していません。ブラウザの「トラッキング拒否」設定がオンの方は数えていません。</li></ul>
+ <div class="ck" style="margin-top:10px"><input type="checkbox" id="ntk"${notrk?" checked":""}><label for="ntk" style="margin:0">この端末（ブラウザ）からのアクセスを集計に含めない<small style="display:block;font-weight:400;color:var(--mut)">管理者ご自身の確認作業で数字が増えないようにします。</small></label></div></div>`;
+ $("main").innerHTML=html;
+ document.querySelectorAll(".sbar [data-v]").forEach(b=>b.onclick=()=>{SV.view=b.dataset.v;SV.cq="";stats()});
+ const ms=$("msel");if(ms)ms.onchange=()=>loadStats(ms.value);
+ const cq=$("cq");if(cq)cq.oninput=()=>{SV.cq=cq.value;const p=cq.selectionStart;stats();const n=$("cq");n.focus();n.setSelectionRange(p,p)};
+ $("ntk").onchange=e=>{try{e.target.checked?localStorage.setItem("dwa-notrack","1"):localStorage.removeItem("dwa-notrack")}catch(err){}toast(e.target.checked?"この端末のアクセスを集計から外しました":"この端末のアクセスも集計します")};
+ tipWire();
+}
+function tipWire(){
+ const tp=$("tip");
+ document.querySelectorAll(".ch [data-tip]").forEach(r=>{
+  r.onmousemove=e=>{tp.textContent=r.dataset.tip;tp.hidden=false;const w=tp.offsetWidth;tp.style.left=Math.min(innerWidth-w-8,Math.max(8,e.clientX-w/2))+"px";tp.style.top=(e.clientY-44)+"px";const b=r.nextElementSibling;if(b&&b.classList.contains("bar"))b.classList.add("on")};
+  r.onmouseleave=()=>{tp.hidden=true;const b=r.nextElementSibling;if(b&&b.classList.contains("bar"))b.classList.remove("on")};
+  r.ontouchstart=e=>{const t=e.touches[0];r.onmousemove({clientX:t.clientX,clientY:t.clientY});clearTimeout(r._t);r._t=setTimeout(()=>r.onmouseleave(),1800)};
+ });
+}
+function recount(){const c=s=>DATA.subs.filter(v=>v.state===s).length;DATA.info.active=c("有効");DATA.info.pending=c("仮登録");DATA.info.off=c("解除")}
+})();
+</script>
+</body>
+</html>

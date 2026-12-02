@@ -69,7 +69,56 @@ ${long ? `<p class="pv">${esc(String(p.body).slice(0, 150))}…</p><details><sum
     return l;
   }
 
-  window.DWA = { cfg: C, READY, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
+
+  /* アクセス集計（ページ表示とボタン・リンクのクリック回数。個人を特定する情報は送りません） */
+  const PAGE = (() => { const f = (location.pathname.split("/").pop() || "index.html").replace(/\.html$/, ""); return { index: "top", project: "project", post: "post", contact: "contact", admin: "admin" }[f] || "other"; })();
+  let TRK = READY && PAGE !== "admin" && navigator.doNotTrack !== "1";
+  try { if (localStorage.getItem("dwa-notrack") === "1") TRK = false; } catch (e) {}
+  function beacon(o) {
+    if (!TRK) return;
+    o.action = "hit"; o.p = PAGE;
+    const body = JSON.stringify(o);
+    try { if (navigator.sendBeacon && navigator.sendBeacon(C.API_URL, new Blob([body], { type: "text/plain;charset=UTF-8" }))) return; } catch (e) {}
+    try { fetch(C.API_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=UTF-8" }, body }); } catch (e) {}
+  }
+  const T = s => String(s || "").replace(/\s+/g, " ").replace(/\s*↗\s*$/, "").trim();
+  function label(el) {
+    if (el.dataset && el.dataset.trk) return el.dataset.trk;
+    const c = sel => el.closest(sel);
+    if (c("#tr")) return "速報テロップ";
+    if (c(".tabs")) return "タブ:" + T(el.textContent).replace(/\s*\d+$/, "");
+    if (el.classList.contains("shr")) return "共有ボタン";
+    if (c("#shp")) return "共有:" + T(el.textContent);
+    if (el.matches("a.src,a.more")) { const tg = el.closest("article,section") && el.closest("article,section").querySelector(".tag"); return "元記事リンク:" + T(tg ? tg.textContent : "記事"); }
+    if (c("#tools")) return "メニュー:" + T((el.querySelector("b") || el).textContent);
+    if (c(".dwal")) return "公式リンク:" + T((el.querySelector("small") || el).textContent);
+    if (c(".links")) return "防災リンク:" + T(el.textContent);
+    if (c(".pjl")) return "犯罪抑止プロジェクト（トップの案内）";
+    if (c(".subw")) return "速報メール登録";
+    if (c(".heads li")) return "各分野の主なニュース";
+    if (c(".mtabs")) return "メニュー切替:" + T(el.textContent);
+    if (c(".snav")) return "ナビ:" + T(el.textContent);
+    if (c(".arcl")) return "アーカイブ記事リンク";
+    if (c(".pc")) return "読者投稿内リンク";
+    if (c(".nl")) return "特設ページ:犯罪ニュース";
+    if (c(".tel")) return "相談先:" + T((el.querySelector("b") || el).textContent);
+    if (c(".join")) return "参加:" + T((el.querySelector("b") || el).textContent).replace(/^\W+/, "");
+    return T(el.getAttribute("aria-label") || el.textContent).slice(0, 30) || "（名前なし）";
+  }
+  if (TRK) {
+    try {
+      const now = new Date(), d = now.toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }), m = d.slice(0, 7);
+      let u = 0, mo = 0;
+      try { if (localStorage.getItem("dwa-v-d") !== d) { u = 1; localStorage.setItem("dwa-v-d", d); } if (localStorage.getItem("dwa-v-m") !== m) { mo = 1; localStorage.setItem("dwa-v-m", m); } } catch (e) {}
+      beacon({ t: "pv", u, m: mo });
+    } catch (e) {}
+    document.addEventListener("click", e => {
+      const el = e.target.closest && e.target.closest("a,button,summary,[role=tab]");
+      if (!el || el.closest("[data-notrk]")) return;
+      beacon({ t: "c", k: label(el) });
+    }, true);
+  }
+  window.DWA = { cfg: C, READY, PAGE, beacon, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
   const run = () => document.querySelectorAll("[data-dwa-sub]").forEach(mountSub);
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();
