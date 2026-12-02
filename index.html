@@ -103,6 +103,26 @@ a{color:inherit}
 .tl b{display:block;font-size:16px;line-height:1.45}
 .tl small{display:block;color:var(--mut);font-size:13px;line-height:1.5;margin-top:2px}
 .pp h4{font-size:16px;margin:18px 0 4px}
+.drw .hd{z-index:3}
+.mtabs button{flex:1 1 auto;white-space:nowrap;padding:0 10px}
+.org .ocopy{display:inline-block;margin:0 0 8px;padding:2px 12px;border-radius:999px;background:#0f2245;color:#fff;font-weight:700;font-size:14px;letter-spacing:.04em}
+.org .otag{margin:0 0 10px;font-weight:700;font-size:16px;line-height:1.6}.org .otag small{font-weight:400;color:var(--mut)}
+.ostf small.q{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}.ostf small.q b{display:inline;font-size:12px;margin-right:6px;color:var(--ink)}
+.org h4{padding-bottom:4px;border-bottom:2px solid var(--line)}
+.org dl{grid-template-columns:6em minmax(0,1fr)}
+.org dd small{color:var(--mut)}
+.ostf{list-style:none!important;padding:0!important;display:grid;gap:8px}
+.ostf li{border:1px solid var(--line);border-left:5px solid var(--politics);border-radius:10px;padding:10px 12px;background:var(--sur);margin:0!important}
+.ostf b{display:block;font-size:16px}.ostf span{display:block;font-size:14px;font-weight:700;color:var(--mut)}.ostf small{display:block;font-size:13px;color:var(--mut)}
+.ohis{list-style:none;padding:0;margin:6px 0;border-left:3px solid var(--line)}
+.ohis li{position:relative;padding:0 0 12px 16px;margin:0!important}
+.ohis li::before{content:"";position:absolute;left:-8px;top:.45em;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--politics)}
+.ohis li.goal::before{background:var(--conflict);border-color:var(--conflict)}
+.ohis time{display:block;font-weight:700;font-size:14px;color:var(--politics)}
+.ohis li.goal time{color:var(--conflict)}
+.ohis span{display:block;font-size:15px;line-height:1.7}
+.olk{list-style:none!important;padding:0!important;display:grid;gap:6px}
+.olk a{display:flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:700;background:var(--sur)}
 .pp p,.pp li{font-size:15px;line-height:1.8;margin:0 0 6px}
 .pp ul{padding-left:1.3em;margin:0 0 6px}
 .ct dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px 12px;margin:8px 0 14px;font-size:15px}
@@ -246,11 +266,72 @@ footer p{margin:0 0 6px;max-width:70em}
   <div class="hd"><h2 id="mh">メニュー</h2><button type="button" class="x" id="mc">閉じる ✕</button></div>
   <div class="mtabs" role="tablist">
    <button type="button" role="tab" data-p="tools" aria-selected="true">ツール一覧</button>
+   <button type="button" role="tab" data-p="org" aria-selected="false">運営組織</button>
    <button type="button" role="tab" data-p="privacy" aria-selected="false">プライバシー</button>
    <button type="button" role="tab" data-p="contact" aria-selected="false">お問い合わせ</button>
    <button type="button" role="tab" data-p="settings" aria-selected="false">サイト設定</button>
   </div>
   <section data-panel="tools" id="tools"></section>
+  <section data-panel="org" class="pp ct org" hidden>
+   <h3 style="margin-top:12px">運営組織　DWA防災情報センター</h3>
+   <p class="ocopy">One for all, All for one</p>
+   <p class="otag">タップで助かる、災害時デジタル後方支援。<br><small>そなえる。つながる。命を守る。</small></p>
+   <p>DWAニュースデスクは、長岡京市認定の市民活動団体「DWA防災情報センター」が運営しています。公的機関の発表を補完し、地域の防災力を高めることを目的に活動しています。</p>
+   <h4>組織概要（事務局）</h4>
+   <dl>
+    <dt>団体名</dt><dd>DWA防災情報センター</dd>
+    <dt>区分</dt><dd>長岡京市認定 市民活動団体</dd>
+    <dt>所在地</dt><dd>〒617-0833 京都府長岡京市神足芝本19-2 アクエルド長岡京 305<br><small>JR「長岡京」駅周辺。ご来訪の際は事前に電話またはメールでご連絡ください。</small></dd>
+    <dt>運営責任者</dt><dd>古谷 浩二</dd>
+    <dt>運営体制</dt><dd>2名（運営責任者・広報マーケティング担当）</dd>
+    <dt>活動開始</dt><dd>2018年1月</dd>
+    <dt>連携</dt><dd>長岡京市災害ボランティアセンターとの「災害時パートナーシップ協定」の締結に向けて協議中</dd>
+    <dt>連絡先</dt><dd>電話 <a href="tel:09081263532">090-8126-3532</a><br>メール <a href="mailto:dwa8791@bousai0111.info">dwa8791@bousai0111.info</a><br><small>※ 災害・事件の通報は 119番・110番へ</small></dd>
+   </dl>
+   <h4>スタッフ紹介</h4>
+   <ul class="ostf">
+    <li><b>古谷 浩二</b><span>運営責任者／システム開発</span>
+     <small>大手電機メーカーの100%出資子会社でエレベーター設置業務に従事し、安全衛生責任者・現場監督を務める。介護職などを経て、現在は大阪市内のデジタル開発企業でWEBデザイナーとして勤務。</small>
+     <small class="q"><b>資格</b>防災介助士、防災士（2026年12月取得予定）、介護職員実務者研修修了、同行援護従業者、ガイドヘルパー、乙種第4類危険物取扱者、足場組立責任者、ガス溶接、小型建設車両系（整地等3t未満）など</small></li>
+    <li><b>古谷 優希</b><span>広報・マーケティング担当</span>
+     <small>京都女子大学現代社会学部卒業。学生時代に困窮世帯の子どもへの学習支援ボランティアに取り組む。介護関係企業を経て障害福祉分野へ。現在は大阪市内の就労継続支援A型事業所で職業指導員として勤務。</small>
+     <small class="q"><b>資格</b>介護福祉士、福祉住環境コーディネーター2級、喀痰吸引等研修（第3号）、同行援護従業者、ガイドヘルパー、手話奉仕員（在学中に取得予定）</small></li>
+   </ul>
+   <h4>主な活動</h4>
+   <ul>
+    <li><b>災害情報の発信</b>：地震・火山・津波・気象警報など</li>
+    <li><b>安全・安心の見守り</b>：事件・事故・国民保護に関する情報の発信</li>
+    <li><b>デジタル後方支援</b>：被災地をデジタル情報で後方から支援</li>
+    <li><b>支援が必要な方に寄り添う防災</b>：福祉・介助の知見を生かした取り組み</li>
+    <li><b>防災ツールの運用</b>：防災マップ、近くを探す（避難所検索）、緊急対応マニュアル、緊急連絡カード、デジタル避難訓練、防災診断・クイズ、SOSビーコン など</li>
+    <li><b>備えの啓発</b>：自宅備蓄、避難袋の準備、ハザードマップの再点検、家族との連絡手段の確保</li>
+   </ul>
+   <h4>沿革</h4>
+   <ol class="ohis">
+    <li><time>2018年1月</time><span>Twitter（現X）アカウントを開設。地震の情報発信と警鐘を目的に活動を開始</span></li>
+    <li><time>約8年後</time><span>「DWA防災情報センター」としてリスタート。市民活動団体として体制を強化し、地震・火山・気象警報から事件・事故・国民保護まで発信範囲を拡大</span></li>
+    <li><time>2026年7月</time><span>令和8年熊本地震で、デジタル情報による被災地の後方支援を実施</span></li>
+    <li><time>現在</time><span>長岡京市災害ボランティアセンターとの協定締結に向けて協議中。防災サイトと支援ツールを運用</span></li>
+    <li class="goal"><time>2030年（目標）</time><span>避難行動要支援者の個別避難計画について、自治体・消防と連携し「誰が、どこで、誰を助けるか」を可視化する仕組みの構築</span></li>
+   </ol>
+   <h4>活動と目標</h4>
+   <ul>
+    <li><b>ミッション</b>：多方面から防災情報を集めてわかりやすく共有し、防災都市づくりに貢献する</li>
+    <li><b>「発信」から「実装」へ</b>：避難行動要支援者の個別避難計画づくりを進め、支援の目途が立っていない状況を改善する</li>
+    <li><b>Resilience Together</b>：高齢者・乳幼児、女性・妊産婦、障がい者・外国人など、一人ひとりが確実に支援を受けられる回復力の高い社会をつくる</li>
+    <li><b>2030年のビジョン</b>：誰も取りこぼさない防災社会の実現。デジタル技術で支援の所在を可視化する</li>
+   </ul>
+   <h4>リンク</h4>
+   <ul class="olk">
+    <li><a href="https://mkms0822-ops.github.io/nagaokakyoushi_bousai_site/index.html" target="_blank" rel="noopener noreferrer">DWA防災情報センター（長岡京市版 防災サイト） ↗</a></li>
+    <li><a href="https://mkms0822-ops.github.io/nagaokakyoushi_bousai_site/staff.html" target="_blank" rel="noopener noreferrer">スタッフ紹介・アクセス ↗</a></li>
+    <li><a href="https://mkms0822-ops.github.io/nagaokakyoushi_bousai_site/activity.html" target="_blank" rel="noopener noreferrer">活動と目標 ↗</a></li>
+    <li><a href="https://mkms0822-ops.github.io/nagaokakyoushi_bousai_site/map.html" target="_blank" rel="noopener noreferrer">長岡京市 防災マップ ↗</a></li>
+    <li><a href="https://mkms0822-ops.github.io/nagaokakyoushi_bousai_site/contact.html" target="_blank" rel="noopener noreferrer">お問い合わせフォーム ↗</a></li>
+    <li><a href="https://bousai0111.info/" target="_blank" rel="noopener noreferrer">公式サイト bousai0111.info ↗</a></li>
+   </ul>
+   <p style="color:var(--mut);font-size:13px">出典：DWA防災情報センター（長岡京市版 防災サイト・bousai0111.info）の団体情報より</p>
+  </section>
   <section data-panel="privacy" class="pp" hidden>
    <h3 style="margin-top:12px">プライバシーポリシー</h3>
    <p>DWA防災情報センター（以下「当センター」）は、「DWAニュースデスク」（以下「本サイト」）における利用者の情報の取り扱いを次のとおり定めます。</p>
@@ -321,7 +402,7 @@ footer p{margin:0 0 6px;max-width:70em}
 </div>
 <main class="wrap" id="main"><p class="empty">記事を読み込んでいます…</p></main>
 <footer><div class="wrap">
-  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><a href="#notify" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">🔔 速報の通知を登録</a><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
+  <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><a href="#notify" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">🔔 速報の通知を登録</a><button type="button" data-open="org">運営組織</button><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
   <p>記事の要約は Claude が各報道機関の記事をもとに独自にまとめたものです。正確な内容は必ず「元記事を読む」から出典でご確認ください。</p>
   <p>写真は掲載せず、出典カード（色面）から元記事へリンクしています。相場は記載時点の値で、リアルタイムではありません。</p>
   <p>© 2026 DWA防災情報センター</p>
@@ -626,13 +707,14 @@ document.getElementById("sCopy").addEventListener("click",async()=>{
  try{await navigator.clipboard.writeText(txt);n.textContent=`コピーしました：${u}`}
  catch(e){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e2){}ta.remove();n.textContent=ok?`コピーしました：${u}`:`コピーできませんでした。次のURLを選んでコピーしてください：${u}`}
 });
-window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#privacy"){openM("privacy");return}if(location.hash==="#notify"){openNotify();return}render();window.scrollTo({top:0})});
+window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#privacy"){openM("privacy");return}if(location.hash==="#notify"){openNotify();return}if(location.hash==="#org"){openM("org");return}render();window.scrollTo({top:0})});
 const qi=document.getElementById("q");
 qi.addEventListener("input",()=>{q=qi.value.trim();render()});
 document.getElementById("sf").addEventListener("submit",e=>e.preventDefault());
 render();
 if(location.hash==="#privacy")openM("privacy");
 if(location.hash==="#notify")openNotify();
+if(location.hash==="#org")openM("org");
 }
 </script>
 </body>
