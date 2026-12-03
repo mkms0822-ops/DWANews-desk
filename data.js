@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-03T22:20:00+09:00",
+ "updated": "2026-12-04T06:20:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -18,17 +18,17 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.25",
-   "change": "-0.58",
-   "up": false,
-   "note": "12/3 19時ごろ"
+   "value": "160.79",
+   "change": "+0.54",
+   "up": true,
+   "note": "12/4 5時45分 NY終盤"
   },
   {
    "name": "NYダウ",
-   "value": "51,257.32",
-   "change": "+321.99",
-   "up": true,
-   "note": "12/2 終値"
+   "value": "51,125.19",
+   "change": "-132.13",
+   "up": false,
+   "note": "12/3 NY終盤（日本時間5時9分）"
   }
  ],
  "breaking": [
@@ -39,14 +39,39 @@ window.NEWS = {
    "pin": true
   },
   {
-   "date": "2026-12-03T21:34",
-   "text": "トランプ大統領、ヘグセス国防長官の交代を検討か　米紙報道",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85976"
+   "date": "2026-12-04T05:45",
+   "text": "ドル円160円台後半に買い戻し　財務相会談で協調介入の示唆なし",
+   "url": "https://fx.minkabu.jp/news/386191"
   },
   {
-   "date": "2026-12-03T20:55",
-   "text": "ドル円160円台前半に下落　今夜11時から日米財務相会談",
-   "url": "https://fx.minkabu.jp/news/386154"
+   "date": "2026-12-04T05:40",
+   "text": "沖縄・北大東で28.3℃　12月の観測史上最高を更新",
+   "url": "https://ds.data.jma.go.jp/obd/stats/data/mdrr/rank_daily/data1204.html"
+  },
+  {
+   "date": "2026-12-04T05:19",
+   "text": "NYダウ132ドル安で推移　セールスフォース急落が重荷",
+   "url": "https://fx.minkabu.jp/news/386189"
+  },
+  {
+   "date": "2026-12-04T02:17",
+   "text": "トランプ氏、ヘグセス国防長官の交代検討報道を否定",
+   "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
+  },
+  {
+   "date": "2026-12-04T01:30",
+   "text": "福岡の駐輪場刺殺事件、別事件で逮捕の容疑者宅を殺人容疑で捜索",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86016"
+  },
+  {
+   "date": "2026-12-03T23:43",
+   "text": "日米財務相が会談、円安に「高い警戒感で連携」　片山氏「断固たる措置」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
+  },
+  {
+   "date": "2026-12-03T20:11",
+   "text": "キーウが4日を追悼の日に　ロシア攻撃で市内の死者13人",
+   "url": "https://en.lb.ua/news/2026/12/03/52630_kyiv_declares_day_mourning.html"
   },
   {
    "date": "2026-12-03T20:29",
@@ -77,49 +102,65 @@ window.NEWS = {
    "date": "2026-12-03T16:59",
    "text": "定数削減法案、参院で審議入りできず　国会の会期延長が確実視",
    "url": "https://news.ksb.co.jp/ann/article/17103490"
-  },
-  {
-   "date": "2026-12-03T15:47",
-   "text": "ロシア、ウクライナの無人機918機を撃墜と発表　2夜連続の大規模攻撃",
-   "url": "https://www.afpbb.com/articles/-/3665483"
-  },
-  {
-   "date": "2026-12-03T15:36",
-   "text": "日経平均は977円高、6万1609円で6日続伸　約半年ぶり　今夜は日米財務相が会談",
-   "url": "https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1"
-  },
-  {
-   "date": "2026-12-03T15:10",
-   "text": "日米財務相、今夜23時からオンライン会談　円安巡り協議へ",
-   "url": "https://fx.minkabu.jp/news/386109"
-  },
-  {
-   "date": "2026-12-03T13:01",
-   "text": "熊本県で震度4の地震、M4.5　八代市・宇城市など　津波の心配なし",
-   "url": "https://tenki.jp/forecaster/deskpart/2026/12/03/41527.html"
-  },
-  {
-   "date": "2026-12-03T11:00",
-   "text": "ホルムズ海峡でタンカーが機雷で爆発とイラン革命防衛隊",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
   }
  ],
  "articles": [
   {
-   "cat": "politics",
-   "date": "2026-12-03T21:34",
-   "title": "トランプ大統領、ヘグセス国防長官の交代を検討か　米紙報道",
-   "summary": "米メディアによると、トランプ大統領がヘグセス国防長官の後任について周囲と相談している。報道では後任候補としてCIA長官やフロリダ州知事の名前が挙がっているという。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85976"
+   "cat": "economy",
+   "date": "2026-12-04T05:45",
+   "title": "ドル円は160円台後半に買い戻し、財務相会談で協調介入の示唆なし",
+   "summary": "NY外為市場の終盤、ドル円は160円79銭前後で推移した。日米財務相会談後も新たな材料は出ず、協調介入を示す動きも見られなかったことからドルが買い戻された。",
+   "source": "みんかぶFX",
+   "url": "https://fx.minkabu.jp/news/386191"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-04T05:40",
+   "title": "沖縄・北大東で28.3℃、12月の観測史上最高を更新　北海道は積雪平年の6倍超も",
+   "summary": "気象庁の観測で、3日は沖縄県の北大東で最高気温28.3℃を記録し、12月として観測史上最高となった。富山県上市や新潟県小国では6時間降水量が12月の記録を更新。一方、北海道の女満別では積雪が32cmと平年の6倍を超えた。",
+   "source": "気象庁",
+   "url": "https://ds.data.jma.go.jp/obd/stats/data/mdrr/rank_daily/data1204.html"
   },
   {
    "cat": "economy",
-   "date": "2026-12-03T20:55",
-   "title": "ドル円は160円台前半に下落、日米財務相会談を前に円売りの巻き戻し",
-   "summary": "ロンドン市場ではドル高・円安の流れに調整が入り、ドル円は一時160円20銭台まで下げた。日本時間午後11時からの日米財務相会談を前に、円売りポジションを手じまう動きが出た。",
-   "source": "みんかぶ",
-   "url": "https://fx.minkabu.jp/news/386154"
+   "date": "2026-12-04T05:19",
+   "title": "NYダウは132ドル安で推移、セールスフォース急落が重荷　ナスダックは小幅高",
+   "summary": "3日のNY市場でダウ平均は日本時間5時台に5万1125ドル（前日比132ドル安）前後と、7営業日ぶりの反落となる流れ。業績見通しが市場予想を下回ったセールスフォースが大きく下げた。ナスダックは小幅高、シカゴの日経平均先物は6万1700円。",
+   "source": "みんかぶFX",
+   "url": "https://fx.minkabu.jp/news/386189"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-04T04:18",
+   "title": "LoL世界王者BLG、エースのViper選手の退団を発表　優勝から3週間",
+   "summary": "中国のeスポーツチームBilibili Gamingは3日、Worlds 2026を制したメンバーのADC、Viper選手との契約終了を発表した。BLGは決勝でGen.Gを3対1で破りチーム初の世界一に輝いていた。",
+   "source": "FISTBUMP",
+   "url": "https://fistbump-news.jp/article/2026/12/04/3330.html"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-04T02:17",
+   "title": "【続報】トランプ氏、ヘグセス国防長官の交代検討報道を否定",
+   "summary": "トランプ大統領は3日、後任候補を側近に尋ねたとするワシントン・ポスト紙の報道を自身のSNSで否定し、ヘグセス氏を称賛した。同紙はラトクリフCIA長官やデサンティス・フロリダ州知事らの名前が挙がっていると報じていた。",
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-04T01:30",
+   "title": "福岡の駅駐輪場で70歳男性刺殺、別事件で逮捕の容疑者宅を殺人容疑で捜索",
+   "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、警察は同じ日に起きた別の暴行事件で逮捕した容疑者の自宅を殺人の疑いで捜索した。捜査関係者への取材で分かった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86016"
+  },
+  {
+   "cat": "economy",
+   "top": true,
+   "date": "2026-12-03T23:43",
+   "title": "日米財務相がオンライン会談、円安に「高い警戒感で連携」を確認",
+   "summary": "片山財務相が3日夜、ベッセント米財務長官とオンラインで会談した。2〜3日にかけて円売りが進み、円相場は一時1ドル161円台半ばと約4か月ぶりの円安水準になっていた。片山氏は一方的な為替変動には断固とした措置をとる姿勢を示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
   },
   {
    "cat": "politics",
@@ -138,6 +179,14 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85927"
   },
   {
+   "cat": "conflict",
+   "date": "2026-12-03T20:11",
+   "title": "キーウ、4日を追悼の日に　2日連続のロシア攻撃で市内の死者13人",
+   "summary": "キーウのクリチコ市長は、2〜3日のロシアの攻撃で亡くなった市民を悼み4日を追悼の日とすると発表した。娯楽行事は中止され、市の建物には半旗が掲げられる。3日昼時点で市内の死者は13人、負傷者は80人を超えた。",
+   "source": "LB.ua",
+   "url": "https://en.lb.ua/news/2026/12/03/52630_kyiv_declares_day_mourning.html"
+  },
+  {
    "cat": "sports",
    "date": "2026-12-03T19:44",
    "top": true,
@@ -145,6 +194,14 @@ window.NEWS = {
    "summary": "体操の五輪金メダリスト、塚原光男さんが亡くなった。78歳だった。五輪3大会で計5個の金メダルを獲得し、「月面宙返り」や「ツカハラ跳び」など独創的な技を生み出して世界の体操界に影響を与えた。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026120304299&g=spo"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03T17:44",
+   "title": "「Travis Japan」公演チケットを148人名義で不正購入か　親子逮捕、スマホ約800台押収",
+   "summary": "アイドルグループのコンサートチケットを転売目的で他人になりすまして購入したとして、東京都の親子2人が逮捕された。押収したスマートフォンは800台近くにのぼり、148人分の名義が使われた可能性があるという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85816"
   },
   {
    "cat": "disaster",
@@ -185,14 +242,6 @@ window.NEWS = {
    "summary": "3日の東京株式市場で日経平均株価は前日比977円17銭高の6万1609円90銭と、6月以来約半年ぶりの6営業日続伸となった。米IT大手の設備投資計画を受けてAI関連への懸念が後退し、半導体などハイテク株に買いが広がった。円相場は1ドル＝160円台後半で推移。日本時間3日午後11時から片山財務相とベッセント米財務長官がオンラインで会談し、為替について意見を交わす見通し。",
    "source": "共同通信（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-03T15:10",
-   "title": "片山財務相とベッセント米財務長官、今夜23時からオンライン会談　円安が焦点",
-   "summary": "片山財務相とベッセント米財務長官が日本時間3日午後11時からオンラインで会談する。円は対ドルで160円台後半と円安が続いており、7月に実施した日米協調の円買い介入に再び前向きな姿勢が確認されるかに市場の関心が集まっている。",
-   "source": "みんかぶFX（MINKABU PRESS）",
-   "url": "https://fx.minkabu.jp/news/386109"
   },
   {
    "cat": "disaster",
@@ -262,14 +311,6 @@ window.NEWS = {
   },
   {
    "cat": "economy",
-   "date": "2026-12-03T06:30",
-   "title": "NYダウ322ドル高、5万1257ドル　医薬品株が主導、エヌビディアは下落",
-   "summary": "2日の米株式市場でダウ平均は前日比321.99ドル高の5万1257.32ドルで取引を終えた。ヘルスケア株が相場を支えた一方、議会の非公開聴取を受けたエヌビディアなどハイテク株は売られ、ナスダック総合は0.45%下落した。",
-   "source": "ad-hoc-news",
-   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-closes-0-63-prozent-higher-as-healthcare-offsets-ai-weakness/70590787"
-  },
-  {
-   "cat": "economy",
    "date": "2026-12-03T05:23",
    "title": "円相場、一時1ドル＝161円台半ば　約4か月ぶりの円安水準で介入警戒",
    "summary": "2日の外国為替市場では、FRBが利上げを続けるとの見方からドルを買って円を売る動きが進み、一時およそ4か月ぶりに161円台半ばまで円安が進んだ。政府・日銀による市場介入への警戒感も高まっている。",
@@ -283,14 +324,6 @@ window.NEWS = {
    "summary": "山梨県で乳児に暴行を加えて死なせたとして、同居する39歳の男が警察に逮捕された。警察が当時の状況や詳しい経緯を調べている。",
    "source": "共同通信（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/324ab4af53e63944ce7d92113cd8e244fd62863f"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-03",
-   "title": "心霊スポットへ集団暴走か、高校生ら16人を摘発　大阪府警",
-   "summary": "大阪で心霊スポットに向かうため集団で暴走行為をしたとして、高校生を含む16人が摘発された。警察は危険な運転の実態を調べている。",
-   "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/7e993f210d226d61483caa0e1f224f787b00c205"
   },
   {
    "cat": "sports",
@@ -307,14 +340,6 @@ window.NEWS = {
    "summary": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、東京・狛江市で90歳の女性が死亡した事件などに指示役として関与したとして強盗致死などの罪に問われている特殊詐欺グループのトップの被告（42）に対し、検察は死刑を求刑した。検察側は「強盗集団を統率し、金さえ奪えれば人の死を意に介さなかった」と指摘。被告側は無罪などを主張している。判決は14日に言い渡される。",
    "source": "テレビ朝日系（ANN）",
    "url": "https://news.yahoo.co.jp/articles/fe78be9637f3ce6db0f83be933320f37f1d7a61d"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-02T12:15",
-   "title": "早稲田大の寮から大麻リキッド、2年生の男3人を逮捕　テレグラムで購入か",
-   "summary": "大麻リキッドとみられる液体のカートリッジ30本を共同で購入したとして、警視庁は麻薬特例法違反などの疑いで早稲田大2年の男子学生3人を逮捕した。5月に密売人へ代金約10万円を送金し、都内のマンションの郵便受けで受け取った疑い。秘匿性の高い通信アプリで密売人とやり取りしたとみられ、大学の国際学生寮の部屋から一部が見つかった。",
-   "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/8b53c1ff3ecf6833843efae2099ab2fc80945541"
   },
   {
    "cat": "politics",
@@ -383,29 +408,21 @@ window.NEWS = {
    "url": "https://abcnews.com/US/26-million-flood-watch-heavy-rain-hits-southern/story?id=138560386"
   },
   {
+   "cat": "intl",
+   "date": "2026-12-02T03:24",
+   "title": "燃料取引を装った1億5300万ユーロのVAT詐欺、欧州4か国で19人逮捕",
+   "summary": "スペイン治安当局がユーロポールの支援を受け、燃料取引に絡む付加価値税詐欺と資金洗浄の組織を摘発した。2021〜24年に1億5300万ユーロ超の不正還付を受けた疑いで、スペイン、ブルガリア、マルタで計19人を逮捕、不動産22件などを凍結した。",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/01/operation-vulchan-dismantles-alleged-eu-hydrocarbon-vat-fraud-network-over-153-million",
+   "top": true
+  },
+  {
    "cat": "economy",
-   "top": true,
    "date": "2026-12-02",
    "title": "【訃報】「投資の神様」ウォーレン・バフェット氏が死去、96歳",
    "summary": "米投資会社バークシャー・ハサウェイは1日（米国時間）、名誉会長のウォーレン・バフェット氏が96歳で穏やかに息を引き取ったと発表した。1930年にネブラスカ州オマハで生まれ、繊維会社だったバークシャーを世界有数の企業グループに育て上げた。割安な優良企業に長く投資する手法で知られ、巨額の資産の大半を慈善活動に寄付してきた。2025年末に最高経営責任者（CEO）をグレッグ・アベル氏に譲り、2026年9月に会長も退いていた。同社と遺族は次回の株主総会で故人をしのぶとしている。",
    "source": "バークシャー・ハサウェイ発表（Business Wire）",
    "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-02",
-   "title": "バフェット氏、生涯で少なくとも660億ドル相当を寄付　残る株も慈善へ",
-   "summary": "AP通信によると、バフェット氏は少なくとも660億ドル相当の株式を寄付してきたほか、残るバークシャー株は3人の子どもが慈善団体に配分する計画を残していた。超富裕層に対し、寄付や納税を通じて社会への還元を増やすよう呼びかけてきた。",
-   "source": "AP（KCRG）",
-   "url": "https://www.kcrg.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-02",
-   "title": "【速報】通信アプリで数百万件のID公開か　京都府内の男子高校生を逮捕",
-   "summary": "秘匿性の高い通信アプリ上で他人のクレジットカード情報や会員制動画配信サービスのログイン情報を提供し、不正アクセスを助長したとして、京都府内の男子高校生が逮捕された。捜査関係者によると、2025～26年ごろ「テレグラム」のグループチャットで動画配信サイトのIDやパスワードを公開するなどし、他の参加者の不正アクセスを助長した疑い。1件あたり数千～数万円で販売し、不正に利益を得ていた可能性があるという。",
-   "source": "京都新聞",
-   "url": "https://www.kyoto-np.co.jp/articles/-/1837033"
   },
   {
    "cat": "crime",
@@ -414,14 +431,6 @@ window.NEWS = {
    "summary": "JR馬喰町駅で19歳の女子大学生が線路に突き落とされ死亡した事件で、逮捕された20歳の中国籍の男は「ホームドアのない駅を選んだ」などと供述しているという。警視庁は容疑を殺人に切り替え、動機や責任能力を調べている。井林国土交通相は整備が進むよう鉄道事業者を支援すると述べ、JR東日本は同駅に2028年度末までにホームドアを設置する予定としている。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026120100103&g=soc"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-01T15:03",
-   "title": "心斎橋の宝飾店強盗殺人、大阪地裁が中国籍の男に無期懲役",
-   "summary": "2024年に大阪・心斎橋の宝飾店で高級腕時計を奪い、店員を殺害したとして起訴された男に、大阪地裁は求刑どおり無期懲役を言い渡した。弁護側は妄想の影響を主張したが、判決は完全責任能力を認めた。",
-   "source": "MBSニュース（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/525d71cc765560b696be19dd5e1cbea08be6d423"
   },
   {
    "cat": "sports",
@@ -453,24 +462,7 @@ window.NEWS = {
    "title": "中国・山東省、暗号資産で詐欺の決済を担った4グループ摘発 43人逮捕",
    "summary": "中国公安省によると、ネット口座の売買や不正な支払い決済で詐欺組織を支えていたとされる。全国的な取り締まりキャンペーンの一環。",
    "source": "KuCoin News",
-   "url": "https://www.kucoin.com/ja/news/flash/chinese-police-in-shandong-disband-4-virtual-currency-linked-illegal-settlement-groups-arrest-43-suspects",
-   "top": true
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-01T06:27",
-   "title": "千葉県警の巡査部長、署で保管の拳銃と実弾を盗んだ疑いで逮捕",
-   "summary": "印西署に勤務する40代の巡査部長が逮捕された。調べに対し容疑を否認している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84054"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-11-30T15:00",
-   "title": "ロシア軍、ウクライナ6州の高圧変電所を夜間攻撃",
-   "summary": "30日未明、変電所のほか病院や住宅、企業も被害を受けた。ハルキウでは無人機攻撃で7人が負傷した。",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato"
+   "url": "https://www.kucoin.com/ja/news/flash/chinese-police-in-shandong-disband-4-virtual-currency-linked-illegal-settlement-groups-arrest-43-suspects"
   },
   {
    "cat": "disaster",
