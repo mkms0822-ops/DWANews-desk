@@ -1,34 +1,34 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-03T18:05:00+09:00",
+ "updated": "2026-12-03T22:20:00+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "60,355.85",
-   "change": "+285.10",
+   "value": "61,609.90",
+   "change": "+977.17",
    "up": true,
-   "note": "12/1 終値"
+   "note": "12/3 終値"
   },
   {
    "name": "TOPIX",
-   "value": "3,905.01",
-   "change": "+26.35",
+   "value": "3,985.45",
+   "change": "+68.35",
    "up": true,
-   "note": "12/1 終値"
+   "note": "12/3 終値"
   },
   {
    "name": "ドル/円",
-   "value": "159.70",
-   "change": "+0.08",
-   "up": true,
-   "note": "12/1 正午ごろ"
+   "value": "160.25",
+   "change": "-0.58",
+   "up": false,
+   "note": "12/3 19時ごろ"
   },
   {
    "name": "NYダウ",
-   "value": "50,823.73",
-   "change": "+48.79",
+   "value": "51,257.32",
+   "change": "+321.99",
    "up": true,
-   "note": "11/30 終値"
+   "note": "12/2 終値"
   }
  ],
  "breaking": [
@@ -37,6 +37,31 @@ window.NEWS = {
    "text": "【速報】失効免許証の個人情報を警察が不正流用、神奈川含め11府県警に　神奈川は53署で",
    "url": "https://news.yahoo.co.jp/articles/9431ffd038ce4d059ffc3a585ad2ca1beee41d7f",
    "pin": true
+  },
+  {
+   "date": "2026-12-03T21:34",
+   "text": "トランプ大統領、ヘグセス国防長官の交代を検討か　米紙報道",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85976"
+  },
+  {
+   "date": "2026-12-03T20:55",
+   "text": "ドル円160円台前半に下落　今夜11時から日米財務相会談",
+   "url": "https://fx.minkabu.jp/news/386154"
+  },
+  {
+   "date": "2026-12-03T20:29",
+   "text": "「高度専門職」の年収要件引き上げへ　入管庁が調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85959"
+  },
+  {
+   "date": "2026-12-03T20:23",
+   "text": "元プロテニス平木理化被告、詐欺事件の初公判で無罪主張　高知地裁",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85927"
+  },
+  {
+   "date": "2026-12-03T19:44",
+   "text": "【訃報】体操の塚原光男さん死去、78歳　「月面宙返り」考案",
+   "url": "https://www.jiji.com/jc/article?k=2026120304299&g=spo"
   },
   {
    "date": "2026-12-03T17:24",
@@ -49,9 +74,24 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/ed06f8200c474323b04ca91f02f611bcabac7fa8"
   },
   {
+   "date": "2026-12-03T16:59",
+   "text": "定数削減法案、参院で審議入りできず　国会の会期延長が確実視",
+   "url": "https://news.ksb.co.jp/ann/article/17103490"
+  },
+  {
+   "date": "2026-12-03T15:47",
+   "text": "ロシア、ウクライナの無人機918機を撃墜と発表　2夜連続の大規模攻撃",
+   "url": "https://www.afpbb.com/articles/-/3665483"
+  },
+  {
    "date": "2026-12-03T15:36",
    "text": "日経平均は977円高、6万1609円で6日続伸　約半年ぶり　今夜は日米財務相が会談",
    "url": "https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1"
+  },
+  {
+   "date": "2026-12-03T15:10",
+   "text": "日米財務相、今夜23時からオンライン会談　円安巡り協議へ",
+   "url": "https://fx.minkabu.jp/news/386109"
   },
   {
    "date": "2026-12-03T13:01",
@@ -59,62 +99,53 @@ window.NEWS = {
    "url": "https://tenki.jp/forecaster/deskpart/2026/12/03/41527.html"
   },
   {
-   "date": "2026-12-03",
-   "text": "【訃報】元イエローキャブ社長の野田義治さん死去、80歳　グラビアアイドルブームの火付け役",
-   "url": "https://news.yahoo.co.jp/articles/1614cb4b15215cf1f4ee1dc14dc41f56d49a9d04"
-  },
-  {
-   "date": "2026-12-03T07:21",
-   "text": "ロシア、ウクライナ駐在の外交官にキーウからの退避を要求　英大使公邸の被害は「情報戦」と主張",
-   "url": "https://news.yahoo.co.jp/articles/001d56d744a626fb92d13cf5514c800dfbd8c3b2"
-  },
-  {
-   "date": "2026-12-03T06:50",
-   "text": "エヌビディアのフアン氏、AI半導体の中国流出を否定せず　米下院の非公開聴取",
-   "url": "https://news.yahoo.co.jp/articles/1085bbbd226a8a99f9c5411e1dbb955db1cc3027"
-  },
-  {
-   "date": "2026-12-03T09:09",
-   "text": "【訃報】漫画家のつのだじろうさん死去、90歳　「恐怖新聞」「うしろの百太郎」",
-   "url": "https://news.yahoo.co.jp/articles/808821f02e2cab2cb57f9c68779fec1edf4a6124"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "【訃報】ウォーレン・バフェット氏が死去、96歳　バークシャー・ハサウェイが発表",
-   "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
-  },
-  {
-   "date": "2026-12-02T14:14",
-   "text": "「ルフィ」グループのトップに死刑求刑　狛江の強盗致死事件など、強盗致死での求刑は異例",
-   "url": "https://news.yahoo.co.jp/articles/fe78be9637f3ce6db0f83be933320f37f1d7a61d"
-  },
-  {
-   "date": "2026-12-02T11:13",
-   "text": "基地周辺などの土地取得を許可制に　土地利用規制法改正案が参院で審議入り",
-   "url": "https://www.tokyo-np.co.jp/article/532162"
-  },
-  {
-   "date": "2026-12-02T07:45",
-   "text": "ロシアがキーウを大規模攻撃、5人死亡　英国大使公邸にも破片、英はロシア臨時代理大使を呼び出し",
-   "url": "https://www.newsweekjapan.jp/articles/-/341908"
-  },
-  {
-   "date": "2026-12-02",
-   "text": "通信アプリで数百万件のID公開か　京都府内の男子高校生を不正アクセス助長の疑いで逮捕",
-   "url": "https://www.kyoto-np.co.jp/articles/-/1837033"
-  },
-  {
-   "date": "2026-12-02T12:04",
-   "text": "「トクリュウ」対策、スマホの遠隔解析を可能にする改正警職法が成立",
-   "url": "https://news.yahoo.co.jp/articles/eb86d4b246ca5b1dc53ae26dc30ee88fa8747032"
-  },
-  {
-   "date": "2026-12-02T10:05",
-   "text": "スマホのロック解除だけさせ捜査側がデータ抽出は「違法」　最高裁が初判断",
-   "url": "https://www.nikkei.com/article/DGXZQOUD015M40R01C26A2000000/"
+   "date": "2026-12-03T11:00",
+   "text": "ホルムズ海峡でタンカーが機雷で爆発とイラン革命防衛隊",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "date": "2026-12-03T21:34",
+   "title": "トランプ大統領、ヘグセス国防長官の交代を検討か　米紙報道",
+   "summary": "米メディアによると、トランプ大統領がヘグセス国防長官の後任について周囲と相談している。報道では後任候補としてCIA長官やフロリダ州知事の名前が挙がっているという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85976"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-03T20:55",
+   "title": "ドル円は160円台前半に下落、日米財務相会談を前に円売りの巻き戻し",
+   "summary": "ロンドン市場ではドル高・円安の流れに調整が入り、ドル円は一時160円20銭台まで下げた。日本時間午後11時からの日米財務相会談を前に、円売りポジションを手じまう動きが出た。",
+   "source": "みんかぶ",
+   "url": "https://fx.minkabu.jp/news/386154"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-03T20:29",
+   "title": "在留資格「高度専門職」の年収要件引き上げへ　入管庁が見直し調整",
+   "summary": "出入国在留管理庁は、高度外国人材向けの在留資格「高度専門職」について、最低年収の基準を引き上げる方向で調整している。国内の賃金上昇を踏まえた見直しで、今年度内の省令改正を目指す。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85959"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03T20:23",
+   "title": "元プロテニスの平木理化被告、詐欺事件の初公判で無罪を主張　高知地裁",
+   "summary": "1997年の全仏オープン混合ダブルスで優勝した元プロテニス選手の平木理化被告が、詐欺などの罪に問われた裁判の初公判で起訴内容を否認し、無罪を主張した。審理は高知地裁で行われている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85927"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-03T19:44",
+   "top": true,
+   "title": "【訃報】体操の塚原光男さん死去、78歳　「月面宙返り」考案、五輪で金メダル5個",
+   "summary": "体操の五輪金メダリスト、塚原光男さんが亡くなった。78歳だった。五輪3大会で計5個の金メダルを獲得し、「月面宙返り」や「ツカハラ跳び」など独創的な技を生み出して世界の体操界に影響を与えた。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026120304299&g=spo"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-03T17:24",
@@ -132,6 +163,22 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/ed06f8200c474323b04ca91f02f611bcabac7fa8"
   },
   {
+   "cat": "politics",
+   "date": "2026-12-03T16:59",
+   "title": "定数削減法案、参院で審議入りできず　会期延長が確実視",
+   "summary": "衆院の議員定数削減法案をめぐり、自民党は参院での審議入りを求めたが立憲民主党と折り合わなかった。野党は消費税減税法案との並行審議を拒否しており、12日の会期末に向けて1週間程度の延長が確実との見方が与党内で出ている。",
+   "source": "KSB瀬戸内海放送（ANN）",
+   "url": "https://news.ksb.co.jp/ann/article/17103490"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-03T15:47",
+   "title": "ロシア国防省、ウクライナの無人機918機を撃墜と発表　2夜連続の大規模攻撃",
+   "summary": "ロシア国防省は3日、国内各地とクリミア半島上空で夜間にウクライナの無人機918機を撃墜したと発表した。ウクライナ側の大規模な無人機攻撃は2夜連続で、モスクワ周辺でも66機が迎撃され、ロストフ州では列車の運行に影響が出た。",
+   "source": "AFPBB News（AFP）",
+   "url": "https://www.afpbb.com/articles/-/3665483"
+  },
+  {
    "cat": "economy",
    "date": "2026-12-03T15:36",
    "title": "日経平均は977円高、6万1609円で6日続伸　約半年ぶり　今夜は日米財務相が会談",
@@ -140,12 +187,36 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1"
   },
   {
+   "cat": "economy",
+   "date": "2026-12-03T15:10",
+   "title": "片山財務相とベッセント米財務長官、今夜23時からオンライン会談　円安が焦点",
+   "summary": "片山財務相とベッセント米財務長官が日本時間3日午後11時からオンラインで会談する。円は対ドルで160円台後半と円安が続いており、7月に実施した日米協調の円買い介入に再び前向きな姿勢が確認されるかに市場の関心が集まっている。",
+   "source": "みんかぶFX（MINKABU PRESS）",
+   "url": "https://fx.minkabu.jp/news/386109"
+  },
+  {
    "cat": "disaster",
    "date": "2026-12-03T13:01",
    "title": "熊本県で震度4の地震、M4.5　八代市・宇城市など　津波の心配なし",
    "summary": "3日午後1時1分ごろ、熊本県熊本地方を震源とする地震があり、八代市、宇城市、美里町、西原村で震度4を観測した。震源の深さは約10キロ、地震の規模はマグニチュード4.5と推定される。長崎県雲仙市や熊本市南区、宮崎県の一部などでも震度3を観測した。この地震による津波の心配はない。",
    "source": "日本気象協会 tenki.jp",
    "url": "https://tenki.jp/forecaster/deskpart/2026/12/03/41527.html"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-03T12:44",
+   "title": "参院野党6党、消費減税と定数削減の「並行審議」認めず",
+   "summary": "会期末が12日に迫るなか、参院の野党6党の国対委員長が会談し、食料品の消費税減税関連法案と衆院定数削減法案を同時に審議することには応じないことで一致した。与党側にもこの方針を伝えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-03T11:00",
+   "title": "ホルムズ海峡でタンカーが機雷で爆発とイラン革命防衛隊　リヤドではミサイル破片で4人負傷",
+   "summary": "イラン革命防衛隊は、ホルムズ海峡で石油タンカーが機雷に触れて爆発・炎上したと発表した。同隊が認めていない南側の航路で海峡を出ようとしていたと主張している。サウジアラビアではフーシ派の巡航ミサイルを迎撃した際の破片がリヤドのビルに当たり、4人がけがをした。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
   },
   {
    "cat": "crime",
@@ -166,6 +237,15 @@ window.NEWS = {
   },
   {
    "cat": "conflict",
+   "top": true,
+   "date": "2026-12-03T08:00",
+   "title": "【続報】ロシアの大規模攻撃、ウクライナ全土で24人死亡　キーウのドイツ大使館も被害",
+   "summary": "ロシアは2日、無人機とミサイルでウクライナ各地を攻撃し、内相によると全土で24人が死亡、90人が負傷した。キーウ州で10人、ハルキウのバスターミナルで6人が死亡し、キーウのドイツ大使館は窓ガラスが割れる被害を受けた。米国務長官はNATO会合で紛争拡大の危険に言及した。",
+   "source": "AFPBB News（AFP）",
+   "url": "https://www.afpbb.com/articles/-/3665359"
+  },
+  {
+   "cat": "conflict",
    "date": "2026-12-03T07:21",
    "title": "ロシア、ウクライナ駐在の外交官にキーウからの退避を要求　英大使公邸の被害は「情報戦」と主張",
    "summary": "ロシア大統領府の報道官は2日、大使館など民間施設を攻撃対象にするつもりはないとしながらも、ウクライナに駐在する外交官に退避を求めた。前日の攻撃でキーウの英国大使公邸が被害を受けたことについては「英国政府による情報戦の一環」と主張した。西側諸国の外交官は、ウクライナを国際的に孤立させる狙いがあるとみて、要求に応じていない。",
@@ -181,8 +261,39 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/1085bbbd226a8a99f9c5411e1dbb955db1cc3027"
   },
   {
+   "cat": "economy",
+   "date": "2026-12-03T06:30",
+   "title": "NYダウ322ドル高、5万1257ドル　医薬品株が主導、エヌビディアは下落",
+   "summary": "2日の米株式市場でダウ平均は前日比321.99ドル高の5万1257.32ドルで取引を終えた。ヘルスケア株が相場を支えた一方、議会の非公開聴取を受けたエヌビディアなどハイテク株は売られ、ナスダック総合は0.45%下落した。",
+   "source": "ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-closes-0-63-prozent-higher-as-healthcare-offsets-ai-weakness/70590787"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-03T05:23",
+   "title": "円相場、一時1ドル＝161円台半ば　約4か月ぶりの円安水準で介入警戒",
+   "summary": "2日の外国為替市場では、FRBが利上げを続けるとの見方からドルを買って円を売る動きが進み、一時およそ4か月ぶりに161円台半ばまで円安が進んだ。政府・日銀による市場介入への警戒感も高まっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85393"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03",
+   "title": "乳児に暴行し死なせた疑い、同居の39歳の男を逮捕　山梨",
+   "summary": "山梨県で乳児に暴行を加えて死なせたとして、同居する39歳の男が警察に逮捕された。警察が当時の状況や詳しい経緯を調べている。",
+   "source": "共同通信（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/324ab4af53e63944ce7d92113cd8e244fd62863f"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-03",
+   "title": "心霊スポットへ集団暴走か、高校生ら16人を摘発　大阪府警",
+   "summary": "大阪で心霊スポットに向かうため集団で暴走行為をしたとして、高校生を含む16人が摘発された。警察は危険な運転の実態を調べている。",
+   "source": "共同通信（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/7e993f210d226d61483caa0e1f224f787b00c205"
+  },
+  {
    "cat": "sports",
-   "top": true,
    "date": "2026-12-03",
    "title": "【訃報】元イエローキャブ社長の野田義治さん死去、80歳　グラビアアイドルブームの火付け役",
    "summary": "グラビアアイドルブームの火付け役として知られる芸能事務所「イエローキャブ」の元社長で、サンズエンタテインメント社長の野田義治さんが3日、都内の病院で亡くなった。80歳。富山県出身。渡辺プロダクションでマネジャーを務めた後、イエローキャブで小池栄子さんやMEGUMIさん、佐藤江梨子さんらを育て、自らもテレビに出演して人気を集めた。11月中旬にはテレビ番組に元気な姿で出演していた。",
@@ -232,14 +343,6 @@ window.NEWS = {
    "url": "https://www.tokyo-np.co.jp/article/532162"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-02T10:35",
-   "title": "円安進行、1ドル＝160円台後半　日米協調介入の7月末以来の水準",
-   "summary": "米国の利上げ観測が一段と強まり、円相場は1ドル＝160円台後半まで下落、日米が円買いの協調介入に踏み切った7月31日以来の円安水準となった。米ISM製造業景況指数などが予想を上回り、米10年債利回りは再び5%台に。財務相は2日朝、必要なら断固たる措置をとる方針に変わりはないと述べ、市場では介入への警戒感が高まっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84790"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-02T10:05",
    "title": "スマホのロック解除だけさせ捜査側がデータ抽出は「違法」　最高裁が初判断",
@@ -262,15 +365,6 @@ window.NEWS = {
    "summary": "中国が10月下旬、地球低軌道で衛星を攻撃できる宇宙配備型の兵器を実験していたことが分かった。ロイター通信が最初に報じ、米国防総省は「中国が米国の安全保障を脅かす兵器能力を積極的に開発していることを示す」との声明で実験を確認した。トランプ大統領は政府として調べているとしつつ、米国も宇宙で兵器を試験していると述べた。中国大使館は宇宙の兵器化に反対する立場を示した。",
    "source": "AP（CTV News）",
    "url": "https://www.ctvnews.ca/world/article/pentagon-says-china-recently-tested-a-space-weapon/"
-  },
-  {
-   "cat": "conflict",
-   "top": true,
-   "date": "2026-12-02T07:45",
-   "title": "ロシアがキーウを大規模攻撃、5人死亡　英国大使公邸にも破片、英はロシア臨時代理大使を呼び出し",
-   "summary": "ロシア軍は1日、首都キーウを含むウクライナ各地をミサイルや無人機で大規模に攻撃し、キーウでは5人が死亡、60人以上が負傷した。集合住宅や教育施設、病院などにも被害が出た。キーウの英国大使公邸にも攻撃で飛散した破片が当たったが、職員にけがはなかった。英国の外相は英国駐在のロシア臨時代理大使を呼び出して抗議した。",
-   "source": "ニューズウィーク日本版（ロイター）",
-   "url": "https://www.newsweekjapan.jp/articles/-/341908"
   },
   {
    "cat": "politics",
@@ -314,28 +408,12 @@ window.NEWS = {
    "url": "https://www.kyoto-np.co.jp/articles/-/1837033"
   },
   {
-   "cat": "sports",
-   "date": "2026-12-01T18:32",
-   "title": "日本の「書道」がユネスコ無形文化遺産に登録決定、国内24件目",
-   "summary": "中国・アモイで開かれているユネスコ政府間委員会は1日、筆や墨などを使って漢字や仮名を手書きする日本の「書道」を無形文化遺産に登録すると決めた。日本の登録は2024年の「伝統的酒造り」以来で24件目。書き初めや署名など暮らしに根付いた点が評価され、11月に評価機関が登録を勧告していた。",
-   "source": "時事通信",
-   "url": "https://www.jiji.com/jc/article?k=2026120100882&g=soc&m=rss"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-01T18:30",
    "title": "【続報】馬喰町駅突き落とし、警視庁が殺人容疑に切り替え　国交相はホームドア整備を支援へ",
    "summary": "JR馬喰町駅で19歳の女子大学生が線路に突き落とされ死亡した事件で、逮捕された20歳の中国籍の男は「ホームドアのない駅を選んだ」などと供述しているという。警視庁は容疑を殺人に切り替え、動機や責任能力を調べている。井林国土交通相は整備が進むよう鉄道事業者を支援すると述べ、JR東日本は同駅に2028年度末までにホームドアを設置する予定としている。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026120100103&g=soc"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-01T16:53",
-   "title": "国交相「ホームドアの整備が着実に進むよう働きかけ」馬喰町駅事件受け",
-   "summary": "井林国土交通大臣は、2030年度までに全国の鉄道駅で4000番線にホームドアを整備する目標を挙げ、鉄道事業者への働きかけと支援を続ける考えを示した。事件を受け、駅の安全対策をめぐる議論が広がっている。",
-   "source": "テレビ朝日系（ANN）",
-   "url": "https://news.yahoo.co.jp/articles/5ea4048c7426944920c07aa6d3cbbe17ba4be43e"
   },
   {
    "cat": "crime",
@@ -354,14 +432,6 @@ window.NEWS = {
    "url": "https://373news.com/news/national/detail/2026120101000829"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-01T13:56",
-   "title": "米議会でエヌビディアCEO聴取へ、東京市場は様子見ムード",
-   "summary": "米議会で予定されるジェンスン・フアンCEOへの聴取を見極めたいとして、日経平均は上値追いに慎重な展開。電気・ガスや非鉄が上昇率上位となった。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261201/879932.html"
-  },
-  {
    "cat": "politics",
    "date": "2026-12-01T13:50",
    "title": "衆院比例定数31削減法案が衆院通過、会期末まで参院審議は綱渡り",
@@ -378,14 +448,6 @@ window.NEWS = {
    "url": "http://www.shikoku-np.co.jp/national/main/article.aspx?id=20261201000430"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-01T12:26",
-   "title": "中国・新疆で4日まで降雪続く見通し、一部で積雪20〜45センチ増",
-   "summary": "中国中央気象台によると、アルタイや天山山脈の高地などで局地的に強い雪となる見込み。交通や農牧業への影響に注意を呼びかけている。",
-   "source": "AlertChina",
-   "url": "https://www.alertchina.com/alertchina-20261201-08/"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-01T12:00",
    "title": "中国・山東省、暗号資産で詐欺の決済を担った4グループ摘発 43人逮捕",
@@ -395,84 +457,12 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "economy",
-   "date": "2026-12-01T08:00",
-   "title": "日銀の12月利上げ観測が強まる、確率は約86%との報道",
-   "summary": "植田総裁が30日の名古屋講演で、次回会合を含め毎回の会合で利上げを判断すると述べた。現在の政策金利は1.25%程度で、市場では1.5%への引き上げが主な見方になっている。",
-   "source": "OANDA マーケットニュース",
-   "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261201/"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-01T07:25",
-   "title": "北日本は寒冷前線で雨や雷雨、北海道は雪や吹雪に",
-   "summary": "寒冷前線の通過で東北・北陸・北海道は広く雨となり、竜巻などの突風や落雷、ひょうに注意。北海道は次第に雪に変わり、夕方以降は気温が急に下がる。",
-   "source": "tenki.jp",
-   "url": "https://tenki.jp/forecaster/deskpart/2026/12/01/41495.html"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-01T06:30",
-   "title": "季節外れの暖かさ、西〜東日本で20℃以上が続出　宮崎は24℃予想",
-   "summary": "1日は全国的に気温が平年を大きく上回り、九州から東北南部で20℃を超える所が相次ぐ見込み。朝晩との気温差が大きく、空気の乾燥による火の元にも注意が必要。",
-   "source": "tenki.jp",
-   "url": "https://tenki.jp/forecaster/kubo_tomoko/2026/12/01/41494.html"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-01T06:27",
    "title": "千葉県警の巡査部長、署で保管の拳銃と実弾を盗んだ疑いで逮捕",
    "summary": "印西署に勤務する40代の巡査部長が逮捕された。調べに対し容疑を否認している。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84054"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-01T06:00",
-   "title": "首相の国会出席の少なさに野党から批判、SNS発信の強化も論点に",
-   "summary": "2月の衆院選後、首相の国会出席時間が大きく減ったとして、立憲の蓮舫議員らが批判。首相が週末のX発信を強めていることへの懸念も報じられている。",
-   "source": "女性自身（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/efbb2ebe44a38027e6698802d83282be8855409d"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-01T05:59",
-   "title": "熊本県天草・芦北地方で震度3、津波の心配なし",
-   "summary": "1日午前5時59分ごろ、熊本県天草・芦北地方を震源とする地震があり、芦北町で震度3を観測した。震源の深さは約10キロ、規模はM3.4と推定されている。",
-   "source": "新潟日報（共同通信）",
-   "url": "https://www.niigata-nippo.co.jp/articles/-/952636"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-11-30T22:00",
-   "title": "ゼレンスキー氏、ロシアが数日内に大規模攻撃を準備と警告",
-   "summary": "ウクライナ大統領は30日の演説で、ロシアが近く都市への大規模攻撃を行う可能性を示す情報があると述べた。米国との協議では安全の保証が焦点となっている。",
-   "source": "The Kyiv Independent",
-   "url": "https://kyivindependent.com/zelensky-warns-russia-preparing-new-large-scale-strikes-against-ukraine/"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-11-30T21:00",
-   "title": "卓球・混合団体W杯（成都）、中国が香港に8-1で3連勝",
-   "summary": "グループステージ第3戦も中国が圧勝。日本も張本兄妹の活躍で白星を重ねている。",
-   "source": "新浪体育",
-   "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wed6.html"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-11-30T18:56",
-   "title": "米議会がレームダック会期入り、政府閉鎖の期限迫る",
-   "summary": "中間選挙後の第119議会が約3週間の会期に入った。つなぎ予算の期限が近づくなか、民主党は次期上院トップをめぐりシューマー氏とヴァンホーレン氏が争う。",
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/administration/6247461-live-updates-trump-congress-lame-duck/"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-11-30T18:42",
-   "title": "定数削減法案、特別委で可決 中道・参政・みらい・共産は反対",
-   "summary": "衆院政治改革特別委員会で30日、比例のみ31議席を減らす法案が可決。複数政党が共同で比例名簿を出せる「統一名簿方式」の導入も盛り込まれた。",
-   "source": "ABEMA TIMES",
-   "url": "https://times.abema.tv/articles/-/10293392"
   },
   {
    "cat": "conflict",
@@ -499,36 +489,12 @@ window.NEWS = {
    "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"
   },
   {
-   "cat": "disaster",
-   "date": "2026-11-30T11:48",
-   "title": "インド北部ラダック地方でM5.5の地震",
-   "summary": "30日朝、ヒマラヤ地域のラダック・レー周辺で地震があり、広い範囲で揺れを感じた。目立った人的・建物被害の報告はなく、当局が安全点検を続けている。",
-   "source": "VolcanoDiscovery",
-   "url": "https://www.volcanodiscovery.com/earthquakes/news/434631/World-earthquake-report-for-30-Nov-2026.html"
-  },
-  {
    "cat": "conflict",
    "date": "2026-11-30T11:45",
    "title": "米軍、ホルムズ海峡で機雷敷設中のイラン無人艇を攻撃",
    "summary": "米中央軍は、海峡で機雷を敷設しようとしていたイラン側の無人水上艇を破壊したと発表。米国が船舶護衛を続ける一方、イランは海峡の支配を主張し、にらみ合いが続く。",
    "source": "Al Arabiya",
    "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-strait-of-hormuz"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-11-30T09:19",
-   "title": "スーダン内戦、国軍ドローンがRSFの防空システムを破壊",
-   "summary": "青ナイル州で国軍の無人機がRSFの防空装備を攻撃。スイスで予定される和平協議には一部政治勢力がボイコットを表明した。",
-   "source": "Liveuamap",
-   "url": "https://sudan.liveuamap.com/"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-11-30T09:00",
-   "title": "イラン革命防衛隊「3隻目のタンカーが機雷で爆発」と主張",
-   "summary": "革命防衛隊は、海峡のガナム島付近でタンカーが機雷に触れ火災となったと発表。海峡の船舶通航は開戦前の水準を下回ったまま。",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
   },
   {
    "cat": "sports",
@@ -539,14 +505,6 @@ window.NEWS = {
    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wcu4.html"
   },
   {
-   "cat": "conflict",
-   "date": "2026-11-30T04:57",
-   "title": "イスラエルがガザ安定化部隊の試験展開を承認、ハマスは「真の停戦」要求",
-   "summary": "国際安定化部隊のガザ入りが認められ、ハマスは武装解除への関与を改めて表明しつつ、実質的な停戦を求めた。南部ハンユニスでは空爆による死傷者も報じられている。",
-   "source": "AP（ClickOnDetroit）",
-   "url": "https://www.clickondetroit.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/"
-  },
-  {
    "cat": "sports",
    "date": "2026-11-30T04:00",
    "title": "プレミア第12節、首位アーセナルとマンCが2-2で引き分け",
@@ -555,36 +513,12 @@ window.NEWS = {
    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wcls.html"
   },
   {
-   "cat": "sports",
-   "date": "2026-11-29T18:00",
-   "title": "J1第17節：首位FC東京は横浜FMと分け、柏が勝点4差の2位",
-   "summary": "FC東京は1-1の引き分けで勝点38。柏は広島に逆転勝ちして2位に浮上。町田は東京Vに4-1で快勝した。",
-   "source": "フットボールチャンネル",
-   "url": "https://www.footballchannel.jp/2026/11/29/post1003398/"
-  },
-  {
    "cat": "intl",
    "date": "2026-11-28T08:18",
    "title": "東南アジア拠点の特殊詐欺、各国との捜査協力を迅速化へ",
    "summary": "法務省所管の研修所が12月に東南アジアの当局者を招くセミナーで、捜査協力の体制づくりを共有する方針。海外拠点の摘発が急増している。",
    "source": "琉球新報（共同通信）",
    "url": "https://ryukyushimpo.jp/kyodo/entry-5618821.html"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-11-26T12:00",
-   "title": "インターポール作戦「ネプチューンVIII」、18カ国で65人逮捕",
-   "summary": "欧州・北アフリカ・中東で国境警備を強化し、テロ関連で手配された人物の照合も実施。アルジェリアでは国際手配中の容疑者が身柄を拘束された。",
-   "source": "Sahara Reporters",
-   "url": "https://saharareporters.com/2026/11/26/interpol-arrests-65-suspects-uncovers-terrorism-networks-across-18-countries"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-11-25T12:00",
-   "title": "米司法省、国際詐欺網の一斉摘発で800人超を起訴",
-   "summary": "「オペレーション・ブラックアウト」でアジア・アフリカ・中東の29拠点を解体し、巨額の資産を押収したと発表。拠点では人身取引の被害者が詐欺に使われていたとされる。",
-   "source": "LAVX News",
-   "url": "https://news.lavx.hu/ja/article/bei-shihosho-kiroku-teki-na-sekai-kibo-no-sagi-tekihatsu-de-800-nin-o-kiso"
   }
  ]
 };
