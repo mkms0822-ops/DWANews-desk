@@ -208,6 +208,7 @@ function home(){
  <button data-go="contacts" style="--c:var(--conflict)"><small>未対応の問い合わせ</small><strong>${cc}</strong><span>件　→ 問い合わせへ</span></button>
  <button data-go="subs" style="--c:var(--economy)"><small>速報メール 有効登録者</small><strong>${i.active}</strong><span>人（確認待ち ${i.pending}人）</span></button>
  <button data-go="send" style="--c:var(--politics)"><small>今日あと送れるメール</small><strong>${i.quota}</strong><span>通　→ 速報配信へ</span></button></div>
+ <p class="note" style="margin:-6px 0 16px">🛰 災害情報の自動監視（5分ごと）：${i.watchLast?`最終確認 ${fmt(i.watchLast)}`:"まだ動いていません（Code.gs を更新して setup を実行してください）"}</p>
  <div class="g2"><div class="box" style="margin:0"><h2>新しい問い合わせ</h2>${DATA.contacts.slice(0,5).map(c=>`<p style="margin:0 0 8px">${st(c.state)} <b>${esc(c.kind)}</b>　<span class="note">${fmt(c.date)}</span><br><span class="note">${esc(String(c.message).slice(0,60))}${String(c.message).length>60?"…":""}</span></p>`).join("")||`<p class="note">まだありません</p>`}</div>
  <div class="box" style="margin:0"><h2>新しい投稿</h2>${DATA.posts.slice(0,5).map(p=>`<p style="margin:0 0 8px">${st(p.state)} <b>${esc(p.title)}</b><br><span class="note">${esc(p.name)}｜${fmt(p.date)}</span></p>`).join("")||`<p class="note">まだありません</p>`}
  <h2 style="margin-top:18px">最後の速報</h2>${last?`<p style="margin:0"><b>${esc(last.title)}</b><br><span class="note">${fmt(last.date)}｜メール ${last.sent||0}通｜${last.site?"サイト表示":"サイト非表示"}</span></p>`:`<p class="note">まだ配信していません</p>`}</div></div>`;

@@ -351,7 +351,7 @@ footer p{margin:0 0 6px;max-width:70em}
    <li>投稿する写真は、送信前にこの端末内で縮小します。</li>
    <li><b>アクセス集計</b>：サイトの改善のため、ページが表示された回数と、ボタン・リンクが押された回数（押された場所の名前のみ）を数えています。今日・今月すでに訪問したかどうかの印をこの端末内（localStorage）に保存し、訪問者数を数えるのに使います。氏名・メールアドレス・IPアドレスなど個人を特定する情報は記録しません。ブラウザの「トラッキング拒否」設定をオンにしている場合は数えません。</li></ul>
    <h4>4. 外部サービス</h4>
-   <ul><li>文字の表示に Google Fonts、記事投稿のログインに Google アカウント（Google Identity Services）、相場の表示に TradingView を利用しています。読み込みの際、IPアドレスなどの通信情報が各社に送られることがあります。</li>
+   <ul><li>文字の表示に Google Fonts、記事投稿のログインに Google アカウント（Google Identity Services）、相場の表示に TradingView、地震・津波情報の表示に P2P地震情報（気象庁発表の中継）を利用しています。読み込みの際、IPアドレスなどの通信情報が各社に送られることがあります。</li>
    <li>本サイトは GitHub Pages（および claude.ai の公開基盤）上で配信しており、アクセス記録が配信基盤側に残る場合があります。</li>
    <li>記事の「元記事を読む」から移動した先のサイトでの情報の扱いは、各サイトの方針に従います。</li></ul>
    <h4>5. 掲載内容について</h4>
@@ -477,7 +477,10 @@ function buildTicker(L){
 }
 buildTicker(BR);
 /* 管理画面（スプレッドシート）から配信した速報を先頭に追加 */
-if(window.DWA&&DWA.READY)DWA.get("breaking").then(j=>{const L=(j&&j.items||[]).filter(b=>b&&b.text);if(L.length)buildTicker([...BR.filter(b=>b.pin),...L,...BR.filter(b=>!b.pin)])}).catch(()=>{});
+let LIVE_GAS=[],LIVE_EQ=[];
+function rebuildTicker(){const seen=new Set(),L=[...LIVE_EQ.filter(b=>b.big),...BR.filter(b=>b.pin),...LIVE_EQ.filter(b=>!b.big),...LIVE_GAS,...BR.filter(b=>!b.pin)].filter(b=>{const k=b.text;if(seen.has(k))return false;seen.add(k);return true});buildTicker(L)}
+if(window.DWA&&DWA.READY)DWA.get("breaking").then(j=>{LIVE_GAS=(j&&j.items||[]).filter(b=>b&&b.text);if(LIVE_GAS.length)rebuildTicker()}).catch(()=>{});
+if(window.DWA&&DWA.onQuake)DWA.onQuake(L=>{const k=JSON.stringify(L);if(k===rebuildTicker._eq)return;rebuildTicker._eq=k;LIVE_EQ=L;rebuildTicker()});
 const tp=document.getElementById("tp"),tk=document.getElementById("tick");
 tp.addEventListener("click",()=>{const p=tk.classList.toggle("paused");tp.setAttribute("aria-pressed",p);tp.textContent=p?"再生":"一時停止"});
 document.getElementById("upd").textContent=fmt(D.updated);document.getElementById("upd2").textContent=fmt(D.updated);

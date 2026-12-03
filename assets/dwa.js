@@ -52,6 +52,76 @@
   }
 
 
+
+  /* 地震・津波の即時表示（P2P地震情報の公開APIを閲覧者のブラウザから直接取得。1分ごと） */
+  const EQ_API = "https://api.p2pquake.net/v2/history?codes=551&codes=552&limit=40";
+  const EQ_MIN = 40;                 // 速報テロップに出す最小震度（40=震度4）
+  const EQ_ALERT = 45;               // 画面上部の警報帯を出す震度（45=震度5弱）
+  const SCALE = { 10: "1", 20: "2", 30: "3", 40: "4", 45: "5弱", 46: "5弱以上（推定）", 50: "5強", 55: "6弱", 60: "6強", 70: "7" };
+  const TSU = { MajorWarning: "大津波警報", Warning: "津波警報", Watch: "津波注意報" };
+  const TSU_RANK = { MajorWarning: 3, Warning: 2, Watch: 1 };
+  const DOM_TSU = { None: "津波の心配なし", Unknown: "", Checking: "津波の有無を調査中", NonEffective: "若干の海面変動の可能性", Watch: "津波注意報", Warning: "津波警報・注意報" };
+  const JMA_EQ = "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map";
+  const JMA_TSU = "https://www.jma.go.jp/bosai/map.html#contents=tsunami";
+  const pt = s => new Date(String(s || "").replace(/\//g, "-").replace(" ", "T").replace(/\.\d+$/, "") + "+09:00").getTime();
+  const isoJ = t => new Date(t + 9 * 3600e3).toISOString().slice(0, 16);
+  let EQ = { items: [], alert: null }, eqCbs = [];
+  function eqParse(list) {
+    const now = Date.now(), items = [], seen = new Set();
+    let alert = null;
+    // 津波（最新の発表だけを見る）
+    const ts = list.filter(x => x.code === 552).sort((a, b) => pt(b.issue && b.issue.time) - pt(a.issue && a.issue.time))[0];
+    if (ts && !ts.cancelled && now - pt(ts.issue.time) < 24 * 3600e3 && (ts.areas || []).length) {
+      const g = ts.areas.reduce((m, a) => TSU_RANK[a.grade] > TSU_RANK[m] ? a.grade : m, "Watch");
+      const names = ts.areas.filter(a => a.grade === g).map(a => a.name);
+      const text = `${TSU[g]}：${names.slice(0, 5).join("、")}${names.length > 5 ? ` ほか${names.length - 5}区域` : ""}`;
+      items.push({ date: isoJ(pt(ts.issue.time)), text: "🌊 " + text, url: JMA_TSU, eq: true, big: g !== "Watch" });
+      alert = { key: "t" + ts.id, level: g === "Watch" ? "watch" : "warn", title: TSU[g] + "が発表されています", body: `${names.slice(0, 8).join("、")}${names.length > 8 ? ` ほか${names.length - 8}区域` : ""}。海岸や河口から離れ、高台へ避難してください。`, url: JMA_TSU };
+    }
+    // 地震（同じ地震の複数の発表は、震度・震源の詳しいものを1件に）
+    const eqs = list.filter(x => x.code === 551 && x.earthquake && x.issue && x.issue.type !== "Foreign")
+      .sort((a, b) => pt(b.issue.time) - pt(a.issue.time));
+    for (const x of eqs) {
+      const e = x.earthquake, t = pt(e.time), key = e.time;
+      if (seen.has(key) || now - t > 24 * 3600e3) continue;
+      seen.add(key);
+      if (!(e.maxScale >= EQ_MIN)) continue;
+      const h = e.hypocenter || {}, sc = SCALE[e.maxScale] || "", known = h.name && h.magnitude > 0;
+      const where = known ? `${h.name}（M${h.magnitude}）` : "（震源は調査中）";
+      const tn = DOM_TSU[e.domesticTsunami] || "";
+      const hm = e.time.slice(11, 16);
+      items.push({ date: isoJ(t), text: `🔴 地震 震度${sc}　${where}${tn ? "　" + tn : ""}`, url: JMA_EQ, eq: true, big: e.maxScale >= EQ_ALERT });
+      if (!alert && e.maxScale >= EQ_ALERT && now - t < 3 * 3600e3) {
+        const prefs = [...new Set((x.points || []).filter(p => p.scale >= EQ_ALERT).map(p => p.pref))];
+        alert = { key: "q" + key, level: "warn", title: `${+e.time.slice(5, 7)}月${+e.time.slice(8, 10)}日 ${hm}ごろ　最大震度${sc}の地震`, body: `${known ? `震源は${h.name}、地震の規模はM${h.magnitude}。` : "震源は調査中です。"}${prefs.length ? `震度${SCALE[EQ_ALERT]}以上：${prefs.join("、")}。` : ""}${tn ? tn + "。" : ""}強い揺れのあった地域では、余震や落下物に注意してください。`, url: JMA_EQ };
+      }
+    }
+    return { items: items.slice(0, 6), alert };
+  }
+  function eqBanner(a) {
+    let el = document.getElementById("eqa");
+    let dismissed = ""; try { dismissed = sessionStorage.getItem("dwa-eqa") || ""; } catch (e) {}
+    if (!a || dismissed === a.key) { if (el) el.remove(); return; }
+    if (!el) { el = document.createElement("div"); el.id = "eqa"; el.setAttribute("role", "alert"); document.body.insertBefore(el, document.body.firstChild); }
+    el.className = "eqa " + a.level;
+    el.innerHTML = `<div class="eqi"><b>⚠ ${esc(a.title)}</b><span>${esc(a.body)}</span><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" data-trk="警報帯：気象庁の情報">気象庁の情報 ↗</a></div><button type="button" aria-label="この表示を閉じる" data-trk="警報帯：閉じる">×</button>`;
+    el.querySelector("button").onclick = () => { try { sessionStorage.setItem("dwa-eqa", a.key); } catch (e) {} el.remove(); };
+  }
+  async function eqTick() {
+    if (document.hidden) return;
+    try {
+      const r = await fetch(EQ_API, { cache: "no-store" });
+      if (!r.ok) return;
+      EQ = eqParse(await r.json());
+      eqBanner(EQ.alert);
+      eqCbs.forEach(f => { try { f(EQ.items); } catch (e) {} });
+    } catch (e) {}
+  }
+  function onQuake(f) { eqCbs.push(f); if (EQ.items.length) f(EQ.items); }
+  if (!IS_CLAUDE && !/admin\.html$/.test(location.pathname)) {
+    const go = () => { eqTick(); setInterval(eqTick, 60000); document.addEventListener("visibilitychange", () => { if (!document.hidden) eqTick(); }); };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+  }
   /* 読者投稿の募集文コピー：<div data-dwa-recruit></div> に差し込む */
   const RECRUIT_URL = "https://news.bousai0111.online/post.html";
   const RECRUIT_TEXT = `【読者投稿を募集しています】DWAニュースデスク
@@ -152,7 +222,7 @@ ${long ? `<p class="pv">${esc(String(p.body).slice(0, 150))}…</p><details><sum
       beacon({ t: "c", k: label(el) });
     }, true);
   }
-  window.DWA = { cfg: C, READY, PAGE, beacon, mountRecruit, copyText, RECRUIT_TEXT, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
+  window.DWA = { cfg: C, READY, PAGE, beacon, onQuake, eqParse, mountRecruit, copyText, RECRUIT_TEXT, IS_CLAUDE, NOT_READY, esc, get, post, mountSub, postCard, loadPosts, PCAT, fmt };
   const run = () => { document.querySelectorAll("[data-dwa-sub]").forEach(mountSub); document.querySelectorAll("[data-dwa-recruit]").forEach(mountRecruit); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();

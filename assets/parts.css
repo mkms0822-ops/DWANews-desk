@@ -39,3 +39,12 @@
 .rcw button{font:inherit;font-weight:700;font-size:15px;min-height:46px;padding:0 16px;border-radius:10px;border:2px solid var(--sports,#00666e);background:var(--sports,#00666e);color:#fff;cursor:pointer}
 .rcw button.sub{background:var(--bg);color:var(--ink);border-color:var(--line)}
 .rcw .msg{font-size:14px;margin:8px 0 0;color:var(--ink)}
+/* 地震・津波の警報帯 */
+.eqa{position:sticky;top:0;z-index:60;display:flex;align-items:flex-start;gap:10px;padding:10px max(4vw,14px);background:#c4161c;color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.eqa.watch{background:#b45309}
+.eqa .eqi{flex:1;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;max-width:1240px;margin:0 auto}
+.eqa b{font-size:17px}
+.eqa span{font-size:15px;line-height:1.6}
+.eqa a{color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap}
+.eqa button{flex:none;font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border-radius:8px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
+@media print{.eqa{display:none}}
