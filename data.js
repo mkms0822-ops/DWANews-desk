@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-04T18:00:00+09:00",
+ "updated": "2026-12-04T19:40+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -37,6 +37,16 @@ window.NEWS = {
    "text": "【速報】失効免許証の個人情報を警察が不正流用、神奈川含め11府県警に　神奈川は53署で",
    "url": "https://news.yahoo.co.jp/articles/9431ffd038ce4d059ffc3a585ad2ca1beee41d7f",
    "pin": true
+  },
+  {
+   "date": "2026-12-04T19:28",
+   "text": "ロシア西部サロフの核関連施設で火災、5人死亡　周辺の放射線量に異常なし",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
+  },
+  {
+   "date": "2026-12-04T19:25",
+   "text": "ゼレンスキー氏「ロシアの軍産複合体施設を長距離攻撃」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86564"
   },
   {
    "date": "2026-12-04T17:07",
@@ -92,24 +102,31 @@ window.NEWS = {
    "date": "2026-12-03T23:43",
    "text": "日米財務相が会談、円安に「高い警戒感で連携」　片山氏「断固たる措置」",
    "url": "https://news.web.nhk/newsweb/na/nd-20261203de85995"
-  },
-  {
-   "date": "2026-12-03T20:29",
-   "text": "「高度専門職」の年収要件引き上げへ　入管庁が調整",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85959"
-  },
-  {
-   "date": "2026-12-03T20:23",
-   "text": "元プロテニス平木理化被告、詐欺事件の初公判で無罪主張　高知地裁",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85927"
   }
  ],
  "articles": [
   {
    "cat": "disaster",
-   "date": "2026-12-04T17:07",
-   "title": "大阪・藤井寺市で住宅火災か、「燃えている」と通報相次ぐ",
-   "summary": "4日夕方、大阪府藤井寺市で「住宅が燃えている」との通報が相次いだ。NHKが上空から現場の様子を伝えている。被害の詳しい状況は伝えられていない。",
+   "date": "2026-12-04T19:28",
+   "top": true,
+   "title": "ロシア西部サロフの核関連施設で火災、5人死亡　周辺の放射線量に異常なし",
+   "summary": "ロシア西部ニジニーノブゴロド州の閉鎖都市サロフにあるロシア連邦核センターで、3日の通常作業中に火災が起き、職員5人が死亡した。同センターは、現場は核分裂性物質を扱う施設ではなく、外部の住民や環境への脅威はないとしている。非常事態省によると周辺の放射線量も正常範囲。原因は分かっていない。",
+   "source": "NHK（共同通信・ロイター）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-04T19:25",
+   "title": "ゼレンスキー大統領「ロシアの軍産複合体施設を長距離攻撃」　核施設火災との関連は不明",
+   "summary": "ウクライナのゼレンスキー大統領は4日、ニジニーノブゴロド州とクラスノダール地方の重要施設を攻撃したとSNSに投稿した。ミサイルや誘導爆弾を製造するロシア最大級の施設も含まれるという。同日報じられたサロフの核施設火災との関連は分かっていない。",
+   "source": "NHK／テレビ朝日系（ANN）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86564"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-04T18:36",
+   "title": "大阪・藤井寺市の住宅火災、長屋から燃え広がる　消防「病院搬送者なし」",
+   "summary": "4日夕方、大阪府藤井寺市で「住宅が燃えている」との通報が相次いだ。長屋から燃え広がったとみられ、消防によると、これまでに病院へ搬送された人はいない。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86419"
   },
@@ -456,14 +473,6 @@ window.NEWS = {
    "url": "https://www.nikkei.com/article/DGXZQOKC020PL0S6A201C2000000/"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-02T09:16",
-   "title": "中国が地球低軌道で新型宇宙兵器を実験、米国防総省が確認",
-   "summary": "中国が10月下旬、地球低軌道で衛星を攻撃できる宇宙配備型の兵器を実験していたことが分かった。ロイター通信が最初に報じ、米国防総省は「中国が米国の安全保障を脅かす兵器能力を積極的に開発していることを示す」との声明で実験を確認した。トランプ大統領は政府として調べているとしつつ、米国も宇宙で兵器を試験していると述べた。中国大使館は宇宙の兵器化に反対する立場を示した。",
-   "source": "AP（CTV News）",
-   "url": "https://www.ctvnews.ca/world/article/pentagon-says-china-recently-tested-a-space-weapon/"
-  },
-  {
    "cat": "disaster",
    "date": "2026-12-02T04:29",
    "title": "南カリフォルニアなどで2600万人超に洪水注意報、強制避難も",
@@ -495,14 +504,6 @@ window.NEWS = {
    "summary": "中国公安省によると、ネット口座の売買や不正な支払い決済で詐欺組織を支えていたとされる。全国的な取り締まりキャンペーンの一環。",
    "source": "KuCoin News",
    "url": "https://www.kucoin.com/ja/news/flash/chinese-police-in-shandong-disband-4-virtual-currency-linked-illegal-settlement-groups-arrest-43-suspects"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-11-30T12:07",
-   "title": "アラスカ・アリューシャン列島沖でM7.4、津波注意報は解除",
-   "summary": "日本時間30日昼、アラスカ西部アリューシャン列島のラット諸島沖を震源とする浅い地震が発生し、一部に津波注意報が出された。その後M6.0の余震も観測されたが、注意報は解除され、被害の可能性は低いとされる。",
-   "source": "UPI",
-   "url": "https://www.upi.com/Top_News/US/2026/11/30/Alaska-earthquake/1321796013260/"
   },
   {
    "cat": "sports",
