@@ -46,6 +46,15 @@
   "archived": "2026-12-04"
  },
  {
+  "cat": "conflict",
+  "date": "2026-11-30T12:00",
+  "title": "イラン外相「米国との間接協議に新たな進展なし」",
+  "summary": "アラグチ外相が協議の停滞を表明。サウジ主導連合とイエメンのフーシ派も攻撃の応酬を続けている。",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+  "archived": "2026-12-04"
+ },
+ {
   "cat": "disaster",
   "date": "2026-11-30T11:48",
   "title": "インド北部ラダック地方でM5.5の地震",
@@ -53,6 +62,15 @@
   "source": "VolcanoDiscovery",
   "url": "https://www.volcanodiscovery.com/earthquakes/news/434631/World-earthquake-report-for-30-Nov-2026.html",
   "archived": "2026-12-03"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-11-30T11:45",
+  "title": "米軍、ホルムズ海峡で機雷敷設中のイラン無人艇を攻撃",
+  "summary": "米中央軍は、海峡で機雷を敷設しようとしていたイラン側の無人水上艇を破壊したと発表。米国が船舶護衛を続ける一方、イランは海峡の支配を主張し、にらみ合いが続く。",
+  "source": "Al Arabiya",
+  "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-strait-of-hormuz",
+  "archived": "2026-12-04"
  },
  {
   "cat": "conflict",
@@ -80,6 +98,15 @@
   "source": "AP（ClickOnDetroit）",
   "url": "https://www.clickondetroit.com/news/world/2026/11/30/hamas-urges-real-ceasefire-in-gaza-and-repeats-commitment-to-disarm-and-other-mideast-news/",
   "archived": "2026-12-03"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-11-30T04:00",
+  "title": "プレミア第12節、首位アーセナルとマンCが2-2で引き分け",
+  "summary": "マンCは2度リードしたが追いつかれ、5試合勝ちなし。首位アーセナルとの差は6のまま。",
+  "source": "新浪体育",
+  "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wcls.html",
+  "archived": "2026-12-04"
  },
  {
   "cat": "sports",
