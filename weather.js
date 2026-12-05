@@ -10,7 +10,7 @@
 
   /* ---------- 地域定義（気象庁の予報区コード） ---------- */
   var REGIONS = [
-    { code: "260000", name: "長岡京", label: "長岡京（京都南部）", wx: "南部", tmp: "京都", wk: "南部", wkTmp: "京都" },
+    { code: "260000", name: "京都府", label: "京都府（南部）", wx: "南部", tmp: "京都", wk: "南部", wkTmp: "京都" },
     { code: "130000", name: "東京", label: "東京（東京地方）", wx: "東京地方", tmp: "東京", wk: "東京地方", wkTmp: "東京" },
     { code: "270000", name: "大阪", label: "大阪（大阪府）", wx: "大阪府", tmp: "大阪", wk: "大阪府", wkTmp: "大阪" },
     { code: "230000", name: "名古屋", label: "名古屋（愛知県西部）", wx: "西部", tmp: "名古屋", wk: "愛知県", wkTmp: "名古屋" },
@@ -21,7 +21,7 @@
     { code: "430000", name: "熊本", label: "熊本（熊本地方）", wx: "熊本地方", tmp: "熊本", wk: "熊本県", wkTmp: "熊本" },
     { code: "471000", name: "那覇", label: "那覇（沖縄本島中南部）", wx: "本島中南部", tmp: "那覇", wk: "沖縄本島地方", wkTmp: "那覇" }
   ];
-  var DEFAULT_CODE = "260000"; /* 長岡京 */
+  var DEFAULT_CODE = "260000"; /* 京都府 */
   var API = "https://www.jma.go.jp/bosai/forecast/data/forecast/";
   var CACHE_PREFIX = "dwa-weather-";
   var REGION_KEY = "dwa-weather-region";
@@ -745,7 +745,7 @@
     if (!pref || !city || !areaData) return;
     var list = municipalitiesOf(pref.value, areaData);
     city.innerHTML = list.map(function (m) {
-      var sel = (isInit && pref.value === "260000" && m.code === "2620900") ? " selected" : "";
+      var sel = (isInit && pref.value === "260000" && m.code === "2610000") ? " selected" : "";
       return '<option value="' + m.code + '"' + sel + ">" + esc(m.name) + "</option>";
     }).join("");
   }
