@@ -81,3 +81,66 @@
 .wx-rel{display:inline-block;margin-left:6px;font-size:12px;color:var(--mut);font-weight:400}
 .wx-src{margin:16px 0 0;font-size:13px;color:var(--mut)}
 @media(max-width:600px){.wx-card h3{font-size:16px}.wx-ico{font-size:38px}}
+/* 天気タブ（地域の天気／全国／登録地点／世界／警報・注意報） */
+.wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.wx-tabs button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-tabs button[aria-selected=true]{background:#0b6fa4;border-color:#0b6fa4;color:#fff}
+.wx-panel{margin-top:4px}
+.wx-desc{margin:0 0 12px;font-size:14px;color:var(--mut);line-height:1.6}
+/* 全国グリッド */
+.wx-nat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px}
+.wx-nat-cell{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.wx-nat-cell h3{font-size:16px;margin:0 0 4px}
+.wx-nat-cell .wx-ico{font-size:34px;margin:2px 0 4px}
+.wx-nat-cell .wx-w{font-size:15px}
+.wx-nat-cell .wx-t,.wx-nat-cell .wx-p{font-size:14px}
+.wx-nat-date{margin:4px 0 0;font-size:13px;color:var(--mut)}
+/* 地点登録フォーム */
+.wx-reg-form{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:0 0 10px}
+.wx-reg-form label{font-size:14px;font-weight:700;color:var(--mut)}
+.wx-reg-form select{display:block;margin-top:4px;font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);max-width:100%}
+.wx-reg-form select:disabled{opacity:.55}
+.wx-reg-form .wx-ref{flex:none}
+.wx-place-count{margin:0 0 12px;font-size:14px;color:var(--mut)}
+/* 登録地点カード */
+.wx-place-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);margin:0 0 16px}
+.wx-place-card h3{font-size:18px;margin:0 0 8px}
+.wx-place-card h3 span{font-weight:400;color:var(--mut);font-size:14px}
+.wx-mini-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:0 0 8px}
+.wx-mini{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.wx-mini h4{font-size:15px;margin:0 0 4px}
+.wx-mini h4 span{font-weight:400;color:var(--mut);font-size:13px}
+.wx-mini .wx-ico{font-size:32px;margin:2px 0 4px}
+.wx-mini .wx-w{font-size:15px}
+.wx-mini .wx-t,.wx-mini .wx-p{font-size:14px}
+.wx-week-det{margin:8px 0 0}
+.wx-week-det summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--focus);padding:6px 0}
+.wx-tbl-mini{font-size:14px;min-width:480px}
+.wx-del{font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #b3261e;background:var(--bg);color:#b3261e;cursor:pointer;margin-top:10px}
+.wx-del:hover{background:#b3261e;color:#fff}
+/* 世界の天気 */
+.wx-world-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.wx-world-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.wx-world-card h3{font-size:17px;margin:0 0 4px}
+.wx-world-card .wx-ico{font-size:38px;margin:2px 0 4px}
+.wx-world-card .wx-w{font-size:16px}
+.wx-world-card .wx-t{font-size:14px;line-height:1.7}
+/* 警報・注意報 */
+.wx-warn-pref{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);margin:0 0 16px}
+.wx-warn-pref h3{font-size:18px;margin:0 0 4px}
+.wx-warn-head{margin:0 0 10px;font-size:15px;line-height:1.6}
+.wx-warn-none{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--ok)}
+.wx-warn-list{margin:8px 0 0;padding:0;list-style:none}
+.wx-warn-list li{margin:0 0 8px;font-size:15px;line-height:1.7}
+.wx-warn-list b{margin-right:6px}
+.wx-badge{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:700;font-size:13px;line-height:1.6;white-space:nowrap}
+.wx-warn-special{background:#c4161c;color:#fff}
+.wx-warn-danger{background:#e65100;color:#fff}
+.wx-warn-warning{background:#ef6c00;color:#fff}
+.wx-warn-advisory{background:#f9a825;color:#1a1a1a}
+@media(max-width:600px){
+.wx-nat-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
+.wx-world-grid{grid-template-columns:1fr}
+.wx-tabs button{font-size:14px;padding:8px 12px}
+.wx-mini-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}

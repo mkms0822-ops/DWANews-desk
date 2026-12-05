@@ -2,7 +2,9 @@
    気象庁の予報API（https://www.jma.go.jp/bosai/forecast/data/forecast/{予報区コード}.json）を
    閲覧者のブラウザから直接取得して表示します。APIキー不要・無料。
    取得した予報は端末内（localStorage）に時刻付きで保存し、取得に失敗したときは
-   保存済みの予報を表示します。30分ごとに自動で再取得します。 */
+   保存済みの予報を表示します。30分ごとに自動で再取得します。
+   タブ：地域の天気（10地域）／全国（16都市）／登録地点（最大3か所・localStorage）／
+   世界（Open-Meteo 10都市）／警報・注意報（気象庁の警報API）。 */
 (function () {
   "use strict";
 
@@ -25,6 +27,24 @@
   var REGION_KEY = "dwa-weather-region";
   var REFRESH_MS = 30 * 60 * 1000; /* 30分ごとに自動再取得 */
   var STALE_MS = 10 * 60 * 1000;   /* タブ再表示時は10分以上経っていたら再取得 */
+
+  /* ---------- 全国グリッド用の追加都市（既存10地域＋6都市＝16都市） ---------- */
+  var NAT_EXTRA = [
+    { code: "150000", name: "新潟", wx: "下越", tmp: "新潟" },
+    { code: "170000", name: "金沢", wx: "加賀", tmp: "金沢" },
+    { code: "220000", name: "静岡", wx: "中部", tmp: "静岡" },
+    { code: "330000", name: "岡山", wx: "南部", tmp: "岡山" },
+    { code: "370000", name: "高松", wx: "香川県", tmp: "高松" },
+    { code: "460100", name: "鹿児島", wx: "薩摩地方", tmp: "鹿児島" }
+  ];
+  var NATIONAL = REGIONS.concat(NAT_EXTRA);
+  /* ---------- 地点登録（area.json） ---------- */
+  var AREA_API = "https://www.jma.go.jp/bosai/common/const/area.json";
+  var AREA_KEY = "dwa-weather-area";
+  var PLACES_KEY = "dwa-weather-places";
+  var MAX_PLACES = 3;
+  /* ---------- 警報・注意報 ---------- */
+  var WARN_API = "https://www.jma.go.jp/bosai/warning/data/warning/";
 
   /* ---------- 天気コード表（気象庁の防災情報ページの天気コード表より。コード → [短い天気文言, 代表天気]） ---------- */
   var WCODE = {
@@ -149,6 +169,79 @@
   };
   var REP_NAME = { "100": "晴れ", "200": "くもり", "300": "雨", "400": "雪" };
 
+  /* ---------- 世界の天気（Open-Meteo。無料・キー不要・CORS許可） ---------- */
+  var WORLD_CITIES = [
+    { id: "london", name: "ロンドン", lat: 51.5074, lon: -0.1278, tz: "Europe/London" },
+    { id: "paris", name: "パリ", lat: 48.8566, lon: 2.3522, tz: "Europe/Paris" },
+    { id: "newyork", name: "ニューヨーク", lat: 40.7128, lon: -74.0060, tz: "America/New_York" },
+    { id: "losangeles", name: "ロサンゼルス", lat: 34.0522, lon: -118.2437, tz: "America/Los_Angeles" },
+    { id: "beijing", name: "北京", lat: 39.9042, lon: 116.4074, tz: "Asia/Shanghai" },
+    { id: "shanghai", name: "上海", lat: 31.2304, lon: 121.4737, tz: "Asia/Shanghai" },
+    { id: "seoul", name: "ソウル", lat: 37.5665, lon: 126.9780, tz: "Asia/Seoul" },
+    { id: "singapore", name: "シンガポール", lat: 1.3521, lon: 103.8198, tz: "Asia/Singapore" },
+    { id: "sydney", name: "シドニー", lat: -33.8688, lon: 151.2093, tz: "Australia/Sydney" },
+    { id: "honolulu", name: "ホノルル", lat: 21.3069, lon: -157.8583, tz: "Pacific/Honolulu" }
+  ];
+  var WORLD_CACHE_PREFIX = "dwa-world-";
+  var WORLD_TTL = 30 * 60 * 1000; /* 30分キャッシュ */
+  /* WMO天気コード → [日本語, 代表天気]（代表天気は既存の考え方と同じ：100晴・200曇・300雨・400雪） */
+  var WMO = {
+    "0": ["快晴", "100"], "1": ["晴れ", "100"], "2": ["部分的に曇り", "200"], "3": ["曇り", "200"],
+    "45": ["霧", "200"], "48": ["霧", "200"],
+    "51": ["霧雨", "300"], "53": ["霧雨", "300"], "55": ["霧雨", "300"],
+    "56": ["凍結霧雨", "300"], "57": ["凍結霧雨", "300"],
+    "61": ["雨", "300"], "63": ["雨", "300"], "65": ["雨", "300"],
+    "66": ["凍雨", "300"], "67": ["凍雨", "300"],
+    "71": ["雪", "400"], "73": ["雪", "400"], "75": ["雪", "400"],
+    "77": ["雪粒", "400"],
+    "80": ["にわか雨", "300"], "81": ["にわか雨", "300"], "82": ["にわか雨", "300"],
+    "85": ["にわか雪", "400"], "86": ["にわか雪", "400"],
+    "95": ["雷雨", "300"], "96": ["雹を伴う雷雨", "300"], "99": ["雹を伴う雷雨", "300"]
+  };
+  /* ---------- 警報・注意報の種別コード表（気象庁マニュアル別表3。特別警報と注意報の取り違え厳禁） ---------- */
+  var WARN_INFO = {
+    /* 特別警報（赤で強調） */
+    "32": { name: "暴風雪特別警報", level: "special" },
+    "33": { name: "大雨特別警報", level: "special" },
+    "35": { name: "暴風特別警報", level: "special" },
+    "36": { name: "大雪特別警報", level: "special" },
+    "37": { name: "波浪特別警報", level: "special" },
+    "38": { name: "高潮特別警報", level: "special" },
+    "39": { name: "土砂災害特別警報", level: "special" },
+    /* 危険警報（レベル4） */
+    "43": { name: "大雨危険警報", level: "danger" },
+    "48": { name: "高潮危険警報", level: "danger" },
+    "49": { name: "土砂災害危険警報", level: "danger" },
+    /* 警報（レベル3） */
+    "02": { name: "暴風雪警報", level: "warning" },
+    "03": { name: "大雨警報", level: "warning" },
+    "04": { name: "洪水警報", level: "warning" },
+    "05": { name: "暴風警報", level: "warning" },
+    "06": { name: "大雪警報", level: "warning" },
+    "07": { name: "波浪警報", level: "warning" },
+    "08": { name: "高潮警報", level: "warning" },
+    "09": { name: "土砂災害警報", level: "warning" },
+    /* 注意報（レベル2） */
+    "10": { name: "大雨注意報", level: "advisory" },
+    "12": { name: "大雪注意報", level: "advisory" },
+    "13": { name: "風雪注意報", level: "advisory" },
+    "14": { name: "雷注意報", level: "advisory" },
+    "15": { name: "強風注意報", level: "advisory" },
+    "16": { name: "波浪注意報", level: "advisory" },
+    "17": { name: "融雪注意報", level: "advisory" },
+    "18": { name: "洪水注意報", level: "advisory" },
+    "19": { name: "高潮注意報", level: "advisory" },
+    "20": { name: "濃霧注意報", level: "advisory" },
+    "21": { name: "乾燥注意報", level: "advisory" },
+    "22": { name: "なだれ注意報", level: "advisory" },
+    "23": { name: "低温注意報", level: "advisory" },
+    "24": { name: "霜注意報", level: "advisory" },
+    "25": { name: "着氷注意報", level: "advisory" },
+    "26": { name: "着雪注意報", level: "advisory" },
+    "27": { name: "その他の注意報", level: "advisory" },
+    "29": { name: "土砂災害注意報", level: "advisory" }
+  };
+
   /* ---------- 小物 ---------- */
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -252,14 +345,23 @@
     /* 3日予報カード（今日・明日・明後日。空きは週間予報の値で補う） */
     var days = [];
     var defs = (ts[0] && ts[0].timeDefines) || [];
-    var labels = ["今日", "明日", "明後日"];
+    /* ラベルは位置ではなく実際の日付で決める（深夜〜早朝は前日夕方の予報が最新のため、位置だけだと「今日」が前日になる） */
+    var _now = new Date();
+    var _today = _now.getFullYear() + "-" + String(_now.getMonth() + 1).padStart(2, "0") + "-" + String(_now.getDate()).padStart(2, "0");
+    var _todayD = dayOf(_today);
+    function dayLabel(d) {
+      var dd = dayOf(d);
+      if (!dd || !_todayD) return "";
+      var diff = Math.round((dd - _todayD) / 86400000);
+      return diff === 0 ? "今日" : diff === 1 ? "明日" : diff === 2 ? "明後日" : "";
+    }
     defs.forEach(function (td, i) {
       var d = String(td).slice(0, 10);
       var wk = weekByDate[d] || {};
       var tp = tempsByDate[d] || {};
       days.push({
         date: d,
-        label: labels[i] || "",
+        label: dayLabel(d),
         weather: wArea ? clean((wArea.weathers || [])[i]) : "",
         code: wArea ? String((wArea.weatherCodes || [])[i] || "") : "",
         wind: wArea ? clean((wArea.winds || [])[i]) : "",
@@ -297,6 +399,27 @@
   }
   function saveCache(code, data) {
     try { localStorage.setItem(cacheKey(code), JSON.stringify({ savedAt: Date.now(), data: data })); } catch (e) {}
+  }
+
+  /* ---------- 汎用取得（全国・登録地点用。地域ビューには触れない） ---------- */
+  function getForecast(code, region) {
+    return fetch(API + code + ".json", { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (json) {
+      var data = parseForecast(region, json);
+      saveCache(code, data);
+      return data;
+    }).catch(function () {
+      var cached = loadCache(code);
+      return cached ? cached.data : null;
+    });
+  }
+  /* 3日予報のうち「今日」の1日分（日付ベースのラベルが「今日」のもの。無ければ先頭） */
+  function todayDay(data) {
+    if (!data || !data.days || !data.days.length) return null;
+    for (var i = 0; i < data.days.length; i++) if (data.days[i].label === "今日") return data.days[i];
+    return data.days[0];
   }
 
   /* ---------- 描画 ---------- */
@@ -415,6 +538,467 @@
     fetchRegion(code);
   }
 
+
+  /* ---------- タブ（地域の天気／全国／登録地点／世界／警報・注意報） ---------- */
+  var TABS = ["region", "national", "places", "world", "warning"];
+  var currentTab = "region";
+  var tabLoadedAt = {};
+  var TAB_STALE_MS = 10 * 60 * 1000; /* タブ再表示時は10分以上経っていたら再取得 */
+
+  function switchTab(name, force) {
+    if (TABS.indexOf(name) < 0) name = "region";
+    currentTab = name;
+    var bar = $("wx-tabs");
+    if (bar) bar.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-selected", String(b.dataset.tab === name));
+    });
+    TABS.forEach(function (t) {
+      var p = $("wx-panel-" + t);
+      if (p) p.hidden = (t !== name);
+    });
+    if (force || !tabLoadedAt[name] || Date.now() - tabLoadedAt[name] > TAB_STALE_MS) {
+      tabLoadedAt[name] = Date.now();
+      if (name === "national") renderNational();
+      else if (name === "places") renderPlaces();
+      else if (name === "world") renderWorld();
+      else if (name === "warning") renderWarnings();
+    }
+  }
+  function refreshCurrentTab() {
+    if (!isWeatherView()) return;
+    if (currentTab === "region") { fetchRegion(current); return; }
+    tabLoadedAt[currentTab] = Date.now();
+    if (currentTab === "national") renderNational();
+    else if (currentTab === "places") renderPlaces();
+    else if (currentTab === "world") renderWorld();
+    else if (currentTab === "warning") renderWarnings();
+  }
+
+  /* ---------- 全国（16都市の今日の天気） ---------- */
+  function renderNational() {
+    var box = $("wx-nat-grid");
+    if (!box) return;
+    box.innerHTML = NATIONAL.map(function (r) {
+      return '<article class="wx-nat-cell" data-code="' + r.code + '"><h3>' + esc(r.name) + '</h3><p class="empty">読み込み中…</p></article>';
+    }).join("");
+    NATIONAL.forEach(function (r) {
+      var cached = loadCache(r.code);
+      if (cached) updateNatCell(r, cached.data);
+      getForecast(r.code, r).then(function (data) {
+        if (data) updateNatCell(r, data);
+        else if (!cached) natCellError(r);
+      });
+    });
+  }
+  function updateNatCell(r, data) {
+    var cell = document.querySelector('.wx-nat-cell[data-code="' + r.code + '"]');
+    if (!cell) return;
+    var d = todayDay(data);
+    if (!d) { natCellError(r); return; }
+    var tmin = d.tmin != null ? d.tmin + "℃" : "—";
+    var tmax = d.tmax != null ? d.tmax + "℃" : "—";
+    var pop = d.pop != null ? d.pop + "%" : "—";
+    cell.innerHTML = "<h3>" + esc(r.name) + "</h3>" +
+      '<p class="wx-ico" aria-hidden="true">' + iconFor(d.code) + "</p>" +
+      '<p class="wx-w">' + esc(d.weather || codeText(d.code)) + "</p>" +
+      "<p class=\"wx-t\">最低 " + tmin + " ／ 最高 " + tmax + "</p>" +
+      '<p class="wx-p">降水確率 ' + pop + "</p>" +
+      '<p class="wx-nat-date">' + fmtDay(d.date) + "</p>";
+  }
+  function natCellError(r) {
+    var cell = document.querySelector('.wx-nat-cell[data-code="' + r.code + '"]');
+    if (cell) cell.innerHTML = "<h3>" + esc(r.name) + "</h3><p class=\"empty\">取得できませんでした</p>";
+  }
+
+  /* ---------- area.json（都道府県・市区町村の親子関係） ---------- */
+  var areaData = null;
+  var areaPromise = null;
+  function loadArea() {
+    if (areaData) return Promise.resolve(areaData);
+    if (areaPromise) return areaPromise;
+    try {
+      var raw = localStorage.getItem(AREA_KEY);
+      if (raw) {
+        var o = JSON.parse(raw);
+        if (o && o.data && o.data.offices && o.data.class20s) { areaData = o.data; return Promise.resolve(areaData); }
+      }
+    } catch (e) {}
+    areaPromise = fetch(AREA_API, { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (json) {
+      areaData = json;
+      try { localStorage.setItem(AREA_KEY, JSON.stringify({ savedAt: Date.now(), data: json })); } catch (e) {}
+      return json;
+    }).catch(function (err) {
+      areaPromise = null;
+      throw err;
+    });
+    return areaPromise;
+  }
+  function municipalitiesOf(officeCode, area) {
+    var off = area.offices[officeCode];
+    if (!off) return [];
+    var list = [];
+    (off.children || []).forEach(function (c10) {
+      var c10v = area.class10s[c10]; if (!c10v) return;
+      (c10v.children || []).forEach(function (c15) {
+        var c15v = area.class15s[c15]; if (!c15v) return;
+        (c15v.children || []).forEach(function (c20) {
+          var c20v = area.class20s[c20];
+          if (c20v) list.push({ code: c20, name: c20v.name });
+        });
+      });
+    });
+    list.sort(function (a, b) { return a.name.localeCompare(b.name, "ja"); });
+    return list;
+  }
+  /* class20 → 予報の解決（class20→class15→class10→office） */
+  function resolvePlace(c20, area) {
+    var c20v = area.class20s[c20]; if (!c20v) return null;
+    var c15v = area.class15s[c20v.parent]; if (!c15v) return null;
+    var c10v = area.class10s[c15v.parent]; if (!c10v) return null;
+    var office = c10v.parent;
+    var offName = (area.offices[office] || {}).name || "";
+    return {
+      c20: c20, name: c20v.name, office: office, officeName: offName,
+      code: office, wx: c10v.name, tmp: c20v.name, wk: c10v.name, wkTmp: c20v.name
+    };
+  }
+
+  /* ---------- 登録地点（localStorage に常に記録。最大3か所） ---------- */
+  function loadPlaces() {
+    try {
+      var raw = localStorage.getItem(PLACES_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  }
+  function savePlaces(list) {
+    try { localStorage.setItem(PLACES_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  var placeFormInit = false;
+  function renderPlaces() {
+    var listBox = $("wx-places-list");
+    var places = loadPlaces();
+    var count = $("wx-place-count");
+    if (count) count.textContent = "登録済み " + places.length + " / " + MAX_PLACES + "か所";
+    var atLimit = places.length >= MAX_PLACES;
+    var pref = $("wx-pref"), city = $("wx-city"), add = $("wx-add-place");
+    if (pref) pref.disabled = atLimit;
+    if (city) city.disabled = atLimit;
+    if (add) add.disabled = atLimit;
+    var note = $("wx-place-note");
+    if (note && atLimit) note.textContent = "3か所まで登録できます。登録済みの地点を削除すると新たに登録できます。";
+    if (!atLimit) {
+      if (areaData) fillPlaceForm();
+      else {
+        if (pref) { pref.innerHTML = "<option>地域データを読み込んでいます…</option>"; pref.disabled = true; }
+        loadArea().then(function () {
+          fillPlaceForm();
+          if (pref) pref.disabled = false;
+        }).catch(function () {
+          if (note) note.textContent = "地域データを取得できませんでした。上の「地域の天気」のボタンから選んでください。";
+        });
+      }
+    }
+    if (!listBox) return;
+    if (!places.length) {
+      listBox.innerHTML = '<p class="empty">まだ地点が登録されていません。上のフォームから自分の市区町村を登録してください。</p>';
+      return;
+    }
+    listBox.innerHTML = places.map(function (p) {
+      return '<article class="wx-place-card" data-c20="' + esc(p.c20) + '">' +
+        "<h3>" + esc(p.name) + ' <span>' + esc(p.officeName) + "</span></h3>" +
+        '<div class="wx-place-body"><p class="empty">天気予報を読み込んでいます…</p></div>' +
+        '<button type="button" class="wx-del" data-c20="' + esc(p.c20) + '">削除</button>' +
+        "</article>";
+    }).join("");
+    listBox.querySelectorAll(".wx-del").forEach(function (b) {
+      b.addEventListener("click", function () { removePlace(b.dataset.c20); });
+    });
+    places.forEach(function (p) {
+      getForecast(p.code, p).then(function (data) {
+        var card = listBox.querySelector('.wx-place-card[data-c20="' + p.c20 + '"]');
+        if (!card) return;
+        var body = card.querySelector(".wx-place-body");
+        if (!body) return;
+        if (!data) { body.innerHTML = '<p class="empty">予報を取得できませんでした。</p>'; return; }
+        body.innerHTML = miniCardsHTML(data) + weekMiniHTML(data);
+      });
+    });
+  }
+  function fillPlaceForm() {
+    var pref = $("wx-pref");
+    if (!pref || !areaData) return;
+    if (!placeFormInit) {
+      placeFormInit = true;
+      var codes = Object.keys(areaData.offices).sort();
+      pref.innerHTML = codes.map(function (c) {
+        return '<option value="' + c + '"' + (c === "260000" ? " selected" : "") + ">" + esc(areaData.offices[c].name) + "</option>";
+      }).join("");
+      fillCitySelect(true);
+    }
+  }
+  function fillCitySelect(isInit) {
+    var pref = $("wx-pref"), city = $("wx-city");
+    if (!pref || !city || !areaData) return;
+    var list = municipalitiesOf(pref.value, areaData);
+    city.innerHTML = list.map(function (m) {
+      var sel = (isInit && pref.value === "260000" && m.code === "2620900") ? " selected" : "";
+      return '<option value="' + m.code + '"' + sel + ">" + esc(m.name) + "</option>";
+    }).join("");
+  }
+  function addPlace() {
+    var city = $("wx-city");
+    var note = $("wx-place-note");
+    if (!city || !city.value || !areaData) return;
+    var places = loadPlaces();
+    if (places.length >= MAX_PLACES) { if (note) note.textContent = "3か所まで登録できます。"; return; }
+    if (places.some(function (p) { return p.c20 === city.value; })) {
+      if (note) note.textContent = "その地点はすでに登録されています。";
+      return;
+    }
+    var place = resolvePlace(city.value, areaData);
+    if (!place) { if (note) note.textContent = "その地点の予報を解決できませんでした。"; return; }
+    places.push(place);
+    savePlaces(places);
+    if (note) note.textContent = esc(place.name) + "を登録しました。";
+    renderPlaces();
+  }
+  function removePlace(c20) {
+    var places = loadPlaces().filter(function (p) { return p.c20 !== c20; });
+    savePlaces(places);
+    renderPlaces();
+  }
+  function miniCardsHTML(data) {
+    if (!data || !data.days || !data.days.length) return '<p class="empty">予報を取得できませんでした。</p>';
+    return '<div class="wx-mini-cards">' + data.days.map(function (d) {
+      var tmin = d.tmin != null ? d.tmin + "℃" : "—";
+      var tmax = d.tmax != null ? d.tmax + "℃" : "—";
+      var pop = d.pop != null ? d.pop + "%" : "—";
+      var lbl = d.label ? esc(d.label) + " " : "";
+      return '<article class="wx-mini">' +
+        "<h4>" + lbl + "<span>" + fmtDay(d.date) + "</span></h4>" +
+        '<p class="wx-ico" aria-hidden="true">' + iconFor(d.code) + "</p>" +
+        '<p class="wx-w">' + esc(d.weather || codeText(d.code)) + "</p>" +
+        "<p class=\"wx-t\">最低 " + tmin + " ／ 最高 " + tmax + "</p>" +
+        '<p class="wx-p">降水確率 ' + pop + "</p>" +
+        "</article>";
+    }).join("") + "</div>";
+  }
+  function weekMiniHTML(data) {
+    if (!data || !data.week || !data.week.length) return "";
+    var rows = data.week.map(function (w) {
+      return "<tr><th scope=\"row\">" + fmtDay(w.date) + "</th>" +
+        '<td class="wx-ico" aria-hidden="true">' + iconFor(w.code) + "</td>" +
+        "<td>" + esc(codeText(w.code)) + "</td>" +
+        "<td>" + (w.pop != null ? w.pop + "%" : "—") + "</td>" +
+        "<td>" + (w.tmin != null ? w.tmin + "℃" : "—") + "</td>" +
+        "<td>" + (w.tmax != null ? w.tmax + "℃" : "—") + "</td></tr>";
+    }).join("");
+    return '<details class="wx-week-det"><summary>週間予報</summary><div class="wx-weekwrap"><table class="wx-tbl wx-tbl-mini"><thead><tr><th scope="col">日付</th><th scope="col">天気</th><th scope="col">予報</th><th scope="col">降水確率</th><th scope="col">最低</th><th scope="col">最高</th></tr></thead><tbody>' + rows + "</tbody></table></div></details>";
+  }
+
+  /* ---------- 世界の天気（Open-Meteo） ---------- */
+  function wmoText(code) { var e = WMO[String(code)]; return e ? e[0] : ""; }
+  function wmoIcon(code) {
+    var t = wmoText(code);
+    if (t.indexOf("雷") >= 0) return "⛈";
+    if (t.indexOf("霧") >= 0) return "🌫";
+    var e = WMO[String(code)];
+    var r = e ? e[1] : "200";
+    if (r === "100") return "☀";
+    if (r === "300") return "☂";
+    if (r === "400") return "❄";
+    return "☁";
+  }
+  function omURL(city) {
+    return "https://api.open-meteo.com/v1/forecast?latitude=" + city.lat + "&longitude=" + city.lon +
+      "&timezone=" + encodeURIComponent(city.tz) +
+      "&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m" +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=3";
+  }
+  function loadWorldCache(city) {
+    try {
+      var raw = localStorage.getItem(WORLD_CACHE_PREFIX + city.name);
+      if (!raw) return null;
+      var o = JSON.parse(raw);
+      if (!o || !o.data || !o.savedAt) return null;
+      if (Date.now() - o.savedAt > WORLD_TTL) return null;
+      return o.data;
+    } catch (e) { return null; }
+  }
+  function saveWorldCache(city, data) {
+    try { localStorage.setItem(WORLD_CACHE_PREFIX + city.name, JSON.stringify({ savedAt: Date.now(), data: data })); } catch (e) {}
+  }
+  function fetchWorldCity(city) {
+    return fetch(omURL(city), { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    }).then(function (json) {
+      var cur = json.current || {};
+      var dy = json.daily || {};
+      var data = {
+        name: city.name, tz: city.tz,
+        current: {
+          time: cur.time || "",
+          temp: cur.temperature_2m != null ? Math.round(cur.temperature_2m) : null,
+          humidity: cur.relative_humidity_2m != null ? Math.round(cur.relative_humidity_2m) : null,
+          code: cur.weather_code != null ? String(cur.weather_code) : "",
+          wind: cur.wind_speed_10m != null ? Math.round(cur.wind_speed_10m) : null
+        },
+        daily: (dy.time || []).map(function (t, i) {
+          return {
+            date: t,
+            code: dy.weather_code ? String(dy.weather_code[i]) : "",
+            tmax: dy.temperature_2m_max ? Math.round(dy.temperature_2m_max[i]) : null,
+            tmin: dy.temperature_2m_min ? Math.round(dy.temperature_2m_min[i]) : null,
+            pop: dy.precipitation_probability_max ? num(dy.precipitation_probability_max[i]) : null
+          };
+        })
+      };
+      saveWorldCache(city, data);
+      return data;
+    }).catch(function () { return loadWorldCache(city); });
+  }
+  function renderWorld() {
+    var box = $("wx-world-grid");
+    if (!box) return;
+    box.innerHTML = WORLD_CITIES.map(function (c) {
+      return '<article class="wx-world-card" data-id="' + c.id + '"><h3>' + esc(c.name) + '</h3><p class="empty">読み込み中…</p></article>';
+    }).join("");
+    WORLD_CITIES.forEach(function (c) {
+      var cached = loadWorldCache(c);
+      if (cached) updateWorldCard(c, cached);
+      fetchWorldCity(c).then(function (data) {
+        if (data) updateWorldCard(c, data);
+        else if (!cached) worldCardError(c);
+      });
+    });
+  }
+  function updateWorldCard(c, data) {
+    var card = document.querySelector('.wx-world-card[data-id="' + c.id + '"]');
+    if (!card) return;
+    var cur = data.current || {};
+    var d0 = (data.daily || [])[0] || {};
+    var d1 = (data.daily || [])[1] || {};
+    function dayLine(d, lbl) {
+      if (!d || !d.date) return "";
+      var tmax = d.tmax != null ? d.tmax + "℃" : "—";
+      var tmin = d.tmin != null ? d.tmin + "℃" : "—";
+      var pop = d.pop != null ? d.pop + "%" : "—";
+      return "<p class=\"wx-t\">" + lbl + " " + fmtDay(d.date) + " " + wmoIcon(d.code) + " " + esc(wmoText(d.code)) + "　最高 " + tmax + " ／ 最低 " + tmin + "　降水確率 " + pop + "</p>";
+    }
+    card.innerHTML = "<h3>" + esc(c.name) + "</h3>" +
+      '<p class="wx-ico" aria-hidden="true">' + wmoIcon(cur.code) + "</p>" +
+      '<p class="wx-w">' + esc(wmoText(cur.code) || "—") + "</p>" +
+      "<p class=\"wx-t\">現在 " + (cur.temp != null ? cur.temp + "℃" : "—") +
+      (cur.humidity != null ? " ／ 湿度 " + cur.humidity + "%" : "") +
+      (cur.wind != null ? " ／ 風 " + cur.wind + "km/h" : "") + "</p>" +
+      dayLine(d0, "今日") + dayLine(d1, "明日");
+  }
+  function worldCardError(c) {
+    var card = document.querySelector('.wx-world-card[data-id="' + c.id + '"]');
+    if (card) card.innerHTML = "<h3>" + esc(c.name) + "</h3><p class=\"empty\">取得できませんでした</p>";
+  }
+
+  /* ---------- 警報・注意報（気象庁の警報API） ---------- */
+  function resolveAreaName(ti, code, area) {
+    if (!area) return code;
+    if (ti === 0) { var c10 = area.class10s[code]; return c10 ? c10.name : code; }
+    var c20 = area.class20s[code]; return c20 ? c20.name : code;
+  }
+  function parseWarnings(officeCode, json, area) {
+    var items = [];
+    (json.areaTypes || []).forEach(function (at, ti) {
+      (at.areas || []).forEach(function (ar) {
+        (ar.warnings || []).forEach(function (w) {
+          if (w.status === "解除") return;
+          if (!w.code) return; /* 「発表警報・注意報はなし」にはコードが無い */
+          var info = WARN_INFO[w.code];
+          if (!info) return;
+          items.push({
+            areaCode: ar.code,
+            areaName: resolveAreaName(ti, ar.code, area),
+            areaType: ti,
+            code: w.code, name: info.name, level: info.level, status: w.status
+          });
+        });
+      });
+    });
+    return {
+      office: officeCode,
+      report: json.reportDatetime || "",
+      officeName: json.publishingOffice || "",
+      headline: json.headlineText || "",
+      items: items
+    };
+  }
+  function fetchWarnings(officeCode) {
+    return fetch(WARN_API + officeCode + ".json", { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    });
+  }
+  function renderWarnings() {
+    var box = $("wx-warnings");
+    if (!box) return;
+    var places = loadPlaces();
+    var names = {};
+    names[DEFAULT_CODE] = "京都府";
+    var targets = [DEFAULT_CODE];
+    places.forEach(function (p) {
+      names[p.office] = p.officeName || p.office;
+      if (targets.indexOf(p.office) < 0) targets.push(p.office);
+    });
+    box.innerHTML = targets.map(function (code) {
+      return '<section class="wx-warn-pref" data-office="' + code + '"><h3>' + esc(names[code]) + '</h3><p class="empty">読み込み中…</p></section>';
+    }).join("");
+    /* エリア名の解決には area.json が要る（無ければコード表示） */
+    var areaP = areaData ? Promise.resolve(areaData) : loadArea().catch(function () { return null; });
+    areaP.then(function (area) {
+      targets.forEach(function (code) {
+        fetchWarnings(code).then(function (json) {
+          var parsed = parseWarnings(code, json, area);
+          var sec = box.querySelector('.wx-warn-pref[data-office="' + code + '"]');
+          if (sec) sec.innerHTML = warnPrefHTML(parsed, names[code]);
+        }).catch(function () {
+          var sec = box.querySelector('.wx-warn-pref[data-office="' + code + '"]');
+          if (sec) sec.innerHTML = "<h3>" + esc(names[code]) + "</h3><p class=\"empty\">警報・注意報を取得できませんでした。</p>";
+        });
+      });
+    });
+  }
+  function warnPrefHTML(p, displayName) {
+    var html = "<h3>" + esc(displayName) + "</h3>";
+    html += '<p class="wx-meta">' + (p.report ? "気象庁発表 " + fmtDateTime(p.report) : "") + (p.officeName ? " ・ " + esc(p.officeName) : "") + "</p>";
+    if (p.headline) html += '<p class="wx-warn-head">' + esc(p.headline) + "</p>";
+    if (!p.items.length) {
+      html += '<p class="wx-warn-none">現在、発表中の警報・注意報はありません</p>';
+      return html;
+    }
+    var byArea = {};
+    var order = [];
+    p.items.forEach(function (it) {
+      var key = it.areaType + ":" + it.areaCode;
+      if (!byArea[key]) { byArea[key] = { name: it.areaName, type: it.areaType, items: [] }; order.push(key); }
+      byArea[key].items.push(it);
+    });
+    order.sort(function (a, b) {
+      var ta = byArea[a].type, tb = byArea[b].type;
+      if (ta !== tb) return ta - tb;
+      return byArea[a].name.localeCompare(byArea[b].name, "ja");
+    });
+    html += '<ul class="wx-warn-list">' + order.map(function (k) {
+      var a = byArea[k];
+      var badges = a.items.map(function (it) {
+        return '<span class="wx-badge wx-warn-' + it.level + '">' + esc(it.name) + "</span>";
+      }).join(" ");
+      return "<li><b>" + esc(a.name) + "</b> " + badges + "</li>";
+    }).join("") + "</ul>";
+    return html;
+  }
   /* ---------- ビュー切替（#weather ⇔ ニュース一覧） ---------- */
   function isWeatherView() { return location.hash === "#weather"; }
   function applyView() {
@@ -440,10 +1024,10 @@
   }
   function startAutoRefresh() {
     setInterval(function () {
-      if (!document.hidden && isWeatherView()) fetchRegion(current);
+      if (!document.hidden && isWeatherView()) refreshCurrentTab();
     }, REFRESH_MS);
     document.addEventListener("visibilitychange", function () {
-      if (!document.hidden && isWeatherView() && Date.now() - lastFetchAt > STALE_MS) fetchRegion(current);
+      if (!document.hidden && isWeatherView() && Date.now() - lastFetchAt > STALE_MS) refreshCurrentTab();
     });
   }
 
@@ -454,6 +1038,16 @@
       if (saved && regionByCode(saved).code === saved) current = saved;
     } catch (e) {}
     renderRegions();
+    var bar = $("wx-tabs");
+    if (bar) bar.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () { switchTab(b.dataset.tab); });
+    });
+    var pref = $("wx-pref");
+    if (pref) pref.addEventListener("change", function () { fillCitySelect(false); });
+    var addBtn = $("wx-add-place");
+    if (addBtn) addBtn.addEventListener("click", addPlace);
+    var wref = $("wx-warn-refresh");
+    if (wref) wref.addEventListener("click", function () { renderWarnings(); });
     var btn = $("wxbtn");
     if (btn) btn.addEventListener("click", function () {
       if (isWeatherView()) { fetchRegion(current); window.scrollTo({ top: 0 }); }
@@ -487,5 +1081,5 @@
   else init();
 
   /* 検証用の公開（表示には影響しません） */
-  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll };
+  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay };
 })();
