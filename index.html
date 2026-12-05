@@ -426,7 +426,31 @@ footer p{margin:0 0 6px;max-width:70em}
 </div></footer>
 <script src="config.js"></script>
 <script src="assets/dwa.js"></script>
-<script src="assets/weather.js"></script>
+<script src="assets/weather.js" onerror="window.__wxFail=1"></script>
+<script>
+/* 天気予報の読込失敗時のフォールバック（weather.js が無いとボタンが無反応になるのを防ぐ） */
+(function () {
+  if (window.DWA_WEATHER) return;
+  var sec = document.getElementById("weather"), main = document.getElementById("main");
+  var note = document.getElementById("wx-note"), cards = document.getElementById("wx-cards");
+  function showFail() {
+    if (main) main.hidden = true;
+    if (sec) sec.hidden = false;
+    if (cards) cards.innerHTML = '<p class="empty">天気予報の表示ファイル（assets/weather.js）が読み込めていません。</p>';
+    if (note) note.textContent = "サイトに assets/weather.js と assets/parts.css を上げ直してください。";
+    window.scrollTo({ top: 0 });
+  }
+  var btn = document.getElementById("wxbtn");
+  if (btn) btn.addEventListener("click", function () { showFail(); });
+  window.addEventListener("hashchange", function () {
+    if (location.hash !== "#weather") {
+      if (sec) sec.hidden = true;
+      if (main) main.hidden = false;
+    }
+  });
+  if (location.hash === "#weather") showFail();
+})();
+</script>
 <script src="archive/manifest.js"></script>
 <script src="data.js"></script>
 <script>
