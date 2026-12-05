@@ -48,3 +48,36 @@
 .eqa a{color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap}
 .eqa button{flex:none;font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border-radius:8px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
 @media print{.eqa{display:none}}
+
+/* 天気予報（トップページ） */
+.wxbtn{flex:none;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #0b6fa4;background:#0b6fa4;color:#fff;cursor:pointer;white-space:nowrap}
+.wxbtn:hover{filter:brightness(1.08)}
+.wxbtn.on{background:#0f2245;border-color:#0f2245}
+.wx{padding:26px 0 10px}
+.wx-hd h2{font-size:26px;margin:0 0 2px}
+.wx-place{margin:0 0 6px;font-weight:700;font-size:17px}
+.wx-meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:0 0 4px;font-size:14px;color:var(--mut)}
+.wx-cache{display:inline-block;padding:1px 10px;border-radius:999px;background:#b45309;color:#fff;font-weight:700;font-size:13px}
+.wx-ref{font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-note{margin:0 0 10px;font-size:14px;color:var(--mut)}
+.wx-note:not(:empty){color:#b45309;font-weight:700}
+.wx-regions{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.wx-regions button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-regions button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wx-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:0 0 8px}
+.wx-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.wx-card h3{font-size:17px;margin:0 0 4px}
+.wx-card h3 span{font-weight:400;color:var(--mut);font-size:14px}
+.wx-ico{font-size:44px;line-height:1;margin:2px 0 6px}
+.wx-w{margin:0 0 6px;font-size:17px;font-weight:700;line-height:1.5}
+.wx-t,.wx-p,.wx-wind{margin:0 0 2px;font-size:15px}
+.wx-sub{font-size:20px;margin:22px 0 10px;padding-bottom:8px;border-bottom:3px solid #0b6fa4}
+.wx-weekwrap{overflow-x:auto}
+.wx-tbl{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.wx-tbl th,.wx-tbl td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.wx-tbl thead th{font-size:13px;color:var(--mut);white-space:nowrap}
+.wx-tbl tbody th{white-space:nowrap;font-weight:700}
+.wx-tbl .wx-ico{font-size:26px;margin:0}
+.wx-rel{display:inline-block;margin-left:6px;font-size:12px;color:var(--mut);font-weight:400}
+.wx-src{margin:16px 0 0;font-size:13px;color:var(--mut)}
+@media(max-width:600px){.wx-card h3{font-size:16px}.wx-ico{font-size:38px}}

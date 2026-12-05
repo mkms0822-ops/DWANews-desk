@@ -260,6 +260,7 @@ footer p{margin:0 0 6px;max-width:70em}
 <nav class="bar" aria-label="分野"><div class="wrap">
   <button type="button" class="mbtn" id="mo" aria-haspopup="dialog" aria-controls="ov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>メニュー</button>
   <div class="tabs scroll" id="tabs"></div>
+  <button type="button" class="wxbtn" id="wxbtn" aria-pressed="false" title="各地の天気予報を見る">☀ 天気予報</button>
   <form class="search" role="search" id="sf"><label for="q" class="sr" style="position:absolute;left:-9999px">記事を検索</label><input id="q" type="search" placeholder="キーワードで検索" autocomplete="off"></form>
 </div></nav>
 <div class="ov" id="ov" hidden>
@@ -401,6 +402,21 @@ footer p{margin:0 0 6px;max-width:70em}
   </section>
  </div>
 </div>
+<section id="weather" class="wrap" hidden aria-label="天気予報">
+  <div class="wx">
+    <div class="wx-hd">
+      <h2>☀ 天気予報</h2>
+      <p class="wx-place" id="wx-place">長岡京（京都南部）</p>
+      <p class="wx-meta"><span id="wx-report">—</span><span id="wx-fetched"></span><span id="wx-cache" class="wx-cache" hidden>キャッシュ表示</span><button type="button" class="wx-ref" id="wx-refresh">更新する</button></p>
+      <p class="wx-note" id="wx-note" aria-live="polite"></p>
+    </div>
+    <div class="wx-regions" id="wx-regions" role="tablist" aria-label="地域"></div>
+    <div class="wx-cards" id="wx-cards" aria-live="polite"><p class="empty">天気予報を読み込んでいます…</p></div>
+    <h3 class="wx-sub">週間予報</h3>
+    <div class="wx-weekwrap"><div class="wx-week" id="wx-week"></div></div>
+    <p class="wx-src">出典：<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener noreferrer">気象庁</a>（気象庁の予報データを表示しています。30分ごとに自動で更新します）</p>
+  </div>
+</section>
 <main class="wrap" id="main"><p class="empty">記事を読み込んでいます…</p></main>
 <footer><div class="wrap">
   <div class="fl"><a href="#archive" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">過去記事のアーカイブ</a><a href="project.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">犯罪抑止プロジェクト</a><a href="post.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">記事を投稿する</a><a href="contact.html" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">お問い合わせフォーム</a><a href="#notify" style="font-size:14px;font-weight:700;color:var(--focus);padding:6px 0">🔔 速報の通知を登録</a><button type="button" data-open="org">運営組織</button><button type="button" data-open="tools">ツール一覧</button><button type="button" data-open="privacy">プライバシーポリシー</button><button type="button" data-open="contact">お問い合わせ</button></div>
@@ -410,6 +426,7 @@ footer p{margin:0 0 6px;max-width:70em}
 </div></footer>
 <script src="config.js"></script>
 <script src="assets/dwa.js"></script>
+<script src="assets/weather.js"></script>
 <script src="archive/manifest.js"></script>
 <script src="data.js"></script>
 <script>
