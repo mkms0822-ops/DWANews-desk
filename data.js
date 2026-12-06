@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-07T02:52:00+09:00",
+ "updated": "2026-12-07T05:51:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,20 +33,34 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-07T01:50",
-   "text": "リヤドの高層ビルに無人機が命中、フーシ派が犯行主張　負傷者の報告なし",
-   "url": "https://ca.news.yahoo.com/drone-strikes-riyadh-landmark-faisaliah-153330813.html"
+   "date": "2026-12-07T05:42",
+   "text": "イスラエルのエイゼンコット氏、大統領に組閣を報告　国会の信任投票が焦点",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
+  },
+  {
+   "date": "2026-12-07T05:34",
+   "text": "フーシ派、リヤド中心部の高層ビル攻撃を主張　サウジへの報復とする",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87433"
+  },
+  {
+   "date": "2026-12-07T05:22",
+   "text": "ゼレンスキー大統領「ロシア軍は市民を狙う戦術に転換」　圧力強化訴え",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87432"
+  },
+  {
+   "date": "2026-12-07T05:09",
+   "text": "福岡市西区の駐輪場刺殺事件、49歳容疑者を強盗殺人の疑いで再逮捕へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87419"
+  },
+  {
+   "date": "2026-12-07T03:38",
+   "text": "【大雨】熊本県内の土砂災害危険警報・大雨警報をすべて解除",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87429"
   },
   {
    "date": "2026-12-07T01:20",
    "text": "WHO、コンゴ民主共和国の戦闘激化でエボラ封じ込めに支障と警告",
    "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
-  },
-  {
-   "date": "2026-12-07T01:14",
-   "text": "【大雨】熊本県は7日朝にかけ土砂災害に厳重警戒　浸水や川の氾濫にも警戒を",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87416",
-   "pin": true
   },
   {
    "date": "2026-12-07T00:51",
@@ -57,11 +71,6 @@ window.NEWS = {
    "date": "2026-12-06T23:29",
    "text": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見　新暗号へ移行前倒し",
    "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
-  },
-  {
-   "date": "2026-12-06T22:41",
-   "text": "イスラエル、エイゼンコット氏の組閣期限迫る　過半数の確保が焦点",
-   "url": "https://www.ksat.com/news/world/2026/12/06/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/"
   },
   {
    "date": "2026-12-06T21:36",
@@ -79,39 +88,65 @@ window.NEWS = {
    "url": "https://times.abema.tv/articles/-/10295080"
   },
   {
-   "date": "2026-12-06T18:01",
-   "text": "J1第18節、2位柏が福岡に勝利　3位町田はGK谷の同点弾で岡山と引き分け",
-   "url": "https://www.soccer-king.jp/news/japan/jl/20261206/2235200.html"
-  },
-  {
-   "date": "2026-12-06T16:47",
-   "text": "神戸・須磨区でひき逃げ、50代男性死亡　警察が逃げた車の行方を追う",
-   "url": "https://news.yahoo.co.jp/articles/0540ea8e08e86702a5cca6db4ad471251e669736"
-  },
-  {
    "date": "2026-12-06T16:33",
    "text": "前橋で地下水路から逃げたクマか、緊急銃猟で駆除　周辺で2人がけが",
    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87185"
   },
   {
    "date": "2026-12-06",
-   "text": "【大雨】熊本市北区・菊池市に避難指示　熊本市などにレベル4土砂災害危険警報",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87363"
+   "text": "イスラエル、ハマス軍事部門トップを殺害と発表　ガザ市の空爆で4人死亡",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
   },
   {
    "date": "2026-12-06",
-   "text": "熊本と佐賀で土砂崩れや浸水、人的被害なし　九州北部で記録的な雨",
-   "url": "https://www.chunichi.co.jp/article/1349925"
+   "text": "神戸・須磨区の死亡ひき逃げ、40歳会社役員の男を逮捕　容疑を否認",
+   "url": "https://news.yahoo.co.jp/articles/b378f218f9e4f0b4420614df8209921330d24a9e"
   }
  ],
  "articles": [
   {
+   "cat": "politics",
+   "date": "2026-12-07T05:42",
+   "title": "イスラエルのエイゼンコット氏、大統領に組閣を報告　ネタニヤフ首相退陣へ国会採決が焦点",
+   "summary": "イスラエルのエイゼンコット氏は6日、組閣期限の直前にヘルツォグ大統領へ新政権を国会に提示する用意ができたと伝えた。過半数の61議席に届かない少数政権で、アラブ系政党の閣外からの支持を見込む。今後の国会の信任投票で承認されれば、ネタニヤフ首相は退任することになる。",
+   "source": "TIME",
+   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/",
+   "top": true
+  },
+  {
    "cat": "conflict",
-   "date": "2026-12-07T01:50",
-   "title": "リヤドの高層ビルに無人機が命中　フーシ派が犯行を主張、負傷者の報告なし",
-   "summary": "サウジアラビアの首都リヤドにある高さ250メートルのファイサリア・タワーに6日、無人機が命中し外壁で爆発した。イエメンのフーシ派が犯行を主張している。サウジ主導の連合軍は、初期段階で負傷者の報告はないとしている。",
-   "source": "ロイター（Yahoo News Canada）",
-   "url": "https://ca.news.yahoo.com/drone-strikes-riyadh-landmark-faisaliah-153330813.html"
+   "date": "2026-12-07T05:34",
+   "title": "フーシ派、リヤド中心部の高層ビル攻撃を主張　「サウジによる攻撃への報復」",
+   "summary": "イエメンの反政府勢力フーシ派が、サウジアラビアの首都リヤド中心部にある高層ビルを攻撃したと主張した。サウジ側がイエメンの首都を攻撃したことへの報復だとしており、攻撃の応酬が続いている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87433",
+   "top": true
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-07T05:22",
+   "title": "ゼレンスキー大統領「ロシア軍は市民を狙う戦術に転換」　圧力強化を訴え",
+   "summary": "ウクライナのゼレンスキー大統領は、ロシア軍が一般市民や民間インフラを攻撃目標とする新たな戦術に切り替えたと主張した。そのうえで、ロシアへの圧力を強めるよう呼びかけた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87432"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-07T05:09",
+   "title": "福岡市西区の駐輪場刺殺事件、49歳の容疑者を強盗殺人の疑いで再逮捕へ",
+   "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、現場から現金がなくなっていたことが捜査関係者への取材でわかった。警察は、別の暴行事件で逮捕した49歳の容疑者を7日に強盗殺人の疑いで再逮捕する方針。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87419",
+   "top": true
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-07T03:38",
+   "title": "熊本市の土砂災害危険警報と大雨警報を解除　熊本県内の両警報はすべて解除",
+   "summary": "熊本地方気象台は7日午前3時24分、熊本市に出していたレベル4土砂災害危険警報とレベル3大雨警報を解除した。これで熊本県内に出ていた両警報はすべて解除された。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87429",
+   "top": true
   },
   {
    "cat": "intl",
@@ -130,13 +165,12 @@ window.NEWS = {
    "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-07T01:14",
-   "title": "熊本県、7日朝にかけ土砂災害に厳重警戒　前線停滞で大気非常に不安定",
-   "summary": "熊本地方気象台は、県内の大気の状態が非常に不安定になっているとして、7日朝にかけて土砂災害に厳重に警戒するよう呼びかけた。前線が九州北部に停滞しており、低い土地の浸水や川の増水・氾濫にも警戒が必要となる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87416",
-   "top": true
+   "cat": "ai",
+   "date": "2026-12-07T01:18",
+   "title": "米AI大手など6社、外部の安全監査人を年内に起用へ　ホワイトハウスとの合意で",
+   "summary": "ホワイトハウスとのAI合意に署名したOpenAI、Anthropic、グーグル、メタ、エヌビディア、スペースXの6社が、12月31日までに外部の安全監査人を起用することになった。社内の安全監視チームの設置も同じ期限で、取り組みは法的義務ではなく自主的なものとされる。",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
   },
   {
    "cat": "disaster",
@@ -164,14 +198,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "politics",
-   "date": "2026-12-06T22:41",
-   "title": "イスラエル、エイゼンコット氏の組閣期限迫る　過半数の確保が焦点",
-   "summary": "イスラエルで組閣を任されたエイゼンコット氏が、現地時間6日深夜の期限を前に連立協議を続けている。6日正午の時点で確保したのは47議席で、過半数の61に届いていない。期限は最長2週間の延長を申請でき、少数政権を選ぶ可能性もある。",
-   "source": "AP（KSAT）",
-   "url": "https://www.ksat.com/news/world/2026/12/06/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-06T21:36",
    "title": "柔道GS東京、武岡毅が男子66キロ級優勝　阿部一二三は左手小指のけがで棄権",
@@ -186,8 +212,7 @@ window.NEWS = {
    "title": "ウクライナ南東部ザポリージャ州で5人死亡、40人負傷　州都では子どもも負傷",
    "summary": "ウクライナ当局によると、南東部ザポリージャ州では24時間のロシア軍の攻撃で5人が死亡、40人が負傷した。州都ザポリージャでは夜間の攻撃で子ども4人を含む24人がけがをした。",
    "source": "ユーロニュース",
-   "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine",
-   "top": true
+   "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
   },
   {
    "cat": "sports",
@@ -212,14 +237,6 @@ window.NEWS = {
    "summary": "J1第18節で2位の柏レイソルが遠藤渓太のゴールで最下位のアビスパ福岡に1-0で勝った。3位のFC町田ゼルビアは終盤に先制を許したが、GK谷晃生がセットプレーから同点ゴールを決めて岡山と1-1で引き分けた。首位FC東京は川崎Fに1-0で勝っている。",
    "source": "サッカーキング",
    "url": "https://www.soccer-king.jp/news/japan/jl/20261206/2235200.html"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-06T16:47",
-   "title": "神戸・須磨区でひき逃げ、50代男性死亡　警察が逃げた車の行方を追う",
-   "summary": "6日、神戸市須磨区の路上で50代の男性が車にはねられて死亡した。車はそのまま走り去っており、警察はひき逃げ事件として、逃げた車の行方を追っている。",
-   "source": "関西テレビ（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/0540ea8e08e86702a5cca6db4ad471251e669736"
   },
   {
    "cat": "disaster",
@@ -278,12 +295,20 @@ window.NEWS = {
    "url": "https://www.47news.jp/15334093.html"
   },
   {
-   "cat": "disaster",
+   "cat": "conflict",
    "date": "2026-12-06",
-   "title": "熊本で大雨続く　熊本市北区・菊池市に避難指示、熊本市などにレベル4土砂災害危険警報",
-   "summary": "前線の影響で熊本県内は夜にかけて激しい雨が続き、熊本市・菊池市・合志市・大津町に「レベル4土砂災害危険警報」が出された。熊本市北区や菊池市の一部には避難指示が発令され、危険な場所にいる人は全員避難するよう呼びかけられている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87363"
+   "title": "イスラエル、ハマス軍事部門トップを殺害と発表　ガザ市の住宅への空爆で少なくとも4人死亡",
+   "summary": "イスラエルのネタニヤフ首相とカッツ国防相は6日、ガザ市への攻撃でハマス軍事部門トップのナフェズ・サビフ氏を殺害したと発表した。現地の病院関係者によると、住宅の建物への空爆で少なくとも4人が死亡した。発表直後の時点でハマスの反応は出ていない。",
+   "source": "アルジャジーラ",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-06",
+   "title": "神戸・須磨区の死亡ひき逃げ、40歳の会社役員の男を逮捕　「事故の認識ない」と否認",
+   "summary": "神戸市須磨区の交差点で53歳の男性が車にはねられて死亡したひき逃げ事件で、警察は40歳の会社役員の男を逮捕した。男は事故を起こした認識はないとして容疑を否認している。",
+   "source": "MBSニュース（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/b378f218f9e4f0b4420614df8209921330d24a9e"
   },
   {
    "cat": "sports",
@@ -374,14 +399,6 @@ window.NEWS = {
    "url": "https://www.sakigake.jp/news/article/20261205CO0071/"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-05T15:56",
-   "title": "自衛官の男を住居侵入・不同意わいせつ容疑で逮捕　出張先の宮城で犯行か",
-   "summary": "陸上自衛隊八戸駐屯地に勤務する53歳の自衛官の男が、5日午前8時10分ごろ、宮城県内の20代女性の住宅に侵入し、わいせつな行為をしたとして、住居侵入と不同意わいせつの疑いで現行犯逮捕された。女性と面識はないという。",
-   "source": "仙台放送（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/193ae30a3fc59f440eb9930915a1d53558d9eb6a"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-05T15:00",
    "title": "ホンダ、新社長に四竈真人取締役　三部敏宏社長は会長に　2027年4月1日付",
@@ -448,14 +465,6 @@ window.NEWS = {
    "url": "https://www.itscom.co.jp/support/userpage/20261205_481257.html"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-05T08:47",
-   "title": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に衝突と主張　米は否定",
-   "summary": "イラン革命防衛隊がホルムズ海峡でタンカー3隻が機雷に衝突したと主張した。船名は示されず、海事当局による確認はない。米中央軍は航路に機雷はないとし、機雷敷設を試みた無人艇を撃破したと発表した。12月2日にはLNG運搬船が正体不明の飛翔体に被弾している。",
-   "source": "中央日報",
-   "url": "https://japanese.joins.com/JArticle/358603"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-05T07:54",
    "title": "NYダウ396ドル安と続落、エヌビディア急落でハイテク株売り",
@@ -493,16 +502,7 @@ window.NEWS = {
    "title": "消費税減税法案、7日に参院特別委で質疑　会期末まで1週間、与党は成立図る・野党は任命責任を追及",
    "summary": "食料品の消費税減税関連法案は、7日に参院の特別委員会で高市首相の出席も求めて質疑が行われる。会期末まで1週間となる中、与党は審議を積み重ねて法案の成立を図りたい考え。一方の野党は、首相の任命責任を追及する構えだ。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640",
-   "top": true
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-05T03:00",
-   "title": "パキスタン首相、米・イランの再協議を呼びかけ　米は実質的な交渉なし、トランプ氏は年内の判断を見送る意向",
-   "summary": "パキスタンのシャリフ首相は4日、テヘランで開かれた経済協力機構（ECO）首脳会議で、米国とイランの代表団を再びイスラマバードに招いて協議を行う用意があると述べた。米当局者によると、バンス副大統領は3日にカタールとUAEの高官と会談し、対イランの連絡経路を調整した。米・イランの間で実質的な交渉は行われておらず、トランプ大統領は新年を迎える前にイランへの次の対応を決めない考えを示している。",
-   "source": "新浪（各社報道）",
-   "url": "https://www.sankei.com/article/20261205-XH42IXL76FKRVL2UEWEWVHZRUQ/"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86640"
   },
   {
    "cat": "disaster",
@@ -526,8 +526,7 @@ window.NEWS = {
    "title": "「109シネマズ」、不正アクセスで最大9万1千件超の個人情報漏えいの恐れ　7日は4劇場を除き休館",
    "summary": "映画館「109シネマズ」を運営する東急レクリエーションは、システムへの不正アクセスで顧客の氏名、メールアドレス、電話番号、住所など最大9万1364件の個人情報が漏れた可能性があると発表した。1日に可能性を確認し、4日からチケットの新規販売をすべて停止。調査のため12月7日は、一部上映を行う4劇場（佐野・四日市・箕面・佐賀）を除く全劇場を休館する。",
    "source": "NHK／ORICON",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86636",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86636"
   },
   {
    "cat": "crime",
@@ -561,14 +560,6 @@ window.NEWS = {
    "source": "日本インタビュ新聞",
    "url": "https://www.media-ir.com/news/?p=190415",
    "top": true
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-04T16:01",
-   "title": "インドネシア・パプア暴動、死者62人に　偽情報がSNSで拡散",
-   "summary": "インドネシア国家警察は4日、分離独立運動が続くパプア地方などで広がった暴動で62人が死亡、69人が負傷したと発表した。独立派の抗議デモで多数の犠牲者が出たとの偽情報がSNSで広まり、暴動につながったと有力紙コンパスが報じた。最も死者が多かったのはワメナで39人。各地で建物約2800棟が壊れた。",
-   "source": "共同通信（Web東奥）",
-   "url": "https://www.toonippo.co.jp/articles/-/2417310"
   },
   {
    "cat": "tech",
