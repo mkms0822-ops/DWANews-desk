@@ -1,5 +1,5 @@
 // DWAニュースデスク アーカイブ 2026-11（記事の日付が2026-11のもの）
-(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-11"]=[
+(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-11"] = [
  {
   "cat": "conflict",
   "date": "2026-11-30T22:00",
