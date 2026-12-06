@@ -44,6 +44,7 @@
   var AREA_API = "https://www.jma.go.jp/bosai/common/const/area.json";
   var AREA_KEY = "dwa-weather-area";
   var PLACES_KEY = "dwa-weather-places";
+  var PLACES_HEADER_KEY = "dwa-places-header"; /* 登録地点の天気をヘッダー下に表示するスイッチ "1"=ON / "0"=OFF */
   var MAX_PLACES = 3;
   /* ---------- 警報・注意報 ---------- */
   var WARN_API = "https://www.jma.go.jp/bosai/warning/data/warning/";
@@ -685,10 +686,97 @@
   function savePlaces(list) {
     try { localStorage.setItem(PLACES_KEY, JSON.stringify(list)); } catch (e) {}
   }
+  /* ---------- 登録地点の天気をヘッダー下に表示 ---------- */
+  function getPlacesHeaderEnabled() {
+    try { return localStorage.getItem(PLACES_HEADER_KEY) === "1"; } catch (e) { return false; }
+  }
+  function setPlacesHeaderEnabled(on) {
+    try { localStorage.setItem(PLACES_HEADER_KEY, on ? "1" : "0"); } catch (e) {}
+    renderPlacesHeader();
+  }
+  var placesHeaderGen = 0;
+  var placesHeaderTimer = null;
+  function updatePhCard(p, data) {
+    var box = $("places-header");
+    if (!box) return;
+    var card = box.querySelector('.wx-ph-card[data-c20="' + p.c20 + '"]');
+    if (!card) return;
+    var d = todayDay(data);
+    if (!d) { phCardError(p); return; }
+    var tmin = d.tmin != null ? d.tmin + "℃" : "—";
+    var tmax = d.tmax != null ? d.tmax + "℃" : "—";
+    var pop = d.pop != null ? d.pop + "%" : "—";
+    card.innerHTML = '<span class="wx-ph-name">' + esc(p.name) + "</span>" +
+      '<span class="wx-ico" aria-hidden="true">' + iconFor(d.code) + "</span>" +
+      '<span class="wx-w">' + esc(d.weather || codeText(d.code)) + "</span>" +
+      '<span class="wx-t">最低 ' + tmin + " ／ 最高 " + tmax + "</span>" +
+      '<span class="wx-p">降水確率 ' + pop + "</span>";
+  }
+  function phCardError(p) {
+    var box = $("places-header");
+    if (!box) return;
+    var card = box.querySelector('.wx-ph-card[data-c20="' + p.c20 + '"]');
+    if (!card) return;
+    card.innerHTML = '<span class="wx-ph-name">' + esc(p.name) + '</span><span class="wx-w">取得できません</span>';
+  }
+  /* ヘッダー下の登録地点天気を表示・更新する。スイッチOFFまたは登録地点0件なら隠す。
+     1件でも予報が取れなければそのカードに「取得できません」と出し、全部取れなければエリアを隠す。 */
+  function renderPlacesHeader() {
+    var box = $("places-header");
+    if (!box) return;
+    var gen = ++placesHeaderGen;
+    var places = loadPlaces();
+    if (!getPlacesHeaderEnabled() || !places.length) { box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.innerHTML = '<button type="button" class="wx-ph-head" id="wx-ph-head">登録地点の天気</button>' +
+      '<div class="wx-ph-cards">' + places.map(function (p) {
+        return '<button type="button" class="wx-ph-card" data-c20="' + esc(p.c20) + '">' +
+          '<span class="wx-ph-name">' + esc(p.name) + '</span><span class="wx-w">読み込み中…</span></button>';
+      }).join("") + "</div>";
+    var head = $("wx-ph-head");
+    if (head) head.addEventListener("click", gotoPlacesTab);
+    box.querySelectorAll(".wx-ph-card").forEach(function (card) {
+      card.addEventListener("click", gotoPlacesTab);
+    });
+    places.forEach(function (p) {
+      var cached = loadCache(p.code);
+      if (cached) updatePhCard(p, cached.data);
+    });
+    Promise.all(places.map(function (p) { return getForecast(p.code, p); })).then(function (datas) {
+      if (gen !== placesHeaderGen) return; /* 途中で再描画されたら古い結果は捨てる */
+      var anyOk = false;
+      datas.forEach(function (data, i) {
+        var p = places[i];
+        if (data) { anyOk = true; updatePhCard(p, data); }
+        else if (!loadCache(p.code)) phCardError(p);
+      });
+      if (!anyOk) anyOk = places.some(function (p) { return !!loadCache(p.code); });
+      if (!anyOk) { box.hidden = true; box.innerHTML = ""; }
+    });
+  }
+  function startPlacesHeaderTimer() {
+    renderPlacesHeader();
+    if (placesHeaderTimer) clearInterval(placesHeaderTimer);
+    placesHeaderTimer = setInterval(function () { renderPlacesHeader(); }, REFRESH_MS);
+  }
+  /* ヘッダー表示の見出し・カードをタップしたときの遷移：天気セクションを開いて登録地点タブに切り替える */
+  function gotoPlacesTab() {
+    if (typeof location !== "undefined") location.hash = "#weather";
+    var sec = $("weather");
+    if (sec) sec.hidden = false;
+    switchTab("places");
+    var w = $("weather");
+    if (w && typeof w.scrollIntoView === "function") w.scrollIntoView();
+  }
   var placeFormInit = false;
   function renderPlaces() {
     var listBox = $("wx-places-list");
     var places = loadPlaces();
+    /* ヘッダー表示スイッチの状態を localStorage から反映し、ヘッダー表示も更新する
+       （地点の追加・削除は savePlaces → renderPlaces の流れでここを通る） */
+    var tg = $("wx-places-header-toggle");
+    if (tg) tg.checked = getPlacesHeaderEnabled();
+    renderPlacesHeader();
     var count = $("wx-place-count");
     if (count) count.textContent = "登録済み " + places.length + " / " + MAX_PLACES + "か所";
     var atLimit = places.length >= MAX_PLACES;
@@ -1456,6 +1544,12 @@
     var ws = $("warn-status");
     if (ws) ws.addEventListener("click", gotoWarningTab);
     startWarnStatusTimer();
+    var phToggle = $("wx-places-header-toggle");
+    if (phToggle) {
+      phToggle.checked = getPlacesHeaderEnabled();
+      phToggle.addEventListener("change", function () { setPlacesHeaderEnabled(phToggle.checked); });
+    }
+    startPlacesHeaderTimer();
     var btn = $("wxbtn");
     if (btn) btn.addEventListener("click", function () {
       if (isWeatherView()) { fetchRegion(current); window.scrollTo({ top: 0 }); }
@@ -1489,5 +1583,5 @@
   else init();
 
   /* 検証用の公開（表示には影響しません） */
-  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay, parseWarningFeed: parseWarningFeed, parseWarningXML: parseWarningXML, aggregateWarnings: aggregateWarnings, warnLevelNum: warnLevelNum, WARN_LEVELS: WARN_LEVELS, parseR8Map: parseR8Map, renderWarningsR8: renderWarningsR8, renderWarningsXML: renderWarningsXML, updateWarnStatus: updateWarnStatus, warnStatusText: warnStatusText, renderWarnStatus: renderWarnStatus, gotoWarningTab: gotoWarningTab };
+  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay, parseWarningFeed: parseWarningFeed, parseWarningXML: parseWarningXML, aggregateWarnings: aggregateWarnings, warnLevelNum: warnLevelNum, WARN_LEVELS: WARN_LEVELS, parseR8Map: parseR8Map, renderWarningsR8: renderWarningsR8, renderWarningsXML: renderWarningsXML, updateWarnStatus: updateWarnStatus, warnStatusText: warnStatusText, renderWarnStatus: renderWarnStatus, gotoWarningTab: gotoWarningTab, renderPlacesHeader: renderPlacesHeader, getPlacesHeaderEnabled: getPlacesHeaderEnabled, setPlacesHeaderEnabled: setPlacesHeaderEnabled, gotoPlacesTab: gotoPlacesTab };
 })();

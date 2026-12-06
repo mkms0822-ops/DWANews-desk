@@ -246,3 +246,27 @@
 @media(max-width:600px){
 .wx-warn-status{font-size:15px;padding:10px 12px}
 }
+/* 登録地点のヘッダー表示スイッチ（登録地点パネル内） */
+.wx-header-toggle{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.wx-header-toggle .wx-sub2{font-size:15px;margin:0 0 8px}
+.wx-toggle{display:flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.wx-toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.wx-toggle-ui{flex:none;width:52px;height:30px;border-radius:999px;background:#9ca3af;position:relative;transition:background .2s}
+.wx-toggle-ui::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.wx-toggle input:checked + .wx-toggle-ui{background:#0b6fa4}
+.wx-toggle input:checked + .wx-toggle-ui::after{transform:translateX(22px)}
+.wx-toggle input:focus-visible + .wx-toggle-ui{outline:3px solid var(--focus);outline-offset:2px}
+/* 登録地点の天気（ヘッダー下。warn-status と同じ幅・余白） */
+.wx-places-header{box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px 0}
+.wx-ph-head{display:block;width:100%;padding:0;border:0;background:none;color:var(--mut);font:inherit;font-weight:700;font-size:14px;text-align:left;cursor:pointer}
+.wx-ph-head::after{content:" ›"}
+.wx-ph-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:6px}
+.wx-ph-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.wx-ph-card:hover{filter:brightness(1.05)}
+.wx-ph-name{font-weight:700;font-size:15px}
+.wx-ph-card .wx-ico{font-size:28px;line-height:1.2}
+.wx-ph-card .wx-w{font-size:14px}
+.wx-ph-card .wx-t,.wx-ph-card .wx-p{font-size:13px;color:var(--mut)}
+@media(max-width:600px){
+.wx-ph-cards{grid-template-columns:1fr}
+}
