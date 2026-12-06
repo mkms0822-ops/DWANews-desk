@@ -5,6 +5,9 @@
    地震タブ：最新の地震を大きく表示し、過去30件の一覧（観測点の展開表示付き）。
    ヘッダー下バナー：緊急地震速報（EEW）発表中、または大きな地震（震度3以上／M5.0以上）が
    最近（30分以内）に起きたときに表示します。
+   津波バナー：津波注意報・警報・大津波警報が出ているときに表示します。
+   データ元は P2P地震情報API /v2/jma/tsunami（失敗時は地震リストの domesticTsunami）。
+   津波バナーに閉じるボタンはありません（解除されたら自動で消えます）。
    取得した地震情報は端末内（localStorage）に時刻付きで保存し、1分以内なら
    キャッシュから即描画して裏で再取得します。
 */
@@ -70,6 +73,9 @@
   var P2P_HOSTS = ["https://api.p2pquake.net", "https://api.p2pquake.com"];
   var P2P_QUAKE_PATH = "/v2/jma/quake?limit=50";
   var P2P_EEW_PATH = "/v2/history?codes=556&limit=1";
+  var P2P_TSUNAMI_PATH = "/v2/jma/tsunami?limit=1";
+  var TSUNAMI_CACHE_KEY = "dwa-tsunami";
+  var TSUNAMI_CACHE_MS = 60 * 1000; /* 1分 */
   var JMA_QUAKE_LIST_URL = "https://www.jma.go.jp/bosai/quake/data/list.json";
   var JMA_QUAKE_MAP_URL = "https://www.jma.go.jp/bosai/map.html#contents=earthquake_map";
   var QUAKE_CACHE_KEY = "dwa-quake";
@@ -287,6 +293,79 @@
     }).catch(function () { return null; });
   }
 
+  /* ---------- 津波注意報・警報のヘッダー下バナー ---------- */
+  /* P2P /v2/jma/tsunami の1件（code 552）を解析する。
+     cancelled が true、areas が空、最高グレードが Unknown なら null（非表示）。
+     グレード：MajorWarning（大津波警報）=4、Warning（津波警報）=3、
+     Watch（津波注意報）=2、Unknown=1（bousai0111.info と同じ）。 */
+  function tsunamiGradeRank(g) {
+    if (g === "MajorWarning") return 4;
+    if (g === "Warning") return 3;
+    if (g === "Watch") return 2;
+    if (g === "Checking" || g === "Unknown") return 1;
+    return 0;
+  }
+  function parseTsunami(data) {
+    if (!Array.isArray(data) || !data.length) return null;
+    var item = data[0];
+    if (!item || item.code !== 552) return null;
+    if (item.cancelled) return null;
+    var areas = (item.areas || []).map(function (a) {
+      return { name: a.name || "", grade: a.grade || "" };
+    }).filter(function (a) { return a.name && a.grade; });
+    if (!areas.length) return null;
+    var topRank = 0, topGrade = "";
+    areas.forEach(function (a) {
+      var r = tsunamiGradeRank(a.grade);
+      if (r > topRank) { topRank = r; topGrade = a.grade; }
+    });
+    if (topRank < 2) return null; /* 最高グレードが Unknown なら非表示 */
+    var issueMs = 0;
+    if (item.issue && item.issue.time) issueMs = parseP2PTime(item.issue.time);
+    return {
+      id: String(item.id || ("tsunami-" + (issueMs || Date.now()))),
+      grade: topGrade,
+      gradeRank: topRank,
+      areas: areas,
+      issueMs: issueMs
+    };
+  }
+  function loadTsunamiCache() {
+    try {
+      var raw = localStorage.getItem(TSUNAMI_CACHE_KEY);
+      if (!raw) return null;
+      var c = JSON.parse(raw);
+      if (!c || typeof c.at !== "number") return null;
+      if (Date.now() - c.at > TSUNAMI_CACHE_MS) return null;
+      return c;
+    } catch (e) { return null; }
+  }
+  function saveTsunamiCache(data) {
+    try { localStorage.setItem(TSUNAMI_CACHE_KEY, JSON.stringify({ at: Date.now(), data: data })); } catch (e) {}
+  }
+  /* 津波情報を取得する。1分以内のキャッシュがあればそれを使う。
+     取得できたら parseTsunami の結果（津波情報なしなら null）を返す。
+     取得に失敗したら例外（フォールバックは呼び出し側で行う）。 */
+  function getTsunami() {
+    var cached = loadTsunamiCache();
+    if (cached) return Promise.resolve(cached.data);
+    return fetchP2P(P2P_TSUNAMI_PATH).then(function (data) {
+      var t = parseTsunami(data);
+      saveTsunamiCache(t);
+      return t;
+    });
+  }
+  /* 地震リストの中で津波の心配がある最初の地震の震源地名
+     （q.tsunami が None/NonEffective でないもの）。無ければ ""。 */
+  function findTsunamiQuakeName(quakes) {
+    if (!quakes) return "";
+    for (var i = 0; i < quakes.length; i++) {
+      var t = quakes[i].tsunami;
+      if (t && t !== "None" && t !== "NonEffective") return quakes[i].name || "";
+    }
+    return "";
+  }
+
   /* ---------- 地震タブの描画 ---------- */
   var tabTimer = null;
   var tabRendering = false;
@@ -473,6 +552,116 @@
     var b = bannerEl();
     if (b) { b.hidden = true; b.innerHTML = ""; }
   }
+
+  /* ---------- 津波バナーの描画 ---------- */
+  function tsunamiBannerEl() { return $("tsunami-banner"); }
+  /* 「M月D日 HH:MM」（JST） */
+  function fmtJSTMonthDay(ms) {
+    if (!ms) return "";
+    var d = new Date(ms + 9 * 3600 * 1000);
+    return (d.getUTCMonth() + 1) + "月" + d.getUTCDate() + "日 " + pad2(d.getUTCHours()) + ":" + pad2(d.getUTCMinutes());
+  }
+  /* 対象地域テキスト（最大3件。4件以上なら末尾に「ほか」） */
+  function tsunamiAreaText(areas) {
+    if (!areas || !areas.length) return "";
+    var names = areas.slice(0, 3).map(function (a) { return a.name || ""; }).filter(Boolean);
+    if (!names.length) return "";
+    return "対象: " + names.join("・") + (areas.length > 3 ? "ほか" : "");
+  }
+  /* グレードごとの文面（bousai0111.info の _showTsunamiBanner と同じ文面）。
+     srcName（震源地名）があれば【】付きで使い、無ければ気象庁発表時刻で代用し【】は付けない
+     （震源地名は捏造しない）。 */
+  function tsunamiBannerContent(grade, srcName, areas, issueMs) {
+    var subj = srcName ? "【" + srcName + "】" : ("気象庁発表（" + fmtJSTMonthDay(issueMs) + "）");
+    var areaText = tsunamiAreaText(areas);
+    var c = { title: "", desc: "", action: "", cls: "" };
+    if (grade === "MajorWarning") {
+      c.title = "大津波警報 発令中";
+      c.desc = subj + "で大規模な津波が発生または発生の恐れがあります。" + areaText;
+      c.action = "▶ 直ちに高台へ避難！絶対に海岸・川に近づかないでください";
+      c.cls = "wx-tsunami-major";
+    } else if (grade === "Warning") {
+      c.title = "津波警報 発令中";
+      c.desc = subj + "の影響で津波警報が発令されています。" + areaText;
+      c.action = "▶ 今すぐ高台へ避難してください";
+      c.cls = "wx-tsunami-warning";
+    } else if (grade === "Watch") {
+      c.title = "津波注意報 発令中";
+      c.desc = subj + "の影響で津波注意報が発令されています。" + areaText;
+      c.action = "▶ 海岸・河口付近には近づかないでください";
+      c.cls = "wx-tsunami-watch";
+    } else { /* Checking */
+      c.title = "津波の有無を調査中";
+      c.desc = subj + "について津波の有無を調査しています。";
+      c.action = "▶ 最新情報を確認し、海岸付近の方は注意してください";
+      c.cls = "wx-tsunami-checking";
+    }
+    return c;
+  }
+  /* 津波バナーには閉じるボタンを付けない（人命に関わる警報なので発令中は表示し続ける。解除されたら自動で消える） */
+  function showTsunamiBanner(grade, srcName, areas, issueMs) {
+    var b = tsunamiBannerEl();
+    if (!b) return;
+    var c = tsunamiBannerContent(grade, srcName, areas, issueMs);
+    b.className = "wx-quake-banner wx-tsunami-banner " + c.cls;
+    b.innerHTML =
+      '<div class="wx-quake-banner-in">' +
+      '<strong class="wx-quake-banner-title">' + esc(c.title) + "</strong>" +
+      '<span class="wx-quake-banner-txt">' + esc(c.desc) + "</span>" +
+      '<span class="wx-quake-banner-txt">' + esc(c.action) + "</span>" +
+      "</div>";
+    b.hidden = false;
+  }
+  function hideTsunamiBanner() {
+    var b = tsunamiBannerEl();
+    if (b) { b.hidden = true; b.innerHTML = ""; }
+  }
+  /* 津波バナーの表示条件をチェックする。ページ読み込み時と30秒ごとに呼ぶ。
+     津波APIが失敗したときは地震リストの domesticTsunami を見る。
+     津波APIも地震リストも失敗したら非表示にする（エラー表示はしない）。 */
+  function checkTsunamiBanner() {
+    var b = tsunamiBannerEl();
+    if (!b) return;
+    getTsunami().then(function (t) {
+      if (!t) { hideTsunamiBanner(); return; } /* APIは取得できたが津波情報なし（解除済み・areas空・Unknown） */
+      /* 震源地名は地震リストから補完する */
+      var cached = loadCache();
+      var useCache = cached && (Date.now() - cached.at < QUAKE_CACHE_MS) && cached.quakes && cached.quakes.length;
+      if (useCache) {
+        showTsunamiBanner(t.grade, findTsunamiQuakeName(cached.quakes), t.areas, t.issueMs);
+        return;
+      }
+      getQuakes().then(function (r) {
+        showTsunamiBanner(t.grade, findTsunamiQuakeName(r.quakes), t.areas, t.issueMs);
+      }).catch(function () {
+        showTsunamiBanner(t.grade, "", t.areas, t.issueMs);
+      });
+    }).catch(function () {
+      fallbackTsunamiFromQuakes();
+    });
+  }
+  /* フォールバック：地震リストの domesticTsunami から最も深刻なものを探して表示する */
+  function fallbackTsunamiFromQuakes() {
+    var cached = loadCache();
+    var useCache = cached && (Date.now() - cached.at < QUAKE_CACHE_MS) && cached.quakes && cached.quakes.length;
+    var p = useCache ? Promise.resolve({ quakes: cached.quakes }) : getQuakes();
+    p.then(function (r) {
+      var best = null, bestRank = 0;
+      (r.quakes || []).forEach(function (q) {
+        var t = q.tsunami;
+        if (!t || t === "None" || t === "NonEffective") return;
+        var rank = tsunamiGradeRank(t);
+        if (rank > bestRank) { bestRank = rank; best = q; }
+      });
+      if (best && bestRank >= 1) {
+        showTsunamiBanner(best.tsunami, best.name, [], 0);
+      } else {
+        hideTsunamiBanner();
+      }
+    }).catch(function () {
+      hideTsunamiBanner();
+    });
+  }
   /* バナーの表示条件をチェックする。ページ読み込み時と30秒ごとに呼ぶ。 */
   function checkBanner() {
     var b = bannerEl();
@@ -523,7 +712,8 @@
   }
   function startBannerTimer() {
     checkBanner();
-    setInterval(checkBanner, 30 * 1000);
+    checkTsunamiBanner();
+    setInterval(function () { checkBanner(); checkTsunamiBanner(); }, 30 * 1000);
   }
 
   /* ---------- 初期化 ---------- */
@@ -553,6 +743,15 @@
     parseP2PTime: parseP2PTime,
     fmtJST: fmtJST,
     getQuakes: getQuakes,
-    getEEW: getEEW
+    getEEW: getEEW,
+    parseTsunami: parseTsunami,
+    checkTsunamiBanner: checkTsunamiBanner,
+    getTsunami: getTsunami,
+    tsunamiGradeRank: tsunamiGradeRank,
+    tsunamiBannerContent: tsunamiBannerContent,
+    showTsunamiBanner: showTsunamiBanner,
+    hideTsunamiBanner: hideTsunamiBanner,
+    findTsunamiQuakeName: findTsunamiQuakeName,
+    fmtJSTMonthDay: fmtJSTMonthDay
   };
 })();

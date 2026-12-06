@@ -227,3 +227,22 @@
 .wx-quake-place{font-size:19px}
 .wx-quake-row-btn{flex-wrap:wrap;gap:4px 10px}
 }
+/* 津波バナー（ヘッダー下。地震バナーと同じ見た目の系統。閉じるボタンなし） */
+.wx-tsunami-banner{margin:0}
+.wx-tsunami-major{background:linear-gradient(135deg,#7f1d1d,#4c0519);color:#fff;animation:wx-quake-flash 1s ease-in-out infinite alternate}
+.wx-tsunami-warning{background:#b91c1c;color:#fff}
+.wx-tsunami-watch{background:#b45309;color:#fff}
+.wx-tsunami-checking{background:#92400e;color:#fff}
+/* 気象警報の有無を表示するタブ（バナー下。タップすると警報・注意報タブへ移行） */
+.wx-warn-status{display:flex;align-items:center;gap:8px;box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px;padding:12px 16px;border:2px solid;border-radius:12px;background:#f3f4f6;color:#374151;font:inherit;font-weight:700;font-size:16px;line-height:1.5;text-align:left;cursor:pointer}
+.wx-warn-status:hover{filter:brightness(1.06)}
+.wx-warn-status::after{content:"›";margin-left:auto;font-size:22px;line-height:1;flex:none}
+.wx-warn-status-lv5{background:linear-gradient(135deg,#991b1b,#7f1d1d);border-color:#450a0a;color:#fff}
+.wx-warn-status-lv4{background:#7c3aed;border-color:#5b21b6;color:#fff}
+.wx-warn-status-lv3{background:#dc2626;border-color:#991b1b;color:#fff}
+.wx-warn-status-lv2{background:#fef3c7;border-color:#d97706;color:#451a03}
+.wx-warn-status-none{background:#e5e7eb;border-color:#9ca3af;color:#374151}
+.wx-warn-status-unknown{background:#f3f4f6;border-color:#d1d5db;color:#6b7280}
+@media(max-width:600px){
+.wx-warn-status{font-size:15px;padding:10px 12px}
+}

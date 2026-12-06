@@ -4,7 +4,9 @@
    取得した予報は端末内（localStorage）に時刻付きで保存し、取得に失敗したときは
    保存済みの予報を表示します。30分ごとに自動で再取得します。
    タブ：地域の天気（10地域）／全国（16都市）／登録地点（最大3か所・localStorage）／
-   世界（Open-Meteo 10都市）／警報・注意報（気象庁XMLフィード経由・全国。取得できないときは bosai 警報JSONで代替）。 */
+   世界（Open-Meteo 10都市）／警報・注意報（気象庁XMLフィード経由・全国。取得できないときは bosai 警報JSONで代替）。
+   警報の有無タブ：バナー下に気象警報の有無を表示するボタン。タップすると警報・注意報タブへ移行する。
+   データ元は警報タブと同じ r8/map.json で、警報タブのキャッシュ（dwa-warnings-xml・10分）を流用する。 */
 (function () {
   "use strict";
 
@@ -1265,22 +1267,22 @@
   }
   function renderWarnings(force) {
     var box = $("wx-warnings");
-    if (!box) return;
+    if (!box) return Promise.resolve();
     if (!force) {
       var cached = loadWarnCache();
-      if (cached) { box.innerHTML = warnHTML(cached); return; }
+      if (cached) { box.innerHTML = warnHTML(cached); return Promise.resolve(cached); }
     }
     box.innerHTML = '<p class="empty">警報・注意報を読み込んでいます…</p>';
-    renderWarningsR8(box).catch(function () {
+    return renderWarningsR8(box).catch(function () {
       return renderWarningsXML(box);
     }).catch(function () {
-      renderWarningsFallback(box);
+      return renderWarningsFallback(box);
     });
   }
   function renderWarningsFallback(box) {
     /* フォールバック：bosai 警報JSON（全58 office）。データが古い可能性がある旨を明示する。 */
     var areaP = areaData ? Promise.resolve(areaData) : loadArea().catch(function () { return null; });
-    areaP.then(function (area) {
+    return areaP.then(function (area) {
       var codes = area ? Object.keys(area.offices).sort() : OFFICE_CODES.slice();
       return Promise.all(codes.map(function (code) {
         return fetchWarnings(code).then(function (json) {
@@ -1312,6 +1314,91 @@
     }).catch(function () {
       box.innerHTML = warnErrorHTML();
     });
+  }
+
+  /* ---------- 気象警報の有無を表示するタブ（バナー下） ---------- */
+  /* バナー下の #warn-status ボタンに、現在発表中の気象警報・注意報の有無を表示する。
+     タップすると天気セクションの「警報・注意報」タブへ移行する。
+     データ元は警報タブと同じ r8/map.json で、警報タブのキャッシュ（dwa-warnings-xml・10分）を流用する。 */
+  var WARN_STATUS_TTL = 10 * 60 * 1000; /* 10分ごとに更新（警報タブのキャッシュと同じ間隔） */
+  var warnStatusTimer = null;
+  /* 集計結果（aggregateWarnings の戻り値）から表示内容を決める。最高レベル（5→4→3→2）で見る。 */
+  function warnStatusText(agg) {
+    var levels = (agg && agg.levels) || {};
+    var order = [5, 4, 3, 2];
+    for (var i = 0; i < order.length; i++) {
+      var lv = order[i];
+      var L = levels[lv];
+      if (!L) continue;
+      var prefCodes = Object.keys(L.prefs || {}).sort();
+      if (!prefCodes.length) continue;
+      var prefs = prefCodes.map(function (c) { return L.prefs[c]; });
+      var kindCodes = Object.keys(L.kinds || {}).sort();
+      var kinds = kindCodes.slice(0, 2).map(function (c) { return L.kinds[c]; });
+      var prefText = prefs.length <= 3 ? prefs.join("・") : prefs.slice(0, 3).join("・") + "ほか" + (prefs.length - 3) + "県";
+      var kindText = kinds.join("・");
+      if (lv >= 3) {
+        return { text: "⚠ 気象警報あり　" + prefText + (kindText ? "に" + kindText : ""), cls: "wx-warn-status-lv" + lv };
+      }
+      /* Lv2 のみ */
+      return { text: "気象注意報あり（" + prefs.length + "地域）", cls: "wx-warn-status-lv2" };
+    }
+    return { text: "気象警報・注意報なし", cls: "wx-warn-status-none" };
+  }
+  function renderWarnStatus(agg) {
+    var el = $("warn-status");
+    if (!el) return;
+    var r = warnStatusText(agg);
+    el.className = "wx-warn-status " + r.cls;
+    el.textContent = r.text;
+  }
+  function renderWarnStatusUnknown() {
+    var el = $("warn-status");
+    if (!el) return;
+    el.className = "wx-warn-status wx-warn-status-unknown";
+    el.textContent = "気象警報・注意報の確認ができません";
+  }
+  /* 警報の有無を更新する。キャッシュが新しければそれを使い、なければ r8/map.json を
+     直接 fetch して集計する。fetch が失敗したら「確認できません」と表示する。 */
+  function updateWarnStatus(force) {
+    var el = $("warn-status");
+    if (!el) return Promise.resolve(null);
+    if (!force) {
+      var cached = loadWarnCache();
+      if (cached) { renderWarnStatus(cached); return Promise.resolve(cached); }
+    }
+    var areaP = areaData ? Promise.resolve(areaData) : loadArea();
+    return areaP.then(function (area) {
+      return fetch(WARN_R8_URL, { cache: "no-store" }).then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      }).then(function (json) {
+        if (!Array.isArray(json)) throw new Error("r8 not array");
+        var agg = aggregateWarnings([parseR8Map(json, area)]);
+        agg.source = "r8";
+        saveWarnCache(agg);
+        renderWarnStatus(agg);
+        return agg;
+      });
+    }).catch(function () {
+      renderWarnStatusUnknown();
+      return null;
+    });
+  }
+  /* warn-status をタップしたときの遷移：天気セクションを表示し、警報・注意報タブに切り替える */
+  function gotoWarningTab() {
+    if (typeof location !== "undefined") location.hash = "#weather";
+    var sec = $("weather");
+    if (sec) sec.hidden = false;
+    /* hash が既に #weather の場合は hashchange が起きないため、ここで直接切り替える */
+    switchTab("warning");
+    var w = $("weather");
+    if (w && typeof w.scrollIntoView === "function") w.scrollIntoView();
+  }
+  function startWarnStatusTimer() {
+    updateWarnStatus(false);
+    if (warnStatusTimer) clearInterval(warnStatusTimer);
+    warnStatusTimer = setInterval(function () { updateWarnStatus(true); }, WARN_STATUS_TTL);
   }
   /* ---------- ビュー切替（#weather ⇔ ニュース一覧） ---------- */
   function isWeatherView() { return location.hash === "#weather"; }
@@ -1361,7 +1448,14 @@
     var addBtn = $("wx-add-place");
     if (addBtn) addBtn.addEventListener("click", addPlace);
     var wref = $("wx-warn-refresh");
-    if (wref) wref.addEventListener("click", function () { renderWarnings(true); });
+    if (wref) wref.addEventListener("click", function () {
+      var p = renderWarnings(true);
+      /* 警報タブの更新が終わったら warn-status も更新する（キャッシュ経由） */
+      if (p && p.then) p.then(function () { updateWarnStatus(false); });
+    });
+    var ws = $("warn-status");
+    if (ws) ws.addEventListener("click", gotoWarningTab);
+    startWarnStatusTimer();
     var btn = $("wxbtn");
     if (btn) btn.addEventListener("click", function () {
       if (isWeatherView()) { fetchRegion(current); window.scrollTo({ top: 0 }); }
@@ -1395,5 +1489,5 @@
   else init();
 
   /* 検証用の公開（表示には影響しません） */
-  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay, parseWarningFeed: parseWarningFeed, parseWarningXML: parseWarningXML, aggregateWarnings: aggregateWarnings, warnLevelNum: warnLevelNum, WARN_LEVELS: WARN_LEVELS, parseR8Map: parseR8Map, renderWarningsR8: renderWarningsR8, renderWarningsXML: renderWarningsXML };
+  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay, parseWarningFeed: parseWarningFeed, parseWarningXML: parseWarningXML, aggregateWarnings: aggregateWarnings, warnLevelNum: warnLevelNum, WARN_LEVELS: WARN_LEVELS, parseR8Map: parseR8Map, renderWarningsR8: renderWarningsR8, renderWarningsXML: renderWarningsXML, updateWarnStatus: updateWarnStatus, warnStatusText: warnStatusText, renderWarnStatus: renderWarnStatus, gotoWarningTab: gotoWarningTab };
 })();
