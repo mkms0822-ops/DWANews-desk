@@ -4,7 +4,7 @@
    取得した予報は端末内（localStorage）に時刻付きで保存し、取得に失敗したときは
    保存済みの予報を表示します。30分ごとに自動で再取得します。
    タブ：地域の天気（10地域）／全国（16都市）／登録地点（最大3か所・localStorage）／
-   世界（Open-Meteo 10都市）／警報・注意報（気象庁の警報API）。 */
+   世界（Open-Meteo 10都市）／警報・注意報（気象庁XMLフィード経由・全国。取得できないときは bosai 警報JSONで代替）。 */
 (function () {
   "use strict";
 
@@ -903,13 +903,187 @@
     if (card) card.innerHTML = "<h3>" + esc(c.name) + "</h3><p class=\"empty\">取得できませんでした</p>";
   }
 
-  /* ---------- 警報・注意報（気象庁の警報API） ---------- */
+  /* ---------- 警報・注意報（全国・レベル別カード） ---------- */
+  /* 主要データ元は気象庁の r8/map.json（単一ファイル・最新・CORS有効）。
+     VPWW53（XMLフィード）の Kind コードは大雨警報（Lv3）と大雨危険警報（Lv4）を
+     区別できない（どちらもコード03）ため、Lv4 を拾うには r8 が必要。
+     取得の順序：(1) r8/map.json を直接 fetch → (2) 失敗したら XMLフィード経由
+     （extra.xml → VPWW53、CORSプロキシ経由）→ (3) それも失敗したら bosai
+     警報JSON（全58 office。2026年5月以来更新されていないため、データが古い
+     可能性がある旨を明示する）。全部失敗したらエラーのみ表示し、「発表なし」とは言わない。
+     bosai の別経路：https://www.jma.go.jp/bosai/warning/data/warning/map.json */
+  var WARN_R8_URL = "https://www.jma.go.jp/bosai/warning/data/r8/map.json";
+  var WARN_FEED = "https://www.data.jma.go.jp/developer/xml/feed/extra.xml";
+  var WARN_PROXY = "https://api.allorigins.win/raw?url=";
+  var WARN_CACHE_KEY = "dwa-warnings-xml";
+  var WARN_JMA_MAP = "https://www.jma.go.jp/bosai/map.html";
+  var WARN_LEVELS = [
+    { lv: 5, key: "special", title: "特別警報", en: "SPECIAL WARNING", pill: "特別警報", levelText: "警戒レベル5相当", cls: "lv5", evac: "▶ 直ちに命を守る行動をとってください。" },
+    { lv: 4, key: "danger", title: "危険警報", en: "DANGER WARNING", pill: "危険警報", levelText: "警戒レベル4相当", cls: "lv4", evac: "▶ 危険な場所から全員避難してください。" },
+    { lv: 3, key: "warning", title: "気象警報", en: "WEATHER WARNING", pill: "警報", levelText: "警戒レベル3相当", cls: "lv3", evac: "▶ 高齢者等は避難を。危険な場所からは早めに避難してください。" },
+    { lv: 2, key: "advisory", title: "気象注意報", en: "WEATHER ADVISORY", pill: "注意報", levelText: "警戒レベル2相当", cls: "lv2", evac: "▶ 今後の気象情報に注意してください。" }
+  ];
+  /* bosai JSON フォールバック用の office 名（area.json が取れないとき用） */
+  var OFFICE_NAMES = {"011000": "宗谷地方", "012000": "上川・留萌地方", "013000": "網走・北見・紋別地方", "014030": "十勝地方", "014100": "釧路・根室地方", "015000": "胆振・日高地方", "016000": "石狩・空知・後志地方", "017000": "渡島・檜山地方", "020000": "青森県", "030000": "岩手県", "040000": "宮城県", "050000": "秋田県", "060000": "山形県", "070000": "福島県", "080000": "茨城県", "090000": "栃木県", "100000": "群馬県", "110000": "埼玉県", "120000": "千葉県", "130000": "東京都", "140000": "神奈川県", "150000": "新潟県", "160000": "富山県", "170000": "石川県", "180000": "福井県", "190000": "山梨県", "200000": "長野県", "210000": "岐阜県", "220000": "静岡県", "230000": "愛知県", "240000": "三重県", "250000": "滋賀県", "260000": "京都府", "270000": "大阪府", "280000": "兵庫県", "290000": "奈良県", "300000": "和歌山県", "310000": "鳥取県", "320000": "島根県", "330000": "岡山県", "340000": "広島県", "350000": "山口県", "360000": "徳島県", "370000": "香川県", "380000": "愛媛県", "390000": "高知県", "400000": "福岡県", "410000": "佐賀県", "420000": "長崎県", "430000": "熊本県", "440000": "大分県", "450000": "宮崎県", "460040": "奄美地方", "460100": "鹿児島県（奄美地方除く）", "471000": "沖縄本島地方", "472000": "大東島地方", "473000": "宮古島地方", "474000": "八重山地方"};
+  var OFFICE_CODES = Object.keys(OFFICE_NAMES).sort();
+  function warnLevelNum(infoLevel) {
+    if (infoLevel === "special") return 5;
+    if (infoLevel === "danger") return 4;
+    if (infoLevel === "warning") return 3;
+    return 2;
+  }
+  /* XML の名前空間を問わず localName で要素を探す */
+  function xmlChildren(el, local) {
+    var out = [];
+    var nodes = el.childNodes || [];
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (n.nodeType === 1 && (n.localName === local || (n.tagName && String(n.tagName).split(":").pop() === local))) out.push(n);
+    }
+    return out;
+  }
+  function xmlChild(el, local) {
+    var c = xmlChildren(el, local);
+    return c.length ? c[0] : null;
+  }
+  function xmlText(el) { return el ? (el.textContent || "").trim() : ""; }
+  function xmlFindAll(root, local) {
+    var out = [];
+    var all = root.getElementsByTagName("*");
+    for (var i = 0; i < all.length; i++) {
+      var n = all[i];
+      if (n.localName === local || (n.tagName && String(n.tagName).split(":").pop() === local)) out.push(n);
+    }
+    return out;
+  }
+  function parseWarningFeed(doc) {
+    /* VPWW53 の entry を office ごとに最新1件だけ残す（フィードは新しい順） */
+    var map = {};
+    xmlFindAll(doc, "entry").forEach(function (e) {
+      var title = xmlText(xmlChild(e, "title"));
+      if (title.indexOf("気象特別警報・警報・注意報") < 0) return;
+      var link = xmlChild(e, "link");
+      var href = link ? link.getAttribute("href") : "";
+      if (!href) href = xmlText(xmlChild(e, "id"));
+      var m = href.match(/_VPWW53_(\d{6})\.xml/);
+      if (!m) return;
+      if (!map[m[1]]) map[m[1]] = href;
+    });
+    return map;
+  }
+  function findPrefWarning(doc) {
+    /* Body の Warning を優先（Status で解除を除ける）。無ければ Headline の Information。 */
+    var cands = xmlFindAll(doc, "Warning").concat(xmlFindAll(doc, "Information"));
+    for (var i = 0; i < cands.length; i++) {
+      if (cands[i].getAttribute("type") === "気象警報・注意報（府県予報区等）") return cands[i];
+    }
+    return null;
+  }
+  function parseWarningXML(doc) {
+    var report = "";
+    var rdt = xmlFindAll(doc, "ReportDateTime");
+    if (rdt.length) report = xmlText(rdt[0]);
+    var prefEl = findPrefWarning(doc);
+    var items = [];
+    if (prefEl) {
+      xmlChildren(prefEl, "Item").forEach(function (item) {
+        var kinds = [];
+        xmlChildren(item, "Kind").forEach(function (k) {
+          var name = xmlText(xmlChild(k, "Name"));
+          var code = xmlText(xmlChild(k, "Code"));
+          var cond = xmlText(xmlChild(k, "Condition"));
+          var status = xmlText(xmlChild(k, "Status"));
+          if (!code) return; /* 「発表警報・注意報はなし」にはコードが無い */
+          if (status === "解除") return;
+          kinds.push({ name: name, code: code, cond: cond });
+        });
+        if (!kinds.length) return;
+        /* Area は <Area>（Body）または <Areas><Area>（Headline）のどちらか */
+        var areaEl = xmlChild(item, "Area");
+        if (!areaEl) {
+          var areasEl = xmlChild(item, "Areas");
+          if (areasEl) areaEl = xmlChild(areasEl, "Area");
+        }
+        var areaName = areaEl ? xmlText(xmlChild(areaEl, "Name")) : "";
+        var areaCode = areaEl ? xmlText(xmlChild(areaEl, "Code")) : "";
+        if (!areaName) return;
+        items.push({ areaName: areaName, areaCode: areaCode, kinds: kinds });
+      });
+    }
+    return { report: report, items: items };
+  }
+  function fetchTextViaProxy(url) {
+    return fetch(WARN_PROXY + encodeURIComponent(url), { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.text();
+    });
+  }
+  function parseXMLText(text) {
+    var doc = new DOMParser().parseFromString(text, "application/xml");
+    if (doc.getElementsByTagName("parsererror").length) throw new Error("xml parse error");
+    return doc;
+  }
+  function fetchWarningXMLs(list, limit) {
+    /* office の XML を同時 limit 件までに制限して並行取得する */
+    var out = [];
+    var i = 0;
+    function runBatch() {
+      if (i >= list.length) return Promise.resolve(out);
+      var batch = list.slice(i, i + limit);
+      i += limit;
+      return Promise.all(batch.map(function (it) {
+        return fetchTextViaProxy(it.url).then(function (text) {
+          return { office: it.office, doc: parseXMLText(text) };
+        }).catch(function () { return { office: it.office, doc: null }; });
+      })).then(function (rs) {
+        out.push.apply(out, rs);
+        return runBatch();
+      });
+    }
+    return runBatch();
+  }
+  function aggregateWarnings(results) {
+    /* office ごとの parseWarningXML 結果をレベル別に集計する */
+    var levels = { 5: { prefs: {}, kinds: {} }, 4: { prefs: {}, kinds: {} }, 3: { prefs: {}, kinds: {} }, 2: { prefs: {}, kinds: {} } };
+    var latest = "";
+    results.forEach(function (r) {
+      if (r.report && (!latest || r.report > latest)) latest = r.report;
+      (r.items || []).forEach(function (it) {
+        it.kinds.forEach(function (k) {
+          var info = WARN_INFO[k.code];
+          if (!info) return;
+          var lv = warnLevelNum(info.level);
+          var L = levels[lv];
+          if (!L) return;
+          L.prefs[it.areaCode] = it.areaName;
+          L.kinds[k.code] = k.name || info.name;
+        });
+      });
+    });
+    return { latestReport: latest, levels: levels };
+  }
+  function loadWarnCache() {
+    try {
+      var raw = localStorage.getItem(WARN_CACHE_KEY);
+      if (!raw) return null;
+      var d = JSON.parse(raw);
+      if (!d || !d.at || Date.now() - d.at > TAB_STALE_MS) return null;
+      if (!d.levels) return null;
+      return d;
+    } catch (e) { return null; }
+  }
+  function saveWarnCache(agg) {
+    try {
+      localStorage.setItem(WARN_CACHE_KEY, JSON.stringify({ at: Date.now(), source: agg.source, latestReport: agg.latestReport, levels: agg.levels }));
+    } catch (e) {}
+  }
   function resolveAreaName(ti, code, area) {
     if (!area) return code;
     if (ti === 0) { var c10 = area.class10s[code]; return c10 ? c10.name : code; }
     var c20 = area.class20s[code]; return c20 ? c20.name : code;
   }
   function parseWarnings(officeCode, json, area) {
+    /* bosai 警報JSON 用（フォールバックで使う）。既存のまま。 */
     var items = [];
     (json.areaTypes || []).forEach(function (at, ti) {
       (at.areas || []).forEach(function (ar) {
@@ -941,63 +1115,197 @@
       return res.json();
     });
   }
-  function renderWarnings() {
-    var box = $("wx-warnings");
-    if (!box) return;
-    var places = loadPlaces();
-    var names = {};
-    names[DEFAULT_CODE] = "京都府";
-    var targets = [DEFAULT_CODE];
-    places.forEach(function (p) {
-      names[p.office] = p.officeName || p.office;
-      if (targets.indexOf(p.office) < 0) targets.push(p.office);
+  function warnBadges() {
+    /* office コード → バッジ文言（京都府・登録地点） */
+    var map = {};
+    map[DEFAULT_CODE] = ["京都府"];
+    loadPlaces().forEach(function (p) {
+      if (!p.office) return;
+      var arr = map[p.office] || (map[p.office] = []);
+      if (arr.indexOf("登録地点") < 0) arr.push("登録地点");
     });
-    box.innerHTML = targets.map(function (code) {
-      return '<section class="wx-warn-pref" data-office="' + code + '"><h3>' + esc(names[code]) + '</h3><p class="empty">読み込み中…</p></section>';
-    }).join("");
-    /* エリア名の解決には area.json が要る（無ければコード表示） */
-    var areaP = areaData ? Promise.resolve(areaData) : loadArea().catch(function () { return null; });
-    areaP.then(function (area) {
-      targets.forEach(function (code) {
-        fetchWarnings(code).then(function (json) {
-          var parsed = parseWarnings(code, json, area);
-          var sec = box.querySelector('.wx-warn-pref[data-office="' + code + '"]');
-          if (sec) sec.innerHTML = warnPrefHTML(parsed, names[code]);
-        }).catch(function () {
-          var sec = box.querySelector('.wx-warn-pref[data-office="' + code + '"]');
-          if (sec) sec.innerHTML = "<h3>" + esc(names[code]) + "</h3><p class=\"empty\">警報・注意報を取得できませんでした。</p>";
+    return map;
+  }
+  function warnLevelCardHTML(meta, prefCodes, L, kindCodes, badges) {
+    var prefsHTML = prefCodes.map(function (code) {
+      var name = L.prefs[code];
+      var b = badges[code] || [];
+      var badgeHTML = b.map(function (t) { return ' <span class="wx-badge wx-warn-tag">' + esc(t) + "</span>"; }).join("");
+      return esc(name) + badgeHTML;
+    }).join("・");
+    var kindsHTML = kindCodes.map(function (code) {
+      return "レベル" + meta.lv + esc(L.kinds[code]);
+    }).join("・");
+    return '<article class="wx-warn-card wx-warn-' + meta.cls + '">' +
+      '<div class="wx-warn-card-hd">' +
+        '<span class="wx-warn-dot" aria-hidden="true"></span>' +
+        '<div class="wx-warn-titles">' +
+          '<p class="wx-warn-en">' + esc(meta.en) + " / " + esc(meta.title) + "</p>" +
+          '<h3>' + esc(meta.title) + "（" + esc(meta.levelText) + "）</h3>" +
+        "</div>" +
+        '<span class="wx-warn-pill">' + esc(meta.pill) + "</span>" +
+      "</div>" +
+      '<p class="wx-warn-row"><span class="wx-warn-label">対象地域：</span>' + prefsHTML + "</p>" +
+      '<p class="wx-warn-row"><span class="wx-warn-label">発表中：</span>' + kindsHTML + "</p>" +
+      '<p class="wx-warn-evac">' + esc(meta.evac) + "</p>" +
+    "</article>";
+  }
+  function warnHTML(agg) {
+    var isFallback = agg.source === "bosai";
+    var html = "";
+    html += '<p class="wx-meta">' + "出典：気象庁" + (agg.latestReport ? "（気象庁発表 " + fmtDateTime(agg.latestReport) + "）" : "") + ' ・ <a href="' + WARN_JMA_MAP + '" target="_blank" rel="noopener noreferrer">気象庁の警報・注意報（地図）</a></p>';
+    if (isFallback) {
+      html += '<p class="wx-note">最新の発表ではない可能性があります。気象庁の公式ページで確認してください。</p>';
+    }
+    var badges = warnBadges();
+    var any = false;
+    WARN_LEVELS.forEach(function (meta) {
+      var L = agg.levels[meta.lv];
+      if (!L) return;
+      var prefCodes = Object.keys(L.prefs).sort();
+      var kindCodes = Object.keys(L.kinds).sort();
+      if (!prefCodes.length || !kindCodes.length) return;
+      any = true;
+      html += warnLevelCardHTML(meta, prefCodes, L, kindCodes, badges);
+    });
+    if (!any) {
+      html += '<p class="wx-warn-none">現在、全国で発表中の気象特別警報・警報・注意報はありません</p>';
+    }
+    return html;
+  }
+  function warnErrorHTML() {
+    return '<p class="wx-note">警報・注意報を取得できませんでした。気象庁の公式ページで確認してください。</p>' +
+      '<p><a href="' + WARN_JMA_MAP + '" target="_blank" rel="noopener noreferrer">気象庁 警報・注意報（地図）</a></p>';
+  }
+  function parseR8Map(json, area) {
+    /* r8/map.json → aggregateWarnings と同じ形 {report, items} に変換する。
+       (areaCode, code) ごとに最新の reportDatetime の status を採用する
+       （配列は過去の発表も含むため、単純な和集合では解除済みが混ざる）。
+       class10 → parent（office）→ 都道府県名。area.json が無いと解決できない。 */
+    var latest = {};
+    var latestReport = "";
+    (json || []).forEach(function (el) {
+      var rd = el.reportDatetime || "";
+      if (rd && (!latestReport || rd > latestReport)) latestReport = rd;
+      var items = ((el.warning || {}).class10Items) || [];
+      items.forEach(function (it) {
+        (it.kinds || []).forEach(function (k) {
+          var code = k.code;
+          if (!code) return; /* 「発表警報・注意報はなし」にはコードが無い */
+          var key = it.areaCode + "|" + code;
+          var prev = latest[key];
+          if (!prev || rd >= prev.rd) latest[key] = { rd: rd, status: k.status, areaCode: it.areaCode, code: code };
         });
       });
     });
+    var byOffice = {};
+    Object.keys(latest).forEach(function (key) {
+      var e = latest[key];
+      if (e.status !== "発表" && e.status !== "継続") return;
+      var info = WARN_INFO[e.code];
+      if (!info) return;
+      var c10 = area && area.class10s ? area.class10s[e.areaCode] : null;
+      var office = c10 ? c10.parent : null;
+      if (!office) return;
+      var prefName = (area.offices[office] && area.offices[office].name) || (OFFICE_NAMES[office] || office);
+      var o = byOffice[office] || (byOffice[office] = { name: prefName, kinds: {} });
+      o.kinds[e.code] = info.name;
+    });
+    var items = Object.keys(byOffice).map(function (office) {
+      var o = byOffice[office];
+      var kinds = Object.keys(o.kinds).map(function (code) { return { name: o.kinds[code], code: code, cond: "" }; });
+      return { areaName: o.name, areaCode: office, kinds: kinds };
+    });
+    return { report: latestReport, items: items };
   }
-  function warnPrefHTML(p, displayName) {
-    var html = "<h3>" + esc(displayName) + "</h3>";
-    html += '<p class="wx-meta">' + (p.report ? "気象庁発表 " + fmtDateTime(p.report) : "") + (p.officeName ? " ・ " + esc(p.officeName) : "") + "</p>";
-    if (p.headline) html += '<p class="wx-warn-head">' + esc(p.headline) + "</p>";
-    if (!p.items.length) {
-      html += '<p class="wx-warn-none">現在、発表中の警報・注意報はありません</p>';
-      return html;
+  function renderWarningsR8(box) {
+    /* 主要：r8/map.json を直接 fetch。area.json を先に読んでから集計する
+       （読めなければ publishingOffice から推測せず、XMLフォールバックへ）。 */
+    var areaP = areaData ? Promise.resolve(areaData) : loadArea();
+    return areaP.then(function (area) {
+      return fetch(WARN_R8_URL, { cache: "no-store" }).then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      }).then(function (json) {
+        if (!Array.isArray(json)) throw new Error("r8 not array");
+        var agg = aggregateWarnings([parseR8Map(json, area)]);
+        agg.source = "r8";
+        saveWarnCache(agg);
+        box.innerHTML = warnHTML(agg);
+      });
+    });
+  }
+  function renderWarningsXML(box) {
+    /* フォールバック(1)：XMLフィード経由（extra.xml → VPWW53、プロキシ経由）。
+       VPWW53 は Lv3 と Lv4 を区別できない（どちらもコード03）点に注意。 */
+    return fetchTextViaProxy(WARN_FEED).then(function (text) {
+      return parseWarningFeed(parseXMLText(text));
+    }).then(function (map) {
+      var list = Object.keys(map).map(function (code) { return { office: code, url: map[code] }; });
+      if (!list.length) throw new Error("no VPWW53 entries");
+      return fetchWarningXMLs(list, 8);
+    }).then(function (docs) {
+      var results = docs.filter(function (d) { return d.doc; }).map(function (d) {
+        var p = parseWarningXML(d.doc);
+        p.office = d.office;
+        return p;
+      });
+      if (!results.length) throw new Error("no XML fetched");
+      var agg = aggregateWarnings(results);
+      agg.source = "xml";
+      saveWarnCache(agg);
+      box.innerHTML = warnHTML(agg);
+    });
+  }
+  function renderWarnings(force) {
+    var box = $("wx-warnings");
+    if (!box) return;
+    if (!force) {
+      var cached = loadWarnCache();
+      if (cached) { box.innerHTML = warnHTML(cached); return; }
     }
-    var byArea = {};
-    var order = [];
-    p.items.forEach(function (it) {
-      var key = it.areaType + ":" + it.areaCode;
-      if (!byArea[key]) { byArea[key] = { name: it.areaName, type: it.areaType, items: [] }; order.push(key); }
-      byArea[key].items.push(it);
+    box.innerHTML = '<p class="empty">警報・注意報を読み込んでいます…</p>';
+    renderWarningsR8(box).catch(function () {
+      return renderWarningsXML(box);
+    }).catch(function () {
+      renderWarningsFallback(box);
     });
-    order.sort(function (a, b) {
-      var ta = byArea[a].type, tb = byArea[b].type;
-      if (ta !== tb) return ta - tb;
-      return byArea[a].name.localeCompare(byArea[b].name, "ja");
+  }
+  function renderWarningsFallback(box) {
+    /* フォールバック：bosai 警報JSON（全58 office）。データが古い可能性がある旨を明示する。 */
+    var areaP = areaData ? Promise.resolve(areaData) : loadArea().catch(function () { return null; });
+    areaP.then(function (area) {
+      var codes = area ? Object.keys(area.offices).sort() : OFFICE_CODES.slice();
+      return Promise.all(codes.map(function (code) {
+        return fetchWarnings(code).then(function (json) {
+          return { office: code, parsed: parseWarnings(code, json, area) };
+        }).catch(function () { return null; });
+      })).then(function (rs) {
+        var levels = { 5: { prefs: {}, kinds: {} }, 4: { prefs: {}, kinds: {} }, 3: { prefs: {}, kinds: {} }, 2: { prefs: {}, kinds: {} } };
+        var latest = "";
+        var anyOk = false;
+        rs.forEach(function (r) {
+          if (!r) return;
+          anyOk = true;
+          var p = r.parsed;
+          if (p.report && (!latest || p.report > latest)) latest = p.report;
+          var prefName = (area && area.offices[r.office]) ? area.offices[r.office].name : (OFFICE_NAMES[r.office] || r.office);
+          p.items.forEach(function (it) {
+            var lv = warnLevelNum(it.level);
+            var L = levels[lv];
+            if (!L) return;
+            L.prefs[r.office] = prefName;
+            L.kinds[it.code] = it.name;
+          });
+        });
+        if (!anyOk) throw new Error("bosai failed");
+        var agg = { source: "bosai", latestReport: latest, levels: levels };
+        saveWarnCache(agg);
+        box.innerHTML = warnHTML(agg);
+      });
+    }).catch(function () {
+      box.innerHTML = warnErrorHTML();
     });
-    html += '<ul class="wx-warn-list">' + order.map(function (k) {
-      var a = byArea[k];
-      var badges = a.items.map(function (it) {
-        return '<span class="wx-badge wx-warn-' + it.level + '">' + esc(it.name) + "</span>";
-      }).join(" ");
-      return "<li><b>" + esc(a.name) + "</b> " + badges + "</li>";
-    }).join("") + "</ul>";
-    return html;
   }
   /* ---------- ビュー切替（#weather ⇔ ニュース一覧） ---------- */
   function isWeatherView() { return location.hash === "#weather"; }
@@ -1047,7 +1355,7 @@
     var addBtn = $("wx-add-place");
     if (addBtn) addBtn.addEventListener("click", addPlace);
     var wref = $("wx-warn-refresh");
-    if (wref) wref.addEventListener("click", function () { renderWarnings(); });
+    if (wref) wref.addEventListener("click", function () { renderWarnings(true); });
     var btn = $("wxbtn");
     if (btn) btn.addEventListener("click", function () {
       if (isWeatherView()) { fetchRegion(current); window.scrollTo({ top: 0 }); }
@@ -1081,5 +1389,5 @@
   else init();
 
   /* 検証用の公開（表示には影響しません） */
-  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay };
+  window.DWA_WEATHER = { parseForecast: parseForecast, codeText: codeText, iconFor: iconFor, REGIONS: REGIONS, NATIONAL: NATIONAL, fetchRegion: fetchRegion, selectRegion: selectRegion, renderCards: renderCards, renderWeek: renderWeek, renderAll: renderAll, switchTab: switchTab, renderNational: renderNational, renderPlaces: renderPlaces, renderWorld: renderWorld, renderWarnings: renderWarnings, loadPlaces: loadPlaces, savePlaces: savePlaces, resolvePlace: resolvePlace, loadArea: loadArea, municipalitiesOf: municipalitiesOf, wmoText: wmoText, wmoIcon: wmoIcon, parseWarnings: parseWarnings, WARN_INFO: WARN_INFO, getForecast: getForecast, todayDay: todayDay, parseWarningFeed: parseWarningFeed, parseWarningXML: parseWarningXML, aggregateWarnings: aggregateWarnings, warnLevelNum: warnLevelNum, WARN_LEVELS: WARN_LEVELS, parseR8Map: parseR8Map, renderWarningsR8: renderWarningsR8, renderWarningsXML: renderWarningsXML };
 })();

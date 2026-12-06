@@ -138,9 +138,46 @@
 .wx-warn-danger{background:#e65100;color:#fff}
 .wx-warn-warning{background:#ef6c00;color:#fff}
 .wx-warn-advisory{background:#f9a825;color:#1a1a1a}
+.wx-warn-tag{background:#0b6fa4;color:#fff}
+/* 警報・注意報（レベル別カード） */
+.wx-warn-card{border-radius:20px;padding:20px 22px;margin:0 0 18px;border:3px solid}
+.wx-warn-card-hd{display:flex;align-items:flex-start;gap:14px}
+.wx-warn-dot{flex:none;width:52px;height:52px;border-radius:50%;margin-top:2px}
+.wx-warn-titles{flex:1;min-width:0}
+.wx-warn-en{margin:0 0 2px;font-size:14px;letter-spacing:.14em;font-weight:700;opacity:.75}
+.wx-warn-card h3{font-size:24px;margin:0;line-height:1.3}
+.wx-warn-pill{flex:none;padding:6px 16px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap}
+.wx-warn-row{margin:14px 0 0;font-size:16px;line-height:1.8}
+.wx-warn-row + .wx-warn-row{margin-top:6px}
+.wx-warn-label{font-weight:700}
+.wx-warn-evac{margin:14px 0 0;padding-top:12px;border-top:1px solid;font-size:16px;font-weight:700;line-height:1.7}
+/* Lv5 特別警報：濃い赤・えんじ */
+.wx-warn-lv5{background:linear-gradient(135deg,#991b1b,#7f1d1d);border-color:#450a0a;color:#fff}
+.wx-warn-lv5 .wx-warn-dot{background:#fecaca}
+.wx-warn-lv5 .wx-warn-pill{background:#fecaca;color:#7f1d1d}
+.wx-warn-lv5 .wx-warn-evac{border-top-color:rgba(255,255,255,.35)}
+/* Lv4 危険警報：紫 */
+.wx-warn-lv4{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border-color:#7c3aed;color:#1e1b4b}
+.wx-warn-lv4 .wx-warn-dot{background:#7c3aed}
+.wx-warn-lv4 .wx-warn-pill{background:#7c3aed;color:#fff}
+.wx-warn-lv4 .wx-warn-evac{border-top-color:#c4b5fd}
+/* Lv3 警報：赤 */
+.wx-warn-lv3{background:linear-gradient(135deg,#fef2f2,#fee2e2);border-color:#dc2626;color:#450a0a}
+.wx-warn-lv3 .wx-warn-dot{background:#dc2626}
+.wx-warn-lv3 .wx-warn-pill{background:#dc2626;color:#fff}
+.wx-warn-lv3 .wx-warn-evac{border-top-color:#fca5a5}
+/* Lv2 注意報：黄・琥珀 */
+.wx-warn-lv2{background:linear-gradient(135deg,#fffbeb,#fef3c7);border-color:#d97706;color:#451a03}
+.wx-warn-lv2 .wx-warn-dot{background:#d97706}
+.wx-warn-lv2 .wx-warn-pill{background:#d97706;color:#fff}
+.wx-warn-lv2 .wx-warn-evac{border-top-color:#fcd34d}
 @media(max-width:600px){
 .wx-nat-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
 .wx-world-grid{grid-template-columns:1fr}
 .wx-tabs button{font-size:14px;padding:8px 12px}
 .wx-mini-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.wx-warn-card{padding:16px}
+.wx-warn-card h3{font-size:20px}
+.wx-warn-dot{width:40px;height:40px}
+.wx-warn-pill{font-size:13px;padding:4px 12px}
 }
