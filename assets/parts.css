@@ -48,3 +48,225 @@
 .eqa a{color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap}
 .eqa button{flex:none;font:inherit;font-size:22px;line-height:1;width:44px;height:44px;border-radius:8px;border:2px solid rgba(255,255,255,.6);background:transparent;color:#fff;cursor:pointer}
 @media print{.eqa{display:none}}
+
+/* 天気予報（トップページ） */
+.wxbtn{flex:none;display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #0b6fa4;background:#0b6fa4;color:#fff;cursor:pointer;white-space:nowrap}
+.wxbtn:hover{filter:brightness(1.08)}
+.wxbtn.on{background:#0f2245;border-color:#0f2245}
+.wx{padding:26px 0 10px}
+.wx-hd h2{font-size:26px;margin:0 0 2px}
+.wx-place{margin:0 0 6px;font-weight:700;font-size:17px}
+.wx-meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:0 0 4px;font-size:14px;color:var(--mut)}
+.wx-cache{display:inline-block;padding:1px 10px;border-radius:999px;background:#b45309;color:#fff;font-weight:700;font-size:13px}
+.wx-ref{font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-note{margin:0 0 10px;font-size:14px;color:var(--mut)}
+.wx-note:not(:empty){color:#b45309;font-weight:700}
+.wx-regions{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.wx-regions button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-regions button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wx-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin:0 0 8px}
+.wx-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.wx-card h3{font-size:17px;margin:0 0 4px}
+.wx-card h3 span{font-weight:400;color:var(--mut);font-size:14px}
+.wx-ico{font-size:44px;line-height:1;margin:2px 0 6px}
+.wx-w{margin:0 0 6px;font-size:17px;font-weight:700;line-height:1.5}
+.wx-t,.wx-p,.wx-wind{margin:0 0 2px;font-size:15px}
+.wx-sub{font-size:20px;margin:22px 0 10px;padding-bottom:8px;border-bottom:3px solid #0b6fa4}
+.wx-weekwrap{overflow-x:auto}
+.wx-tbl{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.wx-tbl th,.wx-tbl td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.wx-tbl thead th{font-size:13px;color:var(--mut);white-space:nowrap}
+.wx-tbl tbody th{white-space:nowrap;font-weight:700}
+.wx-tbl .wx-ico{font-size:26px;margin:0}
+.wx-rel{display:inline-block;margin-left:6px;font-size:12px;color:var(--mut);font-weight:400}
+.wx-src{margin:16px 0 0;font-size:13px;color:var(--mut)}
+@media(max-width:600px){.wx-card h3{font-size:16px}.wx-ico{font-size:38px}}
+/* 天気タブ（地域の天気／全国／登録地点／世界／警報・注意報） */
+.wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.wx-tabs button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.wx-tabs button[aria-selected=true]{background:#0b6fa4;border-color:#0b6fa4;color:#fff}
+.wx-panel{margin-top:4px}
+.wx-desc{margin:0 0 12px;font-size:14px;color:var(--mut);line-height:1.6}
+/* 全国グリッド */
+.wx-nat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,160px),1fr));gap:12px}
+.wx-nat-cell{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.wx-nat-cell h3{font-size:16px;margin:0 0 4px}
+.wx-nat-cell .wx-ico{font-size:34px;margin:2px 0 4px}
+.wx-nat-cell .wx-w{font-size:15px}
+.wx-nat-cell .wx-t,.wx-nat-cell .wx-p{font-size:14px}
+.wx-nat-date{margin:4px 0 0;font-size:13px;color:var(--mut)}
+/* 地点登録フォーム */
+.wx-reg-form{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:0 0 10px}
+.wx-reg-form label{font-size:14px;font-weight:700;color:var(--mut)}
+.wx-reg-form select{display:block;margin-top:4px;font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);max-width:100%}
+.wx-reg-form select:disabled{opacity:.55}
+.wx-reg-form .wx-ref{flex:none}
+.wx-place-count{margin:0 0 12px;font-size:14px;color:var(--mut)}
+/* 登録地点カード */
+.wx-place-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);margin:0 0 16px}
+.wx-place-card h3{font-size:18px;margin:0 0 8px}
+.wx-place-card h3 span{font-weight:400;color:var(--mut);font-size:14px}
+.wx-mini-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:0 0 8px}
+.wx-mini{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.wx-mini h4{font-size:15px;margin:0 0 4px}
+.wx-mini h4 span{font-weight:400;color:var(--mut);font-size:13px}
+.wx-mini .wx-ico{font-size:32px;margin:2px 0 4px}
+.wx-mini .wx-w{font-size:15px}
+.wx-mini .wx-t,.wx-mini .wx-p{font-size:14px}
+.wx-week-det{margin:8px 0 0}
+.wx-week-det summary{cursor:pointer;font-weight:700;font-size:15px;color:var(--focus);padding:6px 0}
+.wx-tbl-mini{font-size:14px;min-width:480px}
+.wx-del{font:inherit;font-weight:700;font-size:14px;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #b3261e;background:var(--bg);color:#b3261e;cursor:pointer;margin-top:10px}
+.wx-del:hover{background:#b3261e;color:#fff}
+/* 世界の天気 */
+.wx-world-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.wx-world-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.wx-world-card h3{font-size:17px;margin:0 0 4px}
+.wx-world-card .wx-ico{font-size:38px;margin:2px 0 4px}
+.wx-world-card .wx-w{font-size:16px}
+.wx-world-card .wx-t{font-size:14px;line-height:1.7}
+/* 警報・注意報 */
+.wx-warn-pref{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);margin:0 0 16px}
+.wx-warn-pref h3{font-size:18px;margin:0 0 4px}
+.wx-warn-head{margin:0 0 10px;font-size:15px;line-height:1.6}
+.wx-warn-none{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--ok)}
+.wx-warn-list{margin:8px 0 0;padding:0;list-style:none}
+.wx-warn-list li{margin:0 0 8px;font-size:15px;line-height:1.7}
+.wx-warn-list b{margin-right:6px}
+.wx-badge{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:700;font-size:13px;line-height:1.6;white-space:nowrap}
+.wx-warn-special{background:#c4161c;color:#fff}
+.wx-warn-danger{background:#e65100;color:#fff}
+.wx-warn-warning{background:#ef6c00;color:#fff}
+.wx-warn-advisory{background:#f9a825;color:#1a1a1a}
+.wx-warn-tag{background:#0b6fa4;color:#fff}
+/* 警報・注意報（レベル別カード） */
+.wx-warn-card{border-radius:20px;padding:20px 22px;margin:0 0 18px;border:3px solid}
+.wx-warn-card-hd{display:flex;align-items:flex-start;gap:14px}
+.wx-warn-dot{flex:none;width:52px;height:52px;border-radius:50%;margin-top:2px}
+.wx-warn-titles{flex:1;min-width:0}
+.wx-warn-en{margin:0 0 2px;font-size:14px;letter-spacing:.14em;font-weight:700;opacity:.75}
+.wx-warn-card h3{font-size:24px;margin:0;line-height:1.3}
+.wx-warn-pill{flex:none;padding:6px 16px;border-radius:999px;font-weight:700;font-size:15px;white-space:nowrap}
+.wx-warn-row{margin:14px 0 0;font-size:16px;line-height:1.8}
+.wx-warn-row + .wx-warn-row{margin-top:6px}
+.wx-warn-label{font-weight:700}
+.wx-warn-evac{margin:14px 0 0;padding-top:12px;border-top:1px solid;font-size:16px;font-weight:700;line-height:1.7}
+/* Lv5 特別警報：濃い赤・えんじ */
+.wx-warn-lv5{background:linear-gradient(135deg,#991b1b,#7f1d1d);border-color:#450a0a;color:#fff}
+.wx-warn-lv5 .wx-warn-dot{background:#fecaca}
+.wx-warn-lv5 .wx-warn-pill{background:#fecaca;color:#7f1d1d}
+.wx-warn-lv5 .wx-warn-evac{border-top-color:rgba(255,255,255,.35)}
+/* Lv4 危険警報：紫 */
+.wx-warn-lv4{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border-color:#7c3aed;color:#1e1b4b}
+.wx-warn-lv4 .wx-warn-dot{background:#7c3aed}
+.wx-warn-lv4 .wx-warn-pill{background:#7c3aed;color:#fff}
+.wx-warn-lv4 .wx-warn-evac{border-top-color:#c4b5fd}
+/* Lv3 警報：赤 */
+.wx-warn-lv3{background:linear-gradient(135deg,#fef2f2,#fee2e2);border-color:#dc2626;color:#450a0a}
+.wx-warn-lv3 .wx-warn-dot{background:#dc2626}
+.wx-warn-lv3 .wx-warn-pill{background:#dc2626;color:#fff}
+.wx-warn-lv3 .wx-warn-evac{border-top-color:#fca5a5}
+/* Lv2 注意報：黄・琥珀 */
+.wx-warn-lv2{background:linear-gradient(135deg,#fffbeb,#fef3c7);border-color:#d97706;color:#451a03}
+.wx-warn-lv2 .wx-warn-dot{background:#d97706}
+.wx-warn-lv2 .wx-warn-pill{background:#d97706;color:#fff}
+.wx-warn-lv2 .wx-warn-evac{border-top-color:#fcd34d}
+@media(max-width:600px){
+.wx-nat-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr))}
+.wx-world-grid{grid-template-columns:1fr}
+.wx-tabs button{font-size:14px;padding:8px 12px}
+.wx-mini-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.wx-warn-card{padding:16px}
+.wx-warn-card h3{font-size:20px}
+.wx-warn-dot{width:40px;height:40px}
+.wx-warn-pill{font-size:13px;padding:4px 12px}
+}
+/* 地震情報（地震タブ） */
+.wx-quake-latest{border:2px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 18px;background:var(--bg)}
+.wx-quake-latest h4{font-size:20px;margin:0 0 6px}
+.wx-quake-big{border-color:#dc2626;background:linear-gradient(135deg,#fef2f2,#fee2e2)}
+.wx-quake-big-tag{display:inline-block;padding:2px 12px;border-radius:999px;background:#dc2626;color:#fff;font-size:14px;vertical-align:middle}
+.wx-quake-time{margin:0 0 2px;font-size:15px;color:var(--mut)}
+.wx-quake-place{margin:0 0 8px;font-size:22px;font-weight:700}
+.wx-quake-meta{margin:0 0 6px;font-size:16px;line-height:1.8}
+.wx-quake-tsunami{margin:0;font-size:15px;font-weight:700}
+.wx-quake-list-hd{font-size:17px;margin:18px 0 8px}
+.wx-quake-list{margin:0;padding:0;list-style:none}
+.wx-quake-row{border:1px solid var(--line);border-radius:12px;margin:0 0 8px;background:var(--bg);overflow:hidden}
+.wx-quake-big-row{border-color:#dc2626;background:#fef2f2}
+.wx-quake-row-btn{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.wx-quake-row-btn .wx-quake-time{flex:none;color:var(--mut);font-size:14px}
+.wx-quake-row-btn .wx-quake-place{flex:1;min-width:0;font-size:15px;font-weight:700;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wx-quake-row-btn .wx-quake-mag{flex:none;font-weight:700}
+.wx-scale{flex:none;display:inline-block;padding:2px 10px;border-radius:999px;font-weight:700;font-size:14px;line-height:1.6;white-space:nowrap}
+.wx-scale-12{background:#2563eb;color:#fff}
+.wx-scale-3{background:#eab308;color:#1a1a1a}
+.wx-scale-4{background:#ea580c;color:#fff}
+.wx-scale-5{background:#dc2626;color:#fff}
+.wx-scale-none{background:#6b7280;color:#fff}
+.wx-quake-points{padding:0 14px 12px}
+.wx-quake-points-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:6px 14px}
+.wx-quake-points-list li{display:flex;align-items:center;gap:8px;font-size:14px}
+.wx-quake-point-addr{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wx-quake-points-none{margin:0;font-size:14px;color:var(--mut)}
+/* ヘッダー下の地震バナー */
+.wx-quake-banner{margin:0 0 0}
+.wx-quake-banner-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 16px;font-size:16px;line-height:1.6}
+.wx-quake-banner-title{font-size:18px}
+.wx-quake-banner-txt{font-weight:700}
+.wx-quake-banner-areas{font-size:14px;opacity:.9}
+.wx-quake-banner-go{flex:none;font:inherit;font-weight:700;font-size:15px;padding:8px 16px;border-radius:999px;border:2px solid #fff;background:#fff;color:#9a3412;cursor:pointer}
+.wx-quake-banner-x{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid rgba(255,255,255,.7);background:transparent;color:#fff;font-size:16px;cursor:pointer;margin-left:auto}
+.wx-quake-banner-eew{background:#b91c1c;color:#fff;animation:wx-quake-flash 1s ease-in-out infinite alternate}
+@keyframes wx-quake-flash{from{box-shadow:0 0 0 0 rgba(185,28,28,.7)}to{box-shadow:0 0 0 6px rgba(185,28,28,.15)}}
+.wx-quake-banner-big{background:#ea580c;color:#fff}
+.wx-quake-banner-big .wx-quake-banner-x{border-color:rgba(255,255,255,.7)}
+@media(max-width:600px){
+.wx-quake-banner-in{font-size:14px;padding:10px 12px}
+.wx-quake-banner-title{font-size:16px}
+.wx-quake-place{font-size:19px}
+.wx-quake-row-btn{flex-wrap:wrap;gap:4px 10px}
+}
+/* 津波バナー（ヘッダー下。地震バナーと同じ見た目の系統。閉じるボタンなし） */
+.wx-tsunami-banner{margin:0}
+.wx-tsunami-major{background:linear-gradient(135deg,#7f1d1d,#4c0519);color:#fff;animation:wx-quake-flash 1s ease-in-out infinite alternate}
+.wx-tsunami-warning{background:#b91c1c;color:#fff}
+.wx-tsunami-watch{background:#b45309;color:#fff}
+.wx-tsunami-checking{background:#92400e;color:#fff}
+/* 気象警報の有無を表示するタブ（バナー下。タップすると警報・注意報タブへ移行） */
+.wx-warn-status{display:flex;align-items:center;gap:8px;box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px;padding:12px 16px;border:2px solid;border-radius:12px;background:#f3f4f6;color:#374151;font:inherit;font-weight:700;font-size:16px;line-height:1.5;text-align:left;cursor:pointer}
+.wx-warn-status:hover{filter:brightness(1.06)}
+.wx-warn-status::after{content:"›";margin-left:auto;font-size:22px;line-height:1;flex:none}
+.wx-warn-status-lv5{background:linear-gradient(135deg,#991b1b,#7f1d1d);border-color:#450a0a;color:#fff}
+.wx-warn-status-lv4{background:#7c3aed;border-color:#5b21b6;color:#fff}
+.wx-warn-status-lv3{background:#dc2626;border-color:#991b1b;color:#fff}
+.wx-warn-status-lv2{background:#fef3c7;border-color:#d97706;color:#451a03}
+.wx-warn-status-none{background:#e5e7eb;border-color:#9ca3af;color:#374151}
+.wx-warn-status-unknown{background:#f3f4f6;border-color:#d1d5db;color:#6b7280}
+@media(max-width:600px){
+.wx-warn-status{font-size:15px;padding:10px 12px}
+}
+/* 登録地点のヘッダー表示スイッチ（登録地点パネル内） */
+.wx-header-toggle{margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.wx-header-toggle .wx-sub2{font-size:15px;margin:0 0 8px}
+.wx-toggle{display:flex;align-items:center;gap:10px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.wx-toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.wx-toggle-ui{flex:none;width:52px;height:30px;border-radius:999px;background:#9ca3af;position:relative;transition:background .2s}
+.wx-toggle-ui::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.wx-toggle input:checked + .wx-toggle-ui{background:#0b6fa4}
+.wx-toggle input:checked + .wx-toggle-ui::after{transform:translateX(22px)}
+.wx-toggle input:focus-visible + .wx-toggle-ui{outline:3px solid var(--focus);outline-offset:2px}
+/* 登録地点の天気（ヘッダー下。warn-status と同じ幅・余白） */
+.wx-places-header{box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px 0}
+.wx-ph-head{display:block;width:100%;padding:0;border:0;background:none;color:var(--mut);font:inherit;font-weight:700;font-size:14px;text-align:left;cursor:pointer}
+.wx-ph-head::after{content:" ›"}
+.wx-ph-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-top:6px}
+.wx-ph-card{display:flex;flex-direction:column;align-items:flex-start;gap:2px;box-sizing:border-box;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.wx-ph-card:hover{filter:brightness(1.05)}
+.wx-ph-name{font-weight:700;font-size:15px}
+.wx-ph-card .wx-ico{font-size:28px;line-height:1.2}
+.wx-ph-card .wx-w{font-size:14px}
+.wx-ph-card .wx-t,.wx-ph-card .wx-p{font-size:13px;color:var(--mut)}
+@media(max-width:600px){
+.wx-ph-cards{grid-template-columns:1fr}
+}

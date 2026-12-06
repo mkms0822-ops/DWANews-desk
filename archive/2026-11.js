@@ -37,6 +37,33 @@
   "archived": "2026-12-03"
  },
  {
+  "cat": "conflict",
+  "date": "2026-11-30T15:00",
+  "title": "ロシア軍、ウクライナ6州の高圧変電所を夜間攻撃",
+  "summary": "30日未明、変電所のほか病院や住宅、企業も被害を受けた。ハルキウでは無人機攻撃で7人が負傷した。",
+  "source": "Ukrinform",
+  "url": "https://www.ukrinform.net/rubric-ato",
+  "archived": "2026-12-04"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-11-30T12:07",
+  "title": "アラスカ・アリューシャン列島沖でM7.4、津波注意報は解除",
+  "summary": "日本時間30日昼、アラスカ西部アリューシャン列島のラット諸島沖を震源とする浅い地震が発生し、一部に津波注意報が出された。その後M6.0の余震も観測されたが、注意報は解除され、被害の可能性は低いとされる。",
+  "source": "UPI",
+  "url": "https://www.upi.com/Top_News/US/2026/11/30/Alaska-earthquake/1321796013260/",
+  "archived": "2026-12-04"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-11-30T12:00",
+  "title": "イラン外相「米国との間接協議に新たな進展なし」",
+  "summary": "アラグチ外相が協議の停滞を表明。サウジ主導連合とイエメンのフーシ派も攻撃の応酬を続けている。",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+  "archived": "2026-12-04"
+ },
+ {
   "cat": "disaster",
   "date": "2026-11-30T11:48",
   "title": "インド北部ラダック地方でM5.5の地震",
@@ -44,6 +71,15 @@
   "source": "VolcanoDiscovery",
   "url": "https://www.volcanodiscovery.com/earthquakes/news/434631/World-earthquake-report-for-30-Nov-2026.html",
   "archived": "2026-12-03"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-11-30T11:45",
+  "title": "米軍、ホルムズ海峡で機雷敷設中のイラン無人艇を攻撃",
+  "summary": "米中央軍は、海峡で機雷を敷設しようとしていたイラン側の無人水上艇を破壊したと発表。米国が船舶護衛を続ける一方、イランは海峡の支配を主張し、にらみ合いが続く。",
+  "source": "Al Arabiya",
+  "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-strait-of-hormuz",
+  "archived": "2026-12-04"
  },
  {
   "cat": "conflict",
@@ -64,6 +100,15 @@
   "archived": "2026-12-03"
  },
  {
+  "cat": "sports",
+  "date": "2026-11-30T07:00",
+  "title": "デビスカップ決勝、イタリアがスペインを2-1で下し4連覇",
+  "summary": "アルカラスの勝利で一度は追いついたスペインだったが、イタリアが総合力で上回った。",
+  "source": "新浪体育",
+  "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wcu4.html",
+  "archived": "2026-12-05"
+ },
+ {
   "cat": "conflict",
   "date": "2026-11-30T04:57",
   "title": "イスラエルがガザ安定化部隊の試験展開を承認、ハマスは「真の停戦」要求",
@@ -74,12 +119,30 @@
  },
  {
   "cat": "sports",
+  "date": "2026-11-30T04:00",
+  "title": "プレミア第12節、首位アーセナルとマンCが2-2で引き分け",
+  "summary": "マンCは2度リードしたが追いつかれ、5試合勝ちなし。首位アーセナルとの差は6のまま。",
+  "source": "新浪体育",
+  "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wcls.html",
+  "archived": "2026-12-04"
+ },
+ {
+  "cat": "sports",
   "date": "2026-11-29T18:00",
   "title": "J1第17節：首位FC東京は横浜FMと分け、柏が勝点4差の2位",
   "summary": "FC東京は1-1の引き分けで勝点38。柏は広島に逆転勝ちして2位に浮上。町田は東京Vに4-1で快勝した。",
   "source": "フットボールチャンネル",
   "url": "https://www.footballchannel.jp/2026/11/29/post1003398/",
   "archived": "2026-12-03"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-11-28T08:18",
+  "title": "東南アジア拠点の特殊詐欺、各国との捜査協力を迅速化へ",
+  "summary": "法務省所管の研修所が12月に東南アジアの当局者を招くセミナーで、捜査協力の体制づくりを共有する方針。海外拠点の摘発が急増している。",
+  "source": "琉球新報（共同通信）",
+  "url": "https://ryukyushimpo.jp/kyodo/entry-5618821.html",
+  "archived": "2026-12-05"
  },
  {
   "cat": "intl",

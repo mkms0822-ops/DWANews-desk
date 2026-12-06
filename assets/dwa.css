@@ -5,6 +5,7 @@
 --ok:light-dark(#0a6e4c,#5fd3a5);--ng:light-dark(#b3261e,#ff8a80);
 --politics:light-dark(#1d4fb8,#3a6fe0);--economy:light-dark(#0a6e4c,#1f8f68);--conflict:light-dark(#b3261e,#d6453b);
 --crime:light-dark(#6f3aa8,#8c5ad0);--intl:light-dark(#9a4a0b,#c06418);--sports:light-dark(#00666e,#14868f);--disaster:light-dark(#a3195b,#c63a7c);
+--medical:light-dark(#7a5c00,#9a7400);--tech:light-dark(#3d4f5c,#5a6e7d);--ai:light-dark(#4338ca,#6a60e8);--local:light-dark(#4d6600,#5f7d0e);
 --navy:#0f2245}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
