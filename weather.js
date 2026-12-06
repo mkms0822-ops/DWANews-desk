@@ -539,8 +539,8 @@
   }
 
 
-  /* ---------- タブ（地域の天気／全国／登録地点／世界／警報・注意報） ---------- */
-  var TABS = ["region", "national", "places", "world", "warning"];
+  /* ---------- タブ（地域の天気／全国／登録地点／世界／警報・注意報／地震） ---------- */
+  var TABS = ["region", "national", "places", "world", "warning", "earthquake"];
   var currentTab = "region";
   var tabLoadedAt = {};
   var TAB_STALE_MS = 10 * 60 * 1000; /* タブ再表示時は10分以上経っていたら再取得 */
@@ -562,6 +562,9 @@
       else if (name === "places") renderPlaces();
       else if (name === "world") renderWorld();
       else if (name === "warning") renderWarnings();
+      else if (name === "earthquake") {
+        if (typeof window.DWA_QUAKE !== "undefined" && window.DWA_QUAKE.renderTab) window.DWA_QUAKE.renderTab();
+      }
     }
   }
   function refreshCurrentTab() {
@@ -572,6 +575,9 @@
     else if (currentTab === "places") renderPlaces();
     else if (currentTab === "world") renderWorld();
     else if (currentTab === "warning") renderWarnings();
+    else if (currentTab === "earthquake") {
+      if (typeof window.DWA_QUAKE !== "undefined" && window.DWA_QUAKE.renderTab) window.DWA_QUAKE.renderTab();
+    }
   }
 
   /* ---------- 全国（16都市の今日の天気） ---------- */
