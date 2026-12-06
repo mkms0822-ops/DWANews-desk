@@ -1,5 +1,5 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
-(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"]=[
+(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
   "cat": "disaster",
   "date": "2026-12-05T20:30",
@@ -43,6 +43,15 @@
   "summary": "5日午前10時18分ごろ、JR大村線の早岐―ハウステンボス間で線路内に人が立ち入っているのを運転士が発見し、急停車した。けが人はなく、長崎本線・佐世保線・大村線の3路線で20〜30分の遅れが出ている。",
   "source": "NBC長崎放送（Yahoo!ニュース）",
   "url": "https://news.yahoo.co.jp/articles/09381b508ee26761f987b7762aaffa85c56b5df2",
+  "archived": "2026-12-06"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-05T09:25",
+  "title": "宮崎・都城市の養鶏場で鳥インフル陽性　約5万3000羽の殺処分開始",
+  "summary": "宮崎県は5日、都城市の肉用鶏農場で見つかった高病原性鳥インフルエンザの疑い例について、PCR検査でH5亜型の遺伝子を確認したと発表した。同日午前7時から飼養されている約5万3000羽の殺処分を始めた。",
+  "source": "南日本新聞（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/5fb9cefeffaaa988c207b6e5feb401a8408325bb",
   "archived": "2026-12-06"
  },
  {

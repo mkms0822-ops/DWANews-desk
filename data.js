@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-06T18:40:00+09:00",
+ "updated": "2026-12-06T20:46:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -34,6 +34,11 @@ window.NEWS = {
  "breaking": [
   {
    "date": "2026-12-06T18:01",
+   "text": "滝川クリステルさん運転の車が駐車場で警備員と長男に衝突、警備員が重傷",
+   "url": "https://times.abema.tv/articles/-/10295080"
+  },
+  {
+   "date": "2026-12-06T18:01",
    "text": "J1第18節、2位柏が福岡に勝利　3位町田はGK谷の同点弾で岡山と引き分け",
    "url": "https://www.soccer-king.jp/news/japan/jl/20261206/2235200.html"
   },
@@ -47,6 +52,11 @@ window.NEWS = {
    "date": "2026-12-06T16:47",
    "text": "神戸・須磨区でひき逃げ、50代男性死亡　警察が逃げた車の行方を追う",
    "url": "https://news.yahoo.co.jp/articles/0540ea8e08e86702a5cca6db4ad471251e669736"
+  },
+  {
+   "date": "2026-12-06T16:33",
+   "text": "前橋で地下水路から逃げたクマか、緊急銃猟で駆除　周辺で2人がけが",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87185"
   },
   {
    "date": "2026-12-06T14:03",
@@ -92,19 +102,17 @@ window.NEWS = {
    "date": "2026-12-05T20:30",
    "text": "宮城・石巻市で乗用車がガードレールに突っ込む　50代男性が意識不明",
    "url": "https://news.yahoo.co.jp/articles/e57275245111d7613178520d2c39ee7cf525b979"
-  },
-  {
-   "date": "2026-12-05T20:11",
-   "text": "なでしこジャパン、ブラジルに4-3で競り勝つ　石川璃音が勝ち越しゴール",
-   "url": "https://www.nikkansports.com/soccer/japan/news/202612050001667.html"
-  },
-  {
-   "date": "2026-12-05T19:21",
-   "text": "滋賀・近江八幡市でオートバイとワゴン車が衝突、63歳男性が死亡",
-   "url": "https://news.yahoo.co.jp/articles/6765757a62258e3a55a47f0ee1ae45e3e14ce79e"
   }
  ],
  "articles": [
+  {
+   "cat": "crime",
+   "title": "滝川クリステルさん運転の車、スーパー駐車場で警備員と長男に衝突　警備員は骨盤骨折の重傷",
+   "summary": "東京・港区南麻布のスーパーの駐車場で6日午後2時ごろ、フリーアナウンサーの滝川クリステルさんが運転する車が男性警備員と自身の長男にぶつかった。警備員は一時車の下敷きになり骨盤を折る重傷、長男もけがをしたが、いずれも命に別条はないという。",
+   "source": "ABEMA TIMES",
+   "url": "https://times.abema.tv/articles/-/10295080",
+   "date": "2026-12-06T18:01"
+  },
   {
    "cat": "sports",
    "date": "2026-12-06T18:01",
@@ -129,6 +137,14 @@ window.NEWS = {
    "summary": "6日、神戸市須磨区の路上で50代の男性が車にはねられて死亡した。車はそのまま走り去っており、警察はひき逃げ事件として、逃げた車の行方を追っている。",
    "source": "関西テレビ（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/0540ea8e08e86702a5cca6db4ad471251e669736"
+  },
+  {
+   "cat": "disaster",
+   "title": "前橋で地下水路から逃げ出したクマか、緊急銃猟で1頭駆除　周辺で2人が襲われけが",
+   "summary": "前橋市の地下水路にいたとみられるクマが6日朝、隙間をふさいでいた板を破って逃げ出し、周辺で2人が襲われてけがをした。午後に市内の住宅地でクマ1頭が見つかり、緊急銃猟で駆除された。逃げたクマとみられている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87185",
+   "date": "2026-12-06T16:33"
   },
   {
    "cat": "local",
@@ -309,14 +325,6 @@ window.NEWS = {
    "source": "たびこふれ",
    "url": "https://tabi-mag.jp/aenokoto/",
    "top": true
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-05T09:25",
-   "title": "宮崎・都城市の養鶏場で鳥インフル陽性　約5万3000羽の殺処分開始",
-   "summary": "宮崎県は5日、都城市の肉用鶏農場で見つかった高病原性鳥インフルエンザの疑い例について、PCR検査でH5亜型の遺伝子を確認したと発表した。同日午前7時から飼養されている約5万3000羽の殺処分を始めた。",
-   "source": "南日本新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/5fb9cefeffaaa988c207b6e5feb401a8408325bb"
   },
   {
    "cat": "sports",
