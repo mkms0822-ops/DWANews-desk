@@ -464,6 +464,21 @@ footer p{margin:0 0 6px;max-width:70em}
 .wx-ph-cards{grid-template-columns:1fr}
 }
 </style>
+<style>
+/* 分野タブ：横一列に並べ、画面幅いっぱいに使う（入りきらない幅では横スクロール） */
+.bar .wrap{max-width:none;flex-wrap:nowrap;gap:8px;padding:5px max(1.2vw,10px)}
+.bar .tabs{flex:1 1 0;min-width:0;gap:3px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+.bar .tabs a{flex:1 0 auto;justify-content:center;white-space:nowrap;font-size:13.5px;padding:3px 7px;min-height:34px;gap:5px;border-width:1.5px}
+.bar .tabs a i{width:8px;height:8px}
+.bar .tabs a span{font-size:12.5px}
+.bar .mbtn,.bar .wxbtn{min-height:34px;font-size:14px;padding:0 12px;white-space:nowrap}
+.bar .search{flex:0 1 180px;min-width:110px}
+.bar .search input{min-height:34px;padding:4px 12px;font-size:15px}
+@media(max-width:1799px){.bar .tabs a span{display:none}}
+@media(max-width:1499px){.bar .tabs a i{display:none}.bar .tabs a{padding:3px 6px;font-size:13px}.bar .mbtn svg{display:none}.bar .search{flex-basis:150px}}
+@media(max-width:1299px){.bar .tabs a{padding:2px 5px;font-size:12.5px}.bar .wxbtn{padding:0 9px}.bar .search{flex-basis:130px;min-width:100px}}
+@media(max-width:900px){.bar .wrap{flex-wrap:wrap;row-gap:5px}.bar .tabs{flex:1 1 100%;order:3;scrollbar-width:none}.bar .tabs::-webkit-scrollbar{display:none}.bar .tabs a{flex:none}.bar .search{flex:1 1 0}}
+</style>
 </head>
 <body>
 <header class="mast">
