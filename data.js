@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T08:41:12+09:00",
+ "updated": "2026-12-08T08:52:38+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -18,17 +18,17 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.34",
-   "change": "-0.38",
-   "up": false,
-   "note": "12/8 1:57 NY"
+   "value": "160.37",
+   "change": "+0.02",
+   "up": true,
+   "note": "12/8 8:00 東京（NY終値比）"
   },
   {
    "name": "NYダウ",
-   "value": "50,370.42",
-   "change": "-390.37",
+   "value": "50,420.61",
+   "change": "-340.18",
    "up": false,
-   "note": "12/7 取引中（日本時間8日5:13）"
+   "note": "12/7 終値"
   }
  ],
  "breaking": [
@@ -39,9 +39,34 @@ window.NEWS = {
    "pin": true
   },
   {
-   "date": "2026-12-08T05:13",
-   "text": "NYダウ、取引終盤に390ドル安　半導体株が下落、テスラは10%超安",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+   "date": "2026-12-08T07:53",
+   "text": "米誌フォーブス「世界で最も影響力がある女性」、高市首相が1位に",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107"
+  },
+  {
+   "date": "2026-12-08T07:27",
+   "text": "米ゴールデングローブ賞候補に「急に具合が悪くなる」「ゴジラ-0.0」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88072"
+  },
+  {
+   "date": "2026-12-08T07:19",
+   "text": "ICC締約国会議、アメリカと対話するグループ設置へ　制裁撤回求める",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089"
+  },
+  {
+   "date": "2026-12-08T06:58",
+   "text": "NYダウ3日続落、340ドル安の5万420ドルで終了　AI関連に売り",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801000248/"
+  },
+  {
+   "date": "2026-12-08T06:55",
+   "text": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」　訪問先の英国で",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88088"
+  },
+  {
+   "date": "2026-12-08T06:35",
+   "text": "【大雨】西・東日本で大気が非常に不安定　伊豆諸島で非常に激しい雨",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090"
   },
   {
    "date": "2026-12-08T04:57",
@@ -52,16 +77,6 @@ window.NEWS = {
    "date": "2026-12-08T04:40",
    "text": "福岡の駐輪場刺殺事件、容疑者は事件前にカードで刃物を買えず",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88033"
-  },
-  {
-   "date": "2026-12-08T02:30",
-   "text": "南アフリカの港湾、サイバー攻撃で停止のコンテナターミナルを段階的に再開",
-   "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
-  },
-  {
-   "date": "2026-12-07T22:58",
-   "text": "中国・上海市トップ、張国清副首相が兼任へ　国営新華社が報道",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88040"
   },
   {
    "date": "2026-12-07T21:50",
@@ -84,21 +99,6 @@ window.NEWS = {
    "url": "https://www.sbbit.jp/article/cont1/189098"
   },
   {
-   "date": "2026-12-07T19:27",
-   "text": "【大雨】前線は8日にかけ停滞　九州・中国地方などで激しい雨の見込み、警戒を",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
-  },
-  {
-   "date": "2026-12-07T18:06",
-   "text": "【大雨】関東は8日朝の通勤・通学時間帯に雨のピークか　日本気象協会",
-   "url": "https://tenki.jp/forecaster/y_maki/2026/12/07/41568.html"
-  },
-  {
-   "date": "2026-12-07T17:55",
-   "text": "食料品の消費税減税法案、9日に参院特別委で質疑　自民・立民が合意",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774"
-  },
-  {
    "date": "2026-12-07",
    "text": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
    "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz"
@@ -106,12 +106,84 @@ window.NEWS = {
  ],
  "articles": [
   {
+   "cat": "politics",
+   "date": "2026-12-08T07:53",
+   "title": "米誌フォーブス「世界で最も影響力がある女性」、高市首相が1位に",
+   "summary": "アメリカの経済誌フォーブスが「世界で最も影響力がある女性」を発表し、高市首相を1位に選んだ。2月の衆議院選挙での圧勝などを理由に挙げている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-08T07:27",
+   "title": "米ゴールデングローブ賞、「急に具合が悪くなる」と「ゴジラ-0.0」が候補に",
+   "summary": "アメリカのゴールデングローブ賞の候補が発表され、濱口竜介監督の「急に具合が悪くなる」がドラマ部門の作品賞などに入った。山崎貴監督の「ゴジラ-0.0」も候補に選ばれた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88072"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-08T07:19",
+   "title": "ICC締約国会議、アメリカと対話するグループ設置へ　制裁の撤回を求める",
+   "summary": "オランダで開かれた国際刑事裁判所（ICC）の締約国会議は、ICCに制裁を科したアメリカと対話を行うグループを設けることで一致した。制裁の撤回などを求めていく方針だ。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089"
+  },
+  {
    "cat": "economy",
-   "date": "2026-12-08T05:13",
-   "title": "NYダウ、取引終盤に390ドル安　半導体株が下落、テスラは10%超安",
-   "summary": "7日のニューヨーク株式市場で、ダウ平均は日本時間8日午前5時13分時点で前週末比390.37ドル安の5万370.42ドルとなった。ナスダック総合指数も1.6%台の下落。エヌビディアなど半導体株が売られ、スペースXとの合併協議が打ち切られたテスラは10%を超えて下げた。",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+   "date": "2026-12-08T06:58",
+   "title": "NYダウ3日続落、340ドル安で終了　ナスダックは360ポイント安",
+   "summary": "7日のニューヨーク株式市場で、ダウ平均は前週末比340.18ドル安の5万420.61ドルで取引を終え、3営業日続落となった。ナスダック総合指数は360.74ポイント安の2万3826.04。AI産業の収益性への懸念に加え、9日のFOMC結果発表を前にした警戒感も重荷となった。",
+   "source": "共同通信（OANDA）",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801000248/"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-08T06:55",
+   "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」　訪問先のイギリスで",
+   "summary": "ウクライナのゼレンスキー大統領は訪問先のイギリスで、戦場でのロシアはここ数年で最も弱い状態にあるとの認識を示した。ウクライナ側が主導権を握りつつあると強調した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88088"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-08T06:35",
+   "title": "西日本・東日本で大気が非常に不安定　伊豆諸島で非常に激しい雨",
+   "summary": "前線や低気圧の影響で、8日も西日本と東日本で大気の状態が非常に不安定になっている。8日朝の時点で、東京の伊豆諸島では非常に激しい雨が降っている。大雨となった九州などでは地盤の緩んでいる所があり、最新の気象情報を確認してほしい。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-08T06:06",
+   "title": "シリアのアサド政権崩壊から2年　対米関係を強化も復興は道半ば",
+   "summary": "シリアでアサド政権が崩壊してから8日で2年となった。暫定政府はアメリカとの関係を強めるなど国際社会への復帰を進めているが、住宅の再建など、10年以上続いた内戦からの復興は途上にある。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88031"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-08T05:57",
+   "title": "ノーベル化学賞の硤合憲三さん、ストックホルムで会見　若い世代にエール",
+   "summary": "ノーベル賞の授賞式に出席するためストックホルムを訪れている東京理科大学の硤合憲三さんが、現地時間の7日に記者会見した。化学の面白さを語り、若い世代にエールを送った。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88026"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-08T05:37",
+   "title": "70歳以上の医療費、3割負担の対象拡大を検討　自民・維新、所得基準が焦点",
+   "summary": "70歳以上の医療費の窓口負担をめぐり、自民党と日本維新の会の実務者が、現役世代と同じ3割負担の対象を広げる方向で検討している。対象となる所得の基準をどこまで引き下げるかが焦点だ。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88024"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T05:33",
+   "title": "防衛費の水準「日本が主体的に判断」　政府、与党との調整を加速へ",
+   "summary": "安保関連3文書の改定作業が進む中、アメリカのヘグセス国防長官が日本は防衛費を増やすべきだとの考えを示した。政府は、水準はあくまで日本が主体的に決めるとの立場で、与党との調整を急ぐ方針だ。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88023"
   },
   {
    "cat": "sports",
@@ -294,28 +366,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87886"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-07T18:06",
-   "title": "8日も大雨のおそれ　東京は朝の通勤・通学の時間帯に雨のピークか",
-   "summary": "日本気象協会によると、7日夜から8日にかけて大雨となる所があり、関東は8日朝の通勤・通学の時間帯に雨のピークを迎える見込み。12月として記録的な大雨になった所がある九州南部では、土砂災害への警戒が必要としている。",
-   "source": "日本気象協会 tenki.jp",
-   "url": "https://tenki.jp/forecaster/y_maki/2026/12/07/41568.html"
-  },
-  {
    "cat": "tech",
    "date": "2026-12-07T17:45",
    "title": "キッセイ薬品の子会社が利用するクラウドに不正アクセス　マイナンバーなど漏えい",
    "summary": "長野県松本市に本社があるキッセイ薬品工業は、子会社が業務で使っていたクラウドサービスが不正アクセスを受け、顧客や取引先のマイナンバーなどの情報が漏えいしたと発表した。この子会社は麺の製造や販売などを手がけている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87862"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-07T17:00",
-   "title": "新学習指導要領、小3以上の授業時間を3〜4%程度削減へ　情報教育を充実",
-   "summary": "文部科学省の審議会は、4年後から実施される新しい学習指導要領について、小学3年生以上の各教科の授業時間を3〜4%程度減らす方針を示した。生み出した時間は情報教育の充実などに充てる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87698"
   },
   {
    "cat": "economy",
@@ -332,14 +388,6 @@ window.NEWS = {
    "summary": "ユーロポールは、小型船による密航に関わったとされる組織の捜査で、オランダ、フランス、ドイツ、英国で計12人が逮捕されたと発表した。捜査は2024年に始まり、12か所を捜索した。密航船1回あたりの利益は10万〜30万ユーロと推定されている。",
    "source": "DutchNews",
    "url": "https://www.dutchnews.nl/2026/12/europol-cracks-down-on-human-trafficking-ring-arrest-in-nl/"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-07T16:14",
-   "title": "男子ゴルフ国内ツアー、細野勇策が最優秀選手賞　左打ちでは初",
-   "summary": "男子ゴルフの国内ツアーで、細野勇策が今季の最優秀選手賞に選ばれた。左打ちの選手の受賞は初めて。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87771"
   },
   {
    "cat": "crime",
@@ -388,6 +436,14 @@ window.NEWS = {
    "summary": "7月の地震で震度7を観測した熊本県宇城市で、移動式コンテナハウスの設置作業が始まった。愛知・名古屋アジア大会などで使われたもので、仮設住宅として活用する。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87665"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-07T13:54",
+   "title": "AIによる暗号の弱点探し、Googleなど3社が研究を停止と報道　NSAの要請で",
+   "summary": "Google、OpenAI、Anthropicの3社が、米国家安全保障局（NSA）の求めに応じ、AIで暗号の弱点を探す研究を止めたと報じられた。ロイター通信の報道として伝えたもので、NSAは研究者に機密取扱資格を義務づけるなどの規制も検討しているとされる。",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
   },
   {
    "cat": "disaster",
@@ -446,14 +502,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87401"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-07T08:34",
-   "title": "CIA長官、ロシアは来春以降に外交的選択肢の検討を迫られるとの見通し",
-   "summary": "米CIA長官はウクライナ情勢をめぐり、2027年春以降、ロシアが外交的な選択肢の検討を迫られるとの見通しを示した。外交による解決の動きは現在、進展していない。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87466"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-07T05:54",
    "title": "豪ユダヤ系住民狙った銃撃事件から1年　15人の犠牲者を追悼",
@@ -479,30 +527,6 @@ window.NEWS = {
    "url": "https://aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-07T05:22",
-   "title": "ゼレンスキー大統領「ロシア軍は市民を狙う戦術に転換」　圧力強化を訴え",
-   "summary": "ウクライナのゼレンスキー大統領は、ロシア軍が一般市民や民間インフラを攻撃目標とする新たな戦術に切り替えたと主張した。そのうえで、ロシアへの圧力を強めるよう呼びかけた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87432"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-07T05:18",
-   "title": "ノーベル化学賞の硤合憲三さん、ノーベル博物館のいすにサイン　授賞式を前に",
-   "summary": "ノーベル化学賞を受賞する東京理科大学栄誉教授の硤合憲三さんが、授賞式が開かれるストックホルムでノーベル博物館を訪れた。受賞者の恒例となっている、カフェのいすへのサインに臨んだ。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87413"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-07T05:05",
-   "title": "安保3文書改定、防衛費の調整が今週大詰めへ　関連経費の対象拡大も検討",
-   "summary": "安保3文書の改定に伴う防衛費をめぐり、政府・与党内の調整が今週大詰めを迎える見通しとなった。与党と防衛省は防衛費そのものを十分に確保したい考えで、政府内では関連経費の対象を広げる案が検討されている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87372"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-07T01:32",
    "title": "英仏海峡の密航、1日で823人　今年最多、死亡事案で男2人を逮捕",
@@ -516,7 +540,8 @@ window.NEWS = {
    "title": "コンゴ民主共和国のエボラ流行、戦闘激化で封じ込めに支障　WHOが警告",
    "summary": "WHOのテドロス事務局長は、コンゴ民主共和国東部などの戦闘がエボラ出血熱への対応を妨げていると警告した。5月の流行宣言以降の死者は6200人を超えたとされる。WHOは先週だけで職員31人を退避または移動させた。",
    "source": "ユーロニュース",
-   "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
+   "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
+   "top": true
   },
   {
    "cat": "ai",
@@ -542,14 +567,6 @@ window.NEWS = {
    "source": "ブリュッセル・タイムズ",
    "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz",
    "top": true
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-07",
-   "title": "AnthropicのCEO、世界的なAI開発停止は「実現の可能性低い」との見方",
-   "summary": "米AI企業AnthropicのアモデイCEOは6日、Xへの投稿で、世界的なAI開発の停止が実現する可能性は低いとの見方を示した。中国も含めて検証できる形の停止なら支持するとする一方、自社だけの停止は否定した。現実的な手段として、輸出規制などによる世界的な減速を挙げている。",
-   "source": "FOXニュース",
-   "url": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7"
   },
   {
    "cat": "conflict",
@@ -666,15 +683,6 @@ window.NEWS = {
    "summary": "埼玉県秩父市で2日の宵宮、3日の大祭と「秩父夜祭」が開かれた。“動く陽明門”と称される2基の笠鉾と4基の屋台が市街を曳き回され、3日夜は御旅所への急坂の曳き上げと冬の花火で祭りは最高潮に。今年の屋台芝居は宮地屋台が当番を務めた。ユネスコ無形文化遺産「山・鉾・屋台行事」の一つ。",
    "source": "さんたつ",
    "url": "https://san-tatsu.jp/news/581356/"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-02T14:00",
-   "title": "人工冬眠で腸内細菌のバランスが変化　理研など、低体温が微生物の勢力図を塗り替え",
-   "summary": "理化学研究所、東京大学医科学研究所、福島大学の研究グループが、マウスを人工的な冬眠状態にすると腸内細菌のバランスが変わることを明らかにした。低体温が腸内の微生物の構成を塗り替えるという。人工冬眠は救急医療や臓器保存への応用が期待されており、体への影響を理解する手がかりになる。",
-   "source": "理化学研究所",
-   "url": "https://www.riken.jp/press/2026/20261202_2/index.html",
-   "top": true
   }
  ]
 };
