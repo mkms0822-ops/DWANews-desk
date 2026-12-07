@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T02:51:45+09:00",
+ "updated": "2026-12-08T05:52:26+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -25,22 +25,37 @@ window.NEWS = {
   },
   {
    "name": "NYダウ",
-   "value": "50,539.58",
-   "change": "-221.21",
+   "value": "50,370.42",
+   "change": "-390.37",
    "up": false,
-   "note": "12/7 取引中（日本時間8日2:08）"
+   "note": "12/7 取引中（日本時間8日5:13）"
   }
  ],
  "breaking": [
   {
-   "date": "2026-12-08T02:18",
-   "text": "NYダウ、取引中に221ドル安　ナスダックも1.5%近い下落",
-   "url": "https://fx.minkabu.jp/news/386443"
+   "date": "2026-12-08T05:13",
+   "text": "NYダウ、取引終盤に390ドル安　半導体株が下落、テスラは10%超安",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
   },
   {
-   "date": "2026-12-07T23:42",
-   "text": "花王、パーム油などの海外調達先めぐり見解公表　第三者機関の調査受け",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88041"
+   "date": "2026-12-08T04:57",
+   "text": "消費税減税法案、国民・公明の賛同にメド立たず　与党は無所属にも働きかけ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022"
+  },
+  {
+   "date": "2026-12-08T04:40",
+   "text": "福岡の駐輪場刺殺事件、容疑者は事件前にカードで刃物を買えず",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88033"
+  },
+  {
+   "date": "2026-12-08T04:20",
+   "text": "20代の陸自隊員、「私的な訓練」参加後に死亡　暴行受けた疑いで長野県警が捜査",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88075"
+  },
+  {
+   "date": "2026-12-08T02:30",
+   "text": "南アフリカの港湾、サイバー攻撃で停止のコンテナターミナルを段階的に再開",
+   "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
   },
   {
    "date": "2026-12-07T22:58",
@@ -59,7 +74,7 @@ window.NEWS = {
   },
   {
    "date": "2026-12-07T21:12",
-   "text": "テスラとスペースX、合併協議を打ち切り　テスラ株は約8%下落",
+   "text": "テスラとスペースX、合併協議を打ち切り　企業価値の評価などで合意できず",
    "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
   },
   {
@@ -83,34 +98,61 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774"
   },
   {
-   "date": "2026-12-07T16:55",
-   "text": "日銀、12月会合で政策金利1.5%へ利上げの公算　関係筋",
-   "url": "https://www.newsweekjapan.jp/articles/-/342446"
-  },
-  {
-   "date": "2026-12-07T15:34",
-   "text": "東京・練馬区の店舗兼住宅で火災、2人死亡　70代の夫婦か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87738"
-  },
-  {
-   "date": "2026-12-07T13:42",
-   "text": "米アーカンソー州で竜巻、25人以上負傷　200棟超が損壊、非常事態宣言",
-   "url": "https://www.asiaone.com/world/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-across-south"
-  },
-  {
-   "date": "2026-12-07T10:12",
-   "text": "米中央軍、F16墜落は別の米軍機が誤って目標として捕捉したためとみられると公表",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87496"
+   "date": "2026-12-07",
+   "text": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
+   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz"
   }
  ],
  "articles": [
   {
    "cat": "economy",
-   "date": "2026-12-08T02:18",
-   "title": "NYダウ、取引中に221ドル安　ナスダックは1.5%近い下落",
-   "summary": "7日のニューヨーク株式市場で、ダウ平均は日本時間8日午前2時8分時点で前週末比221.21ドル安の5万539.58ドルとなった。ナスダック総合指数の下落率は1.47%に広がっている。市場は9日に結果が出るFOMCを控えている。",
-   "source": "みんかぶFX",
-   "url": "https://fx.minkabu.jp/news/386443"
+   "date": "2026-12-08T05:13",
+   "title": "NYダウ、取引終盤に390ドル安　半導体株が下落、テスラは10%超安",
+   "summary": "7日のニューヨーク株式市場で、ダウ平均は日本時間8日午前5時13分時点で前週末比390.37ドル安の5万370.42ドルとなった。ナスダック総合指数も1.6%台の下落。エヌビディアなど半導体株が売られ、スペースXとの合併協議が打ち切られたテスラは10%を超えて下げた。",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-08T05:04",
+   "title": "バドミントンのアン・セヨン、4年連続で世界連盟の年間最優秀選手に",
+   "summary": "バドミントン女子シングルスのアン・セヨン（韓国）が7日、中国・杭州で開かれた世界連盟の表彰式で、4年連続となる年間最優秀選手に選ばれた。今季は12大会に出場して11回優勝し、71勝1敗の成績を残している。9日からはワールドツアーファイナルズが杭州で行われる。",
+   "source": "STARNEWS",
+   "url": "https://starnewskorea.com/ja/sports/2026/12/08/2026120723243229594"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T04:57",
+   "title": "食料品の消費税減税法案、国民・公明の賛同にメド立たず　無所属議員にも働きかけ",
+   "summary": "食料品の消費税減税の関連法案をめぐり、自民党が国民民主党と公明党に協力を求めているが、両党は法案の修正などが必要だとしており、賛同を得られるメドは立っていない。与党側は無所属の議員などにも働きかけている。法案は9日に参議院の特別委員会で質疑が行われる予定。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
+   "top": true
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08T04:40",
+   "title": "福岡の駐輪場刺殺事件、容疑者は事件前にカードで刃物を買えず",
+   "summary": "福岡市の駅の駐輪場で管理人の70歳の男性が殺害され現金を奪われた事件で、強盗殺人の疑いで再逮捕された49歳の男が、事件前に現場近くで刃物を買おうとし、クレジットカードで購入できなかったことが警察への取材でわかった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88033"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08T04:20",
+   "title": "20代の陸自隊員、「私的な訓練」に参加後に死亡　暴行受けた疑い、長野県警が捜査",
+   "summary": "長野県松本市で9月、陸上自衛隊の20代の隊員が、「私的な訓練」と称したほかの隊員らとの集まりに参加したあと死亡していたことがわかった。暴行を受けた疑いがあり、長野県警が詳しい経緯を調べている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88075",
+   "top": true
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T02:30",
+   "title": "南アフリカの港湾、サイバー攻撃で停止したコンテナターミナルを段階的に再開",
+   "summary": "南アフリカの国営港湾運営会社は7日、サイバー攻撃の影響で止まっていたコンテナターミナルの再開を始めた。運用システムへの接続は回復し、残る施設も段階的に再開する。現時点でデータ流出を示す証拠はないとしている。",
+   "source": "AP通信（ABCニュース）",
+   "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
   },
   {
    "cat": "economy",
@@ -150,8 +192,7 @@ window.NEWS = {
    "title": "高市首相、支援金の対象は「年収上限480万円程度を想定」　消費税減税めぐり",
    "summary": "食料品の消費税減税をめぐり、高市首相は、支援金の対象となる年収の上限を480万円程度と想定していると述べた。国会は今週会期末を迎え、与野党の動きが慌ただしくなっている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87991",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87991"
   },
   {
    "cat": "politics",
@@ -260,14 +301,6 @@ window.NEWS = {
    "url": "https://tenki.jp/forecaster/y_maki/2026/12/07/41568.html"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-07T17:55",
-   "title": "食料品の消費税減税法案、参院特別委で9日に4時間質疑　自民・立民が合意",
-   "summary": "参議院の自民党と立憲民主党の国会対策委員長が会談し、食料品の消費税減税の関連法案について、9日に特別委員会で4時間の質疑を行うことで合意した。国会の会期末は12日に迫っている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87774"
-  },
-  {
    "cat": "tech",
    "date": "2026-12-07T17:45",
    "title": "キッセイ薬品の子会社が利用するクラウドに不正アクセス　マイナンバーなど漏えい",
@@ -290,6 +323,14 @@ window.NEWS = {
    "summary": "日銀が17・18日の金融政策決定会合で、政策金利を1.25%から1.5%へ引き上げる公算が大きいとロイターが関係筋の話として伝えた。実施されれば今年3回目の利上げで、1995年以来の水準となる。",
    "source": "ロイター（ニューズウィーク日本版）",
    "url": "https://www.newsweekjapan.jp/articles/-/342446"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-07T16:53",
+   "title": "欧州4か国で密航組織を摘発、計12人を逮捕　ユーロポール発表",
+   "summary": "ユーロポールは、小型船による密航に関わったとされる組織の捜査で、オランダ、フランス、ドイツ、英国で計12人が逮捕されたと発表した。捜査は2024年に始まり、12か所を捜索した。密航船1回あたりの利益は10万〜30万ユーロと推定されている。",
+   "source": "DutchNews",
+   "url": "https://www.dutchnews.nl/2026/12/europol-cracks-down-on-human-trafficking-ring-arrest-in-nl/"
   },
   {
    "cat": "sports",
@@ -434,8 +475,7 @@ window.NEWS = {
    "title": "フーシ派のドローン、リヤドの高層ビルに命中　軽微な損傷、負傷者は確認されず",
    "summary": "サウジアラビアの首都リヤドで6日、イエメンの反政府勢力フーシ派のドローンが高層ビル「ファイサリア・タワー」に命中し、軽微な損傷が出た。サウジ主導の連合軍は、初期の評価で負傷者はいないとしている。フーシ派はサヌアへの攻撃の報復だと主張した。",
    "source": "アルジャジーラ",
-   "url": "https://aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-   "top": true
+   "url": "https://aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
   },
   {
    "cat": "conflict",
@@ -496,19 +536,27 @@ window.NEWS = {
   {
    "cat": "conflict",
    "date": "2026-12-07",
+   "title": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
+   "summary": "イランの革命防衛隊と軍は7日、ホルムズ海峡で石油タンカー計4隻が機雷に触れて炎上したと発表した。内訳は革命防衛隊の発表が3隻、軍の発表が1隻。いずれもイラン側の発表で、第三者機関による確認は伝えられていない。",
+   "source": "ブリュッセル・タイムズ",
+   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz",
+   "top": true
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-07",
+   "title": "AnthropicのCEO、世界的なAI開発停止は「実現の可能性低い」との見方",
+   "summary": "米AI企業AnthropicのアモデイCEOは6日、Xへの投稿で、世界的なAI開発の停止が実現する可能性は低いとの見方を示した。中国も含めて検証できる形の停止なら支持するとする一方、自社だけの停止は否定した。現実的な手段として、輸出規制などによる世界的な減速を挙げている。",
+   "source": "FOXニュース",
+   "url": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-07",
    "title": "サウジ南西部ファラサン島の発電所に攻撃　連合軍「フーシ派による」、負傷者なし",
    "summary": "サウジアラビア主導の連合軍は7日、南西部ファラサン島の発電所がフーシ派の攻撃を受けたと発表した。負傷者はいないとしている。被害の程度は明らかにされていない。",
    "source": "新華社",
    "url": "https://english.news.cn/20261207/0cb7c0d0a2184db886621405d71b47e9/c.html"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-07",
-   "title": "福岡市の駐輪場刺殺事件、49歳の男を強盗殺人容疑で再逮捕　「記憶にない」",
-   "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、福岡県警は49歳の男を強盗殺人の疑いで再逮捕した。男は「記憶にない」と話しているという。",
-   "source": "朝日新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/1f4d987d1595e54ecb17b297ad8d89330e353abd",
-   "top": true
   },
   {
    "cat": "ai",
@@ -527,14 +575,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87343",
    "top": true
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-06T18:38",
-   "title": "ウクライナ南東部ザポリージャ州で5人死亡、40人負傷　州都では子どもも負傷",
-   "summary": "ウクライナ当局によると、南東部ザポリージャ州では24時間のロシア軍の攻撃で5人が死亡、40人が負傷した。州都ザポリージャでは夜間の攻撃で子ども4人を含む24人がけがをした。",
-   "source": "ユーロニュース",
-   "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
   },
   {
    "cat": "crime",
@@ -577,22 +617,6 @@ window.NEWS = {
    "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-06",
-   "title": "神戸・須磨区の死亡ひき逃げ、40歳の会社役員の男を逮捕　「事故の認識ない」と否認",
-   "summary": "神戸市須磨区の交差点で53歳の男性が車にはねられて死亡したひき逃げ事件で、警察は40歳の会社役員の男を逮捕した。男は事故を起こした認識はないとして容疑を否認している。",
-   "source": "MBSニュース（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/b378f218f9e4f0b4420614df8209921330d24a9e"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-06",
-   "title": "日本選手権男子1万メートル、鈴木芽吹が連覇　大迫傑以来の快挙",
-   "summary": "陸上の日本選手権男子1万メートルで、日本記録保持者の鈴木芽吹が優勝し連覇を果たした。この種目の連覇は大迫傑以来となる。",
-   "source": "スポーツニッポン",
-   "url": "https://news.infoseek.co.jp/article/sponichin_20261206_0049/"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-05T15:00",
    "title": "ホンダ、新社長に四竈真人取締役　三部敏宏社長は会長に　2027年4月1日付",
@@ -619,14 +643,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "intl",
-   "date": "2026-12-05T09:10",
-   "title": "香港政府、音楽イベント主催者に日本のアーティスト招いたら会場貸さないと圧力か",
-   "summary": "香港最大の野外音楽イベント「Clockenflap」（12月4〜6日）を巡り、会場を所有する香港政府が主催者側に日本のアーティストを招いたら場所を貸さないと伝え、圧力をかけていたことが分かった。主催者は日本の歌手やバンドの招待を見送った。過去にはYOASOBI（23年）、櫻坂46（24年）、Vaundy（25年）が出演している。香港政府は「出演アーティストの国籍に関して、いかなる指示も出していない」とコメントした。",
-   "source": "日刊スポーツ（共同通信）",
-   "url": "https://www.nikkansports.com/general/news/202612050000448.html"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-05T07:00",
    "title": "エヌビディア、四半期報告書の提出を期限内にできず延期　CEO巡る調査で内部統制に不備",
@@ -636,27 +652,11 @@ window.NEWS = {
   },
   {
    "cat": "ai",
-   "date": "2026-12-04T12:00",
-   "title": "HTCの手のひらAIデバイス「VIVEE」発売　会話で性格が育つ“持ち歩けるAIパートナー”",
-   "summary": "HTCが、直径約6センチ・重さ114グラムのAIデバイス「VIVEE（バイビー）」を発売した。表情を映すOLED画面、マイク、スピーカー、振動モーターを備え、スマホアプリと連携して会話したり、なでる・振るといった動作に反応したりする。個体ごとに性格が異なり、会話を通じて好みを学習する。カメラは搭載せず、二言語の通訳機能も備える。",
-   "source": "テクノエッジ",
-   "url": "https://www.techno-edge.net/article/2026/12/04/5910.html"
-  },
-  {
-   "cat": "ai",
    "date": "2026-12-04T08:00",
    "title": "YouTube、完全AI生成の音楽をサブスク収益分配の対象外へ　声のなりすまし検出ツールも",
    "summary": "YouTubeは、人間の関与がない完全AI生成の楽曲について、サブスクリプション収益の分配を取りやめる方針を明らかにした。AIを補助的に使った作品は引き続き対象で、低品質なAI楽曲はおすすめ表示を減らす。アーティストの歌声を模倣したコンテンツを見つける「声の類似検出」ツールも導入する。適用開始日は示されていない。",
    "source": "YouTube公式ブログ",
    "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-04",
-   "title": "産総研に不正アクセス、役職員や外部関係者計1万6372人分の情報漏えいの可能性",
-   "summary": "産業技術総合研究所は、一部の情報システムへの不正アクセスを10月29日に確認し、個人情報が漏れた可能性があると発表した。対象は役職員など1万875人と外部の5497人で、二次被害は確認されていないという。",
-   "source": "産業技術総合研究所",
-   "url": "https://www.aist.go.jp/aist_j/news/announce/au20261204.html"
   },
   {
    "cat": "local",
