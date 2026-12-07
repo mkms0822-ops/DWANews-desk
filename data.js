@@ -1,27 +1,27 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-07T08:51:00+09:00",
+ "updated": "2026-12-07T11:52:41+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "59,944.73",
-   "change": "-1,665.17",
+   "value": "59,918.48",
+   "change": "-26.25",
    "up": false,
-   "note": "12/4 終値"
+   "note": "12/7 前引け"
   },
   {
    "name": "TOPIX",
-   "value": "3,916.37",
-   "change": "-69.08",
+   "value": "3,894.82",
+   "change": "-21.55",
    "up": false,
-   "note": "12/4 終値"
+   "note": "12/7 10:30"
   },
   {
    "name": "ドル/円",
-   "value": "160.67",
-   "change": "-0.05",
-   "up": false,
-   "note": "12/7 8時 東京"
+   "value": "160.77",
+   "change": "+0.05",
+   "up": true,
+   "note": "12/7 9:05 東京"
   },
   {
    "name": "NYダウ",
@@ -33,9 +33,24 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-07T07:46",
-   "text": "東京・江戸川区で住宅火災、一人暮らしの87歳男性が死亡",
-   "url": "https://news.ksb.co.jp/ann/article/17110590"
+   "date": "2026-12-07T10:20",
+   "text": "日経平均は続落、一時790円超高から下げに転じ6万円割れ",
+   "url": "https://finance.yahoo.co.jp/news/detail/598f91dcfca28ec03de3bf59963246127a176cdc"
+  },
+  {
+   "date": "2026-12-07T10:12",
+   "text": "米中央軍、F16墜落は別の米軍機が誤って目標として捕捉したためとみられると公表",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87496"
+  },
+  {
+   "date": "2026-12-07T09:54",
+   "text": "卓球の混合団体W杯、日本は決勝で中国に敗れ準優勝",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87401"
+  },
+  {
+   "date": "2026-12-07T09:35",
+   "text": "【大雨】九州北部は7日午後に再び雨量増加のおそれ　土砂災害や川の増水に警戒",
+   "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/07/41559.html"
   },
   {
    "date": "2026-12-07T07:21",
@@ -46,11 +61,6 @@ window.NEWS = {
    "date": "2026-12-07T06:49",
    "text": "【大雨】熊本市、北区と西区の避難指示を7日午前5時半に解除",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87460"
-  },
-  {
-   "date": "2026-12-07T06:02",
-   "text": "【大雨】前線は8日にかけ停滞、7日午後から再び雨強まる見込み　土砂災害に警戒",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
   },
   {
    "date": "2026-12-07T05:43",
@@ -73,11 +83,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87432"
   },
   {
-   "date": "2026-12-07T05:09",
-   "text": "福岡市西区の駐輪場刺殺事件、49歳容疑者を強盗殺人の疑いで再逮捕へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87419"
-  },
-  {
    "date": "2026-12-07T05:02",
    "text": "消費税減税法案、会期末まで5日　与野党の隔たり埋まらず",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87403"
@@ -88,22 +93,90 @@ window.NEWS = {
    "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak"
   },
   {
+   "date": "2026-12-07",
+   "text": "福岡市の駐輪場刺殺事件、49歳の男を強盗殺人容疑で再逮捕",
+   "url": "https://news.yahoo.co.jp/articles/1f4d987d1595e54ecb17b297ad8d89330e353abd"
+  },
+  {
    "date": "2026-12-06T23:29",
    "text": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見　新暗号へ移行前倒し",
    "url": "https://www.foxbusiness.com/fox-news-tech/openai-anthropic-accelerate-encryption-overhaul-2027-ai-models-uncover-security-flaws"
-  },
-  {
-   "date": "2026-12-06T21:36",
-   "text": "柔道GS東京、武岡毅が66キロ級優勝　阿部一二三はけがで棄権",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87343"
-  },
-  {
-   "date": "2026-12-06T18:38",
-   "text": "ウクライナ南東部ザポリージャ州で5人死亡、40人負傷　ロシア軍の攻撃",
-   "url": "https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine"
   }
  ],
  "articles": [
+  {
+   "cat": "local",
+   "date": "2026-12-07T10:59",
+   "title": "京都・千本釈迦堂で「大根だき」始まる　無病息災を願う師走の風物詩、8日も",
+   "summary": "京都市上京区の千本釈迦堂（大報恩寺）で7日、大釜で炊いた大根を参拝者に振る舞う「大根だき」が始まった。成道会に合わせて無病息災を願う師走の恒例行事で、8日も行われる。",
+   "source": "共同通信（琉球新報）",
+   "url": "https://ryukyushimpo.jp/kyodo/entry-5629808.html"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-07T10:20",
+   "title": "日経平均は続落、一時790円超高から下げに転じる　AI業界への不安根強く",
+   "summary": "7日午前の東京株式市場で、日経平均は半導体株への買いで一時790円を超えて上昇した後、戻り売りに押されて6万円を割り込んだ。米司法長官がエヌビディアなどに犯罪の証拠はないと述べたことが買い材料になったが、AI業界への不安は根強い。",
+   "source": "ウエルスアドバイザー（Yahoo!ファイナンス）",
+   "url": "https://finance.yahoo.co.jp/news/detail/598f91dcfca28ec03de3bf59963246127a176cdc"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-07T10:12",
+   "title": "ホルムズ海峡付近のF16墜落、別の米軍機が誤って目標として捕捉か　米中央軍",
+   "summary": "米中央軍は、4日にホルムズ海峡付近でF16戦闘機が墜落した原因について、別の米軍機が誤って攻撃目標として捕捉したためとみられると公表した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87496"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-07T09:57",
+   "title": "国枝慎吾さんと錦織圭さん、有明のイベントでプレー披露",
+   "summary": "国際テニス殿堂入りが決まった車いすテニスの国枝慎吾さんと、現役を引退した錦織圭さんが、東京・有明でのイベントに登場した。2人はプレーを披露し、観客を沸かせた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87352"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-07T09:54",
+   "title": "卓球の混合団体W杯、日本は準優勝　決勝で中国に敗れる",
+   "summary": "卓球の混合団体ワールドカップは決勝が行われ、日本は中国に敗れて準優勝となった。大会には20の国と地域が参加した。混合団体は2028年ロサンゼルス五輪の新種目でもある。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87401"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-07T09:35",
+   "title": "九州北部、7日午後に再び雨量増加のおそれ　土砂災害や川の増水に警戒",
+   "summary": "6日から7日にかけて九州に活発な雷雲がかかり、熊本県南小国町では7日午前8時までの24時間雨量が260ミリを超え、12月の記録を大幅に塗り替えた。午後は前線が再び北上し、九州北部などでさらに雨量が増える見込み。土砂災害や川の増水に警戒が必要だ。",
+   "source": "日本気象協会 tenki.jp",
+   "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/07/41559.html",
+   "top": true
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-07T09:29",
+   "title": "乳酸菌がつくる多糖、溶連菌への防御を高める働き　明治HDと昭和医科大が細胞試験で確認",
+   "summary": "明治ホールディングスと昭和医科大学は、乳酸菌OLL1073R-1株がつくる多糖に、溶連菌への防御効果を高める働きがあることを細胞試験で確認した。免疫を担うマクロファージとNK細胞が共存する条件で、菌の数が有意に減ったという。",
+   "source": "食品新聞",
+   "url": "https://shokuhin.net/161176/2026/12/07/kakou/kenshoku/"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-07T08:58",
+   "title": "仏大統領選の有力候補ルペン氏がイタリア訪問　メローニ首相との協力に意欲",
+   "summary": "来春のフランス大統領選で有力候補とされる極右政党・国民連合のルペン氏が6日、訪問先のイタリアで、メローニ首相との協力に意欲を示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87469"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-07T08:34",
+   "title": "CIA長官、ロシアは来春以降に外交的選択肢の検討を迫られるとの見通し",
+   "summary": "米CIA長官はウクライナ情勢をめぐり、2027年春以降、ロシアが外交的な選択肢の検討を迫られるとの見通しを示した。外交による解決の動きは現在、進展していない。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87466"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-07T07:46",
@@ -111,14 +184,6 @@ window.NEWS = {
    "summary": "6日午後5時すぎ、東京都江戸川区松島の2階建て住宅で火事があり、1階部分の約20平方メートルが焼けた。一人暮らしの87歳の男性が意識不明の状態で搬送され、その後死亡した。警視庁などが出火原因を調べている。",
    "source": "テレビ朝日系（KSB）",
    "url": "https://news.ksb.co.jp/ann/article/17110590"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-07T07:38",
-   "title": "7日の東京株、日経平均6万円台の攻防が焦点　米半導体株の急落が重荷に",
-   "summary": "前週末の米国株は主要3指数がそろって下落し、半導体株指数のSOXは6.40％安となった。一方、CMEの日経平均先物は6万105円と、4日の現物終値を約160円上回った。今週はFOMCや米消費者物価指数の発表を控える。",
-   "source": "日本インタビュ新聞",
-   "url": "https://www.media-ir.com/news/?p=190564"
   },
   {
    "cat": "politics",
@@ -145,15 +210,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87460"
   },
   {
-   "cat": "disaster",
-   "top": true,
-   "date": "2026-12-07T06:02",
-   "title": "前線は8日にかけて停滞、7日午後から再び雨強まる見込み　大雨の地域は土砂災害に警戒",
-   "summary": "6日に九州北部を中心に大雨をもたらした前線は、8日にかけて停滞する見込み。7日も広い範囲で大気の状態が不安定で、午後から再び雨が強まるとみられる。すでに大雨となった地域では土砂災害への警戒が必要だ。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-07T05:54",
    "title": "豪ユダヤ系住民狙った銃撃事件から1年　15人の犠牲者を追悼",
@@ -175,7 +231,8 @@ window.NEWS = {
    "title": "FRB、8日から金融政策会合　利上げ予想が大勢、来年の金利見通しに注目",
    "summary": "米連邦準備制度理事会（FRB）は8日から金融政策を決める会合を開く。市場ではインフレの再加速を抑えるため利上げを決めるとの見方が大勢で、参加者が示す来年の政策金利見通しに関心が集まっている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87168"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261206de87168",
+   "top": true
   },
   {
    "cat": "politics",
@@ -210,15 +267,6 @@ window.NEWS = {
    "summary": "ノーベル化学賞を受賞する東京理科大学栄誉教授の硤合憲三さんが、授賞式が開かれるストックホルムでノーベル博物館を訪れた。受賞者の恒例となっている、カフェのいすへのサインに臨んだ。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87413"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-07T05:09",
-   "title": "福岡市西区の駐輪場刺殺事件、49歳の容疑者を強盗殺人の疑いで再逮捕へ",
-   "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、現場から現金がなくなっていたことが捜査関係者への取材でわかった。警察は、別の暴行事件で逮捕した49歳の容疑者を7日に強盗殺人の疑いで再逮捕する方針。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87419",
-   "top": true
   },
   {
    "cat": "politics",
@@ -267,6 +315,15 @@ window.NEWS = {
    "summary": "季節外れの大雨で、熊本県南小国町の24時間雨量が271.5ミリに達するなど、九州を中心に60を超える地点で12月の観測史上1位を更新した。九州北部は7日も警報級の大雨となるおそれがあり、24時間の予想雨量は120ミリ。",
    "source": "FNN（tenki.jp）",
    "url": "https://tenki.jp/news/fnn/c16a2c5c-04c2-4030-b48d-39829d417df0.html"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-07",
+   "title": "福岡市の駐輪場刺殺事件、49歳の男を強盗殺人容疑で再逮捕　「記憶にない」",
+   "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡した事件で、福岡県警は49歳の男を強盗殺人の疑いで再逮捕した。男は「記憶にない」と話しているという。",
+   "source": "朝日新聞（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/1f4d987d1595e54ecb17b297ad8d89330e353abd",
+   "top": true
   },
   {
    "cat": "conflict",
@@ -423,30 +480,6 @@ window.NEWS = {
    "url": "https://www.tokyo-np.co.jp/article/533200"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-06",
-   "title": "ウクライナ各地にロシアの攻撃、12人死亡　幼児含む5人けが",
-   "summary": "ウクライナ各地がロシア軍の攻撃を受け、12人が死亡、幼児を含む5人がけがをしたと伝えられた。本格的な冬を前に、民間施設やインフラへの被害が続いている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261206de86918"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-05T21:32",
-   "title": "15歳・渡辺大睦、スノボW杯ビッグエア初優勝　村瀬心椛も2連勝",
-   "summary": "スノーボードのワールドカップ北京大会ビッグエア第2戦で、15歳の渡辺大睦が合計183.75点でワールドカップ初優勝を果たした。荻原大翔が2位、宮村結斗が3位で日本勢が表彰台を独占。女子は村瀬心椛が第1戦に続いて優勝した。",
-   "source": "産経新聞",
-   "url": "https://www.sankei.com/article/20261205-DGBNS2NCHFOWHOKZVQSSPEBAQ4/"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-05T20:11",
-   "title": "なでしこジャパン、ブラジルに4-3で競り勝つ　終盤に石川璃音が勝ち越しゴール",
-   "summary": "サッカー女子の国際親善試合が5日、岡山市のJFE晴れの国スタジアムで行われ、なでしこジャパンは来年の女子ワールドカップ開催国のブラジルに4-3で競り勝った。谷川萌々子選手が2得点、浜野まいか選手が1点を決め、追い付かれた後の終盤に石川璃音選手が勝ち越しゴールを決めた。",
-   "source": "日刊スポーツ（共同通信）",
-   "url": "https://www.nikkansports.com/soccer/japan/news/202612050001667.html"
-  },
-  {
    "cat": "politics",
    "date": "2026-12-05T18:51",
    "title": "高市首相、メーク費計上を釈明　「総裁選のみ、透明性確保のため」",
@@ -478,14 +511,6 @@ window.NEWS = {
    "source": "産経新聞（イザ！）",
    "url": "https://www.iza.ne.jp/article/20261205-YHDKCJKQHVK5NDBBCSZFG3HGDQ/?outputType=amp",
    "top": true
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-05T10:15",
-   "title": "ロシアがキーウを攻撃、2人死亡　公共放送本部に被害",
-   "summary": "ロシア軍は4日、ウクライナの首都キーウを弾道ミサイルや無人機で攻撃し、2人が死亡、10人以上が負傷した。公共放送ススピリネの市中心部の本部ビルも損傷した。中部ポルタワ州の攻撃でも2人が死亡した。",
-   "source": "産経新聞（共同通信）",
-   "url": "https://www.sankei.com/article/20261205-L2HYSTKU7ZNHNGHXAVMPJA27S4/"
   },
   {
    "cat": "local",
@@ -574,8 +599,7 @@ window.NEWS = {
    "title": "日経平均は1665円安、5万9944円で7日ぶり反落　6万円割れ、OpenAI報道で半導体株に売り",
    "summary": "4日の東京株式市場で日経平均は朝方に6万2000円台を回復したが、米紙がオープンAIの売上高が社内目標を下回っていると報じたことをきっかけにAI・半導体株が売られ、終値は5万9944円73銭となった。TOPIXは69.08ポイント安の3916.37。直近6営業日で4598円上昇していたため、利益確定売りも重なったとみられる。",
    "source": "日本インタビュ新聞",
-   "url": "https://www.media-ir.com/news/?p=190415",
-   "top": true
+   "url": "https://www.media-ir.com/news/?p=190415"
   },
   {
    "cat": "tech",
