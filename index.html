@@ -3379,5 +3379,25 @@ if(location.hash==="#notify")openNotify();
 if(location.hash==="#org")openM("org");
 }
 </script>
+<script>
+/* 10分ごとの自動再読み込み（入力中・ダイアログ表示中・非表示タブでは見送り、スクロール位置を保持） */
+(function(){
+  var MS=10*60*1000,due=Date.now()+MS,K="dwa_scroll";
+  try{var y=sessionStorage.getItem(K);if(y!==null){sessionStorage.removeItem(K);addEventListener("load",function(){setTimeout(function(){scrollTo(0,+y)},300)})}}catch(e){}
+  function busy(){
+    var a=document.activeElement;
+    if(a&&(a.tagName==="INPUT"||a.tagName==="TEXTAREA"||a.tagName==="SELECT"||a.isContentEditable)&&(a.value||a.isContentEditable))return true;
+    if(document.body.style.overflow==="hidden")return true;
+    var d=document.querySelectorAll("dialog[open],[role='dialog'],[aria-modal='true']");
+    for(var i=0;i<d.length;i++){if(d[i].getClientRects().length)return true}
+    return false;
+  }
+  setInterval(function(){
+    if(Date.now()<due||document.hidden||busy())return;
+    try{sessionStorage.setItem(K,String(scrollY))}catch(e){}
+    location.reload();
+  },15000);
+})();
+</script>
 </body>
 </html>
