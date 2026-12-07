@@ -1,0 +1,19 @@
+/* 寒気・大気の状態の監視（assets/instab.js） */
+.wx-warn-status.is-chip{margin-top:0}
+.is-chip.is-lv2{background:#b91c1c;border-color:#7f1d1d;color:#fff}
+.is-chip.is-lv1{background:#ea580c;border-color:#9a3412;color:#fff}
+.is-chip.is-cold{background:#dbeafe;border-color:#2563eb;color:#1e3a8a}
+.is-chip.is-none{background:#f3f4f6;border-color:#d1d5db;color:#4b5563;font-weight:600}
+.is-panel{border:2px solid var(--line,#ddd);border-radius:12px;padding:14px 16px;margin:12px 0 16px;background:var(--bg,#fff)}
+.is-panel h3{margin:0 0 8px;font-size:19px}.is-panel h3 small{font-size:12px;font-weight:600;color:var(--mut,#666);margin-left:6px}
+.is-sum{margin:0 0 10px;padding:8px 12px;border-radius:8px;font-weight:700}
+.is-sum.is-lv2{background:#fee2e2;color:#7f1d1d}.is-sum.is-lv1{background:#ffedd5;color:#7c2d12}.is-sum.is-cold{background:#dbeafe;color:#1e3a8a}.is-sum.is-none{background:#f3f4f6;color:#374151}
+.is-scroll{overflow-x:auto}
+.is-tbl{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;min-width:620px}
+.is-tbl th,.is-tbl td{border-bottom:1px solid var(--line,#e5e7eb);padding:6px 8px;text-align:right;white-space:nowrap}
+.is-tbl th:first-child,.is-tbl td:last-child{text-align:left}.is-tbl thead th{font-size:12.5px;color:var(--mut,#555);vertical-align:bottom}
+.is-tbl td.is-c{color:#1d4ed8;font-weight:700}.is-tbl td.is-u{color:#c2410c;font-weight:700}.is-tbl small{font-weight:400}
+.is-tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;background:#f3f4f6;color:#555;margin:1px 0}
+.is-t2{background:#b91c1c;color:#fff}.is-t1{background:#ea580c;color:#fff}.is-tc{background:#2563eb;color:#fff}.is-tw{background:#fde68a;color:#78350f}.is-tp{background:#fff7ed;color:#9a3412;border:1px solid #fdba74}
+.is-note{font-size:12.5px;color:var(--mut,#666);margin:8px 0 0;line-height:1.6}
+@media(prefers-color-scheme:dark){.is-sum.is-lv2{background:#450a0a;color:#fecaca}.is-sum.is-lv1{background:#431407;color:#fed7aa}.is-sum.is-cold{background:#172554;color:#bfdbfe}.is-sum.is-none{background:#1f2937;color:#d1d5db}.is-tag{background:#374151;color:#e5e7eb}}
