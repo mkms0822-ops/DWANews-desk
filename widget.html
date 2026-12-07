@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DWA速報ウィジェット｜DWAニュースデスク</title>
+<meta name="description" content="DWAニュースデスクの速報・気象警報・登録地点の天気をひと目で見られる、ホーム画面ウィジェット用の小さなページ">
+<meta name="theme-color" content="#0f2245">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DWA速報">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1216);--fg:light-dark(#111,#eceff3);--mut:light-dark(#555,#a7afba);--line:light-dark(#e3e6ea,#2a3038);--card:light-dark(#f6f7f9,#171b21);--brand:#0f2245;--red:#c81e1e}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{padding:max(8px,env(safe-area-inset-top)) 10px max(10px,env(safe-area-inset-bottom))}
+a{color:inherit}
+header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+header h1{font-size:19px;margin:0;flex:1;letter-spacing:.02em}
+header h1 a{text-decoration:none}
+header h1 span{display:inline-block;background:var(--red);color:#fff;border-radius:6px;padding:1px 7px;font-size:14px;margin-right:6px;vertical-align:2px}
+#at{font-size:13px;color:var(--mut);white-space:nowrap}
+#rf{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;font:inherit;font-size:14px;padding:6px 10px;min-height:36px}
+section{margin:0 0 10px}
+h2{font-size:15px;margin:0 0 6px;color:var(--mut);font-weight:700}
+.wn{border-radius:12px;padding:10px 12px;font-weight:800;font-size:18px;line-height:1.45;border:2px solid}
+.wn small{display:block;font-weight:600;font-size:14px;margin-top:2px}
+.wn+.wn{margin-top:6px}
+.lv5{background:#7f1d1d;border-color:#450a0a;color:#fff}.lv4{background:#6d28d9;border-color:#4c1d95;color:#fff}.lv3{background:#dc2626;border-color:#991b1b;color:#fff}
+.lv2{background:light-dark(#fef3c7,#3a2a05);border-color:#d97706;color:light-dark(#451a03,#fde68a)}.lv0{background:var(--card);border-color:var(--line);color:var(--mut);font-weight:700;font-size:16px}
+ol{list-style:none;margin:0;padding:0}
+ol li{border-bottom:1px solid var(--line)}
+ol li a{display:block;padding:9px 2px;text-decoration:none;font-size:18px;font-weight:700;line-height:1.45}
+ol li time{display:block;font-size:13px;color:var(--mut);font-weight:600}
+ol li.q a{color:light-dark(#b91c1c,#fca5a5)}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 11px}
+.pc b{display:block;font-size:16px}
+.pc .ic{font-size:28px;line-height:1.1;float:right}
+.pc .w{font-size:14px;color:var(--mut);margin:3px 0}
+.pc .t{font-size:17px;font-weight:800}.pc .t .mx{color:light-dark(#c2410c,#fdba74)}.pc .t .mn{color:light-dark(#1d4ed8,#93c5fd)}
+.pc .p{font-size:14px}
+.emp{color:var(--mut);font-size:15px;margin:4px 0}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:8px;font-size:15px;line-height:1.7}
+summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center}
+details ol{list-style:decimal;padding-left:1.4em}details ol li{border:0}
+#cp{border:0;background:var(--brand);color:#fff;border-radius:8px;font:inherit;font-weight:700;padding:8px 14px;min-height:40px}
+#url{width:100%;font:inherit;font-size:13px;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);margin:6px 0}
+.ft{font-size:12px;color:var(--mut);margin-top:10px}
+body.compact details,body.compact .ft{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="./" target="_top"><span>速報</span>DWAニュース</a></h1>
+  <span id="at">—</span>
+  <button type="button" id="rf" aria-label="今すぐ更新">更新</button>
+</header>
+
+<section aria-labelledby="h-wn"><h2 id="h-wn">気象警報・注意報</h2><div id="wn"><p class="emp">読み込んでいます…</p></div></section>
+<section aria-labelledby="h-br"><h2 id="h-br">速報</h2><ol id="br"><li><p class="emp">読み込んでいます…</p></li></ol></section>
+<section aria-labelledby="h-pl"><h2 id="h-pl">登録地点の天気</h2><div id="pl" class="pl"></div></section>
+
+<details id="how">
+  <summary>このページをホーム画面に置く（ウィジェットにする）方法</summary>
+  <p><b>登録地点について</b>：サイトの「天気予報 → 登録地点」で登録した地点（最大3か所）が表示されます。ウィジェット用のアプリやホーム画面のアイコンは、ふだんのブラウザと保存場所が分かれていることがあるため、下の「ウィジェット用URL」を使うと登録地点が確実に表示されます。</p>
+  <input id="url" readonly aria-label="ウィジェット用URL">
+  <button type="button" id="cp">ウィジェット用URLをコピー</button>
+  <p><b>Android</b></p>
+  <ol>
+    <li>Google Play で「Webページをウィジェットとして表示する」アプリ（「Web widget」などで検索）を入れます。</li>
+    <li>ホーム画面を長押し →「ウィジェット」→ そのアプリのウィジェットを置きます。</li>
+    <li>表示するURLに、上でコピーした「ウィジェット用URL」を貼り付けます。更新間隔は5〜15分がおすすめです。</li>
+  </ol>
+  <p><b>iPhone</b></p>
+  <ol>
+    <li>Safari でこのページ（ウィジェット用URL）を開きます。</li>
+    <li>共有ボタン →「ホーム画面に追加」を選びます。</li>
+    <li>ホーム画面の「DWA速報」アイコンをタップすると、速報・警報・登録地点の天気がすぐに表示されます。開いている間は5分ごとに自動で更新します。</li>
+  </ol>
+</details>
+<p class="ft">警報・注意報は気象庁、天気は気象庁の天気予報、地震はP2P地震情報（気象庁発表の地震情報）をもとに表示しています。開いている間は5分ごとに自動更新します。</p>
+
+<script src="config.js"></script>
+<script>
+(function(){
+"use strict";
+var C=window.DWA_CONFIG||window.CONFIG||{};
+var REFRESH=5*60*1000;
+var PREF=[,"北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];
+var WARN_INFO = {
+    /* 特別警報（赤で強調） */
+    "32": { name: "暴風雪特別警報", level: "special" },
+    "33": { name: "大雨特別警報", level: "special" },
+    "35": { name: "暴風特別警報", level: "special" },
+    "36": { name: "大雪特別警報", level: "special" },
+    "37": { name: "波浪特別警報", level: "special" },
+    "38": { name: "高潮特別警報", level: "special" },
+    "39": { name: "土砂災害特別警報", level: "special" },
+    /* 危険警報（レベル4） */
+    "43": { name: "大雨危険警報", level: "danger" },
+    "48": { name: "高潮危険警報", level: "danger" },
+    "49": { name: "土砂災害危険警報", level: "danger" },
+    /* 警報（レベル3） */
+    "02": { name: "暴風雪警報", level: "warning" },
+    "03": { name: "大雨警報", level: "warning" },
+    "04": { name: "洪水警報", level: "warning" },
+    "05": { name: "暴風警報", level: "warning" },
+    "06": { name: "大雪警報", level: "warning" },
+    "07": { name: "波浪警報", level: "warning" },
+    "08": { name: "高潮警報", level: "warning" },
+    "09": { name: "土砂災害警報", level: "warning" },
+    /* 注意報（レベル2） */
+    "10": { name: "大雨注意報", level: "advisory" },
+    "12": { name: "大雪注意報", level: "advisory" },
+    "13": { name: "風雪注意報", level: "advisory" },
+    "14": { name: "雷注意報", level: "advisory" },
+    "15": { name: "強風注意報", level: "advisory" },
+    "16": { name: "波浪注意報", level: "advisory" },
+    "17": { name: "融雪注意報", level: "advisory" },
+    "18": { name: "洪水注意報", level: "advisory" },
+    "19": { name: "高潮注意報", level: "advisory" },
+    "20": { name: "濃霧注意報", level: "advisory" },
+    "21": { name: "乾燥注意報", level: "advisory" },
+    "22": { name: "なだれ注意報", level: "advisory" },
+    "23": { name: "低温注意報", level: "advisory" },
+    "24": { name: "霜注意報", level: "advisory" },
+    "25": { name: "着氷注意報", level: "advisory" },
+    "26": { name: "着雪注意報", level: "advisory" },
+    "27": { name: "その他の注意報", level: "advisory" },
+    "29": { name: "土砂災害注意報", level: "advisory" }
+  };
+var LV={special:5,danger:4,warning:3,advisory:2};
+var LVNAME={5:"特別警報",4:"危険警報",3:"警報",2:"注意報"};
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function hm(iso){var m=String(iso||"").match(/(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/);return m?(+m[2])+"/"+(+m[3])+" "+m[4]+":"+m[5]:""}
+function getJSON(u){return fetch(u,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+if(/[?&]compact=1/.test(location.search))document.body.classList.add("compact");
+
+/* ---- 登録地点：URLの p= を優先、なければこの端末の登録地点 ---- */
+function places(){
+  var m=location.search.match(/[?&]p=([^&]*)/);
+  if(m){return decodeURIComponent(m[1]).split("|").map(function(s){var a=s.split("~");return{code:a[0],wx:a[1],name:a[2]||a[1]}}).filter(function(p){return/^\d{6}$/.test(p.code)}).slice(0,3)}
+  try{var a=JSON.parse(localStorage.getItem("dwa-weather-places")||"[]");return(Array.isArray(a)?a:[]).map(function(p){return{code:p.code||p.office,wx:p.wx,name:p.name}})}catch(e){return[]}
+}
+function widgetURL(){
+  var ps=places(),u=location.origin+location.pathname;
+  if(!ps.length)return u;
+  return u+"?p="+encodeURIComponent(ps.map(function(p){return[p.code,p.wx,p.name].join("~")}).join("|"));
+}
+
+/* ---- 気象警報・注意報（気象庁 r8/map.json） ---- */
+function loadWarn(){
+  return getJSON("https://www.jma.go.jp/bosai/warning/data/r8/map.json").then(function(json){
+    var latest={};
+    json.forEach(function(el){var rd=el.reportDatetime||"";(((el.warning||{}).class10Items)||[]).forEach(function(it){(it.kinds||[]).forEach(function(k){if(!k.code)return;var key=it.areaCode+"|"+k.code,p=latest[key];if(!p||rd>=p.rd)latest[key]={rd:rd,st:k.status,area:it.areaCode,code:k.code}})})});
+    var by={2:{},3:{},4:{},5:{}};
+    Object.keys(latest).forEach(function(k){var e=latest[k];if(e.st!=="発表"&&e.st!=="継続")return;var info=WARN_INFO[e.code];if(!info)return;var lv=LV[info.level],pn=PREF[+e.area.slice(0,2)];if(!pn)return;
+      var o=by[lv][pn]||(by[lv][pn]={});o[info.name]=1});
+    return by;
+  });
+}
+function renderWarn(by){
+  var box=$("wn");
+  if(!by){box.innerHTML='<div class="wn lv0">気象警報・注意報を確認できませんでした</div>';return}
+  var html="",shown={};
+  [5,4,3].forEach(function(lv){
+    var ps=Object.keys(by[lv]).filter(function(p){return!shown[p]});
+    if(!ps.length)return;
+    ps.forEach(function(p){shown[p]=1});
+    var lines=ps.slice(0,6).map(function(p){return esc(p)+"："+esc(Object.keys(by[lv][p]).join("・"))});
+    html+='<div class="wn lv'+lv+'">'+(lv===5?"⚠ ":"")+LVNAME[lv]+"（"+ps.length+"地域）<small>"+lines.join("<br>")+(ps.length>6?"<br>ほか"+(ps.length-6)+"地域":"")+"</small></div>";
+  });
+  var adv=Object.keys(by[2]).filter(function(p){return!shown[p]});
+  if(html)html+=adv.length?'<div class="wn lv0">注意報のみ：'+adv.length+"地域</div>":"";
+  else html=adv.length?'<div class="wn lv2">気象注意報あり（'+adv.length+"地域）<small>"+esc(adv.slice(0,8).join("・"))+(adv.length>8?"ほか":"")+"</small></div>":'<div class="wn lv0">現在、気象警報・注意報は出ていません</div>';
+  box.innerHTML=html;
+}
+
+/* ---- 速報：管理画面からの速報＋地震＋サイトの速報テロップ ---- */
+function loadDataJs(){
+  return fetch("data.js?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var w={};try{new Function("window",t)(w)}catch(e){}return(w.NEWS&&w.NEWS.breaking)||[]}).catch(function(){return[]});
+}
+function loadLive(){
+  if(!C.API_URL||!/^https:\/\/script\.google\.com\//.test(C.API_URL))return Promise.resolve([]);
+  return getJSON(C.API_URL+"?action=breaking").then(function(j){return(j&&j.items)||[]}).catch(function(){return[]});
+}
+var SC={10:"1",20:"2",30:"3",40:"4",45:"5弱",50:"5強",55:"6弱",60:"6強",70:"7"};
+function loadQuake(){
+  return getJSON("https://api.p2pquake.net/v2/history?codes=551&limit=10").then(function(a){
+    var since=Date.now()-24*3600e3;
+    return a.filter(function(q){var e=q.earthquake||{};return e.maxScale>=30&&new Date(String(e.time).replace(/\//g,"-").replace(" ","T")+"+09:00").getTime()>=since}).slice(0,2).map(function(q){
+      var e=q.earthquake,h=e.hypocenter||{};
+      return{date:String(e.time).replace(/\//g,"-").replace(" ","T"),text:"【地震】最大震度"+(SC[e.maxScale]||"?")+"　"+(h.name||"震源調査中")+(h.magnitude>0?"（M"+h.magnitude+"）":""),url:"https://www.jma.go.jp/bosai/map.html#contents=earthquake_map",q:true};
+    });
+  }).catch(function(){return[]});
+}
+function renderBreaking(lists){
+  var seen={},all=[];
+  lists.forEach(function(l){l.forEach(function(b){var k=b.text;if(!k||seen[k])return;seen[k]=1;all.push(b)})});
+  all.sort(function(a,b){return String(b.date).localeCompare(String(a.date))});
+  var box=$("br");
+  if(!all.length){box.innerHTML='<li><p class="emp">速報はありません</p></li>';return}
+  box.innerHTML=all.slice(0,6).map(function(b){return'<li'+(b.q?' class="q"':"")+'><a href="'+esc(b.url||"./")+'" target="_blank" rel="noopener"><time>'+esc(hm(b.date))+"</time>"+esc(b.text)+"</a></li>"}).join("");
+}
+
+/* ---- 登録地点の天気（気象庁の天気予報） ---- */
+function icon(code){var t=String(code||"").charAt(0);return t==="1"?"☀":t==="3"?"☂":t==="4"?"❄":"☁"}
+function pick(areas,name){if(!areas||!areas.length)return null;for(var i=0;i<areas.length;i++)if(areas[i].area&&areas[i].area.name===name)return areas[i];return areas[0]}
+function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function placeWx(p){
+  return getJSON("https://www.jma.go.jp/bosai/forecast/data/forecast/"+p.code+".json").then(function(j){
+    var ts=(j[0]||{}).timeSeries||[],wk=(j[1]||{}).timeSeries||[],td=today();
+    var wa=pick(ts[0]&&ts[0].areas,p.wx),defs=(ts[0]&&ts[0].timeDefines)||[],i=0;
+    for(var k=0;k<defs.length;k++)if(String(defs[k]).slice(0,10)===td){i=k;break}
+    var d=String(defs[i]||"").slice(0,10);
+    var pa=pick(ts[1]&&ts[1].areas,p.wx),pop=null;
+    ((ts[1]&&ts[1].timeDefines)||[]).forEach(function(t,x){if(String(t).slice(0,10)===d){var v=parseInt(pa&&pa.pops&&pa.pops[x],10);if(!isNaN(v))pop=pop==null?v:Math.max(pop,v)}});
+    var ta=(ts[2]&&ts[2].areas||[])[0],tv=[];
+    ((ts[2]&&ts[2].timeDefines)||[]).forEach(function(t,x){if(String(t).slice(0,10)===d){var v=parseInt(ta&&ta.temps&&ta.temps[x],10);if(!isNaN(v))tv.push(v)}});
+    var mn=tv.length>=2?Math.min.apply(null,tv):null,mx=tv.length?Math.max.apply(null,tv):null;
+    if(wk[1]&&wk[1].areas&&wk[1].areas[0]){var wt=wk[1].areas[0],wd=wk[1].timeDefines||[];wd.forEach(function(t,x){if(String(t).slice(0,10)===d){var a=parseInt(wt.tempsMin[x],10),b=parseInt(wt.tempsMax[x],10);if(mn==null&&!isNaN(a))mn=a;if(mx==null&&!isNaN(b))mx=b}})}
+    if(mn!=null&&mn===mx)mn=null;
+    var w=wa?String((wa.weathers||[])[i]||"").replace(/　/g," "):"",code=wa?(wa.weatherCodes||[])[i]:"";
+    return{name:p.name,label:d===td?"今日":"明日",w:w,ic:/雷/.test(w)?"⛈":icon(code),mn:mn,mx:mx,pop:pop};
+  }).catch(function(){return{name:p.name,err:1}});
+}
+function renderPlaces(rs){
+  var box=$("pl");
+  if(!rs.length){box.innerHTML='<p class="emp">登録地点がありません。<a href="./#weather" target="_top">天気予報 → 登録地点</a>で地点を登録すると、ここに表示されます。</p>';return}
+  box.innerHTML=rs.map(function(r){
+    if(r.err)return'<div class="pc"><b>'+esc(r.name)+'</b><p class="w">予報を取得できませんでした</p></div>';
+    return'<div class="pc"><span class="ic" aria-hidden="true">'+r.ic+"</span><b>"+esc(r.name)+'</b><p class="w">'+esc(r.label)+"："+esc(r.w)+'</p><p class="t">'+(r.mx!=null?'<span class="mx">最高 '+r.mx+"℃</span>":"")+(r.mx!=null&&r.mn!=null?" / ":"")+(r.mn!=null?'<span class="mn">最低 '+r.mn+"℃</span>":"")+(r.mx==null&&r.mn==null?"—":"")+'</p><p class="p">降水確率 '+(r.pop!=null?r.pop+"%":"—")+"</p></div>";
+  }).join("");
+}
+
+function run(){
+  $("at").textContent="更新中…";
+  var ps=places();
+  return Promise.all([
+    loadWarn().then(renderWarn).catch(function(){renderWarn(null)}),
+    Promise.all([loadLive(),loadQuake(),loadDataJs()]).then(renderBreaking),
+    Promise.all(ps.map(placeWx)).then(renderPlaces)
+  ]).then(function(){var d=new Date();$("at").textContent=d.getHours()+":"+String(d.getMinutes()).padStart(2,"0")+" 更新"});
+}
+$("rf").addEventListener("click",run);
+$("url").value=widgetURL();
+$("cp").addEventListener("click",function(){var u=$("url");u.select();(navigator.clipboard?navigator.clipboard.writeText(u.value):Promise.reject()).catch(function(){try{document.execCommand("copy")}catch(e){}}).then(function(){$("cp").textContent="コピーしました"})});
+run();
+setInterval(function(){if(!document.hidden)run()},REFRESH);
+document.addEventListener("visibilitychange",function(){if(!document.hidden)run()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+})();
+</script>
+</body>
+</html>
