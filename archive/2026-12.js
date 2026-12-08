@@ -1,6 +1,24 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "economy",
+  "date": "2026-12-09T02:10",
+  "title": "NY株、FRBの決定を前に小幅安で推移　テスラ株の下落続く",
+  "summary": "8日のニューヨーク株式市場は、9日に控えるFRBの政策決定を前に方向感の乏しい値動きです。ダウ平均は現地午前11時半すぎの時点で5万353ドルと、前日より0.13％安くなりました。テスラ株は前日に続いて下落しています。",
+  "source": "モトリーフール（米）",
+  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+  "archived": "2026-12-09"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-08T19:00",
+  "title": "公明党、防衛費の安定財源確保を政府に提言　安保3文書の改定めぐり",
+  "summary": "公明党は8日、安全保障関連の3文書の改定に向けて政府に提言しました。防衛費について、安定した財源を確保したうえで、必要な経費を精査して積み上げるよう求めています。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88575",
+  "archived": "2026-12-09"
+ },
+ {
   "cat": "tech",
   "date": "2026-12-08T15:32",
   "title": "ID管理基盤「Josys」、不正アクセスで停止のサービスを一部再開",
@@ -71,6 +89,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88264",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-08T12:10",
+  "title": "高知市で夏日、各地で20度超　12月に10月並みの暖かさ",
+  "summary": "8日は高気圧に覆われて太平洋側を中心に晴れ、高知市で夏日となった。ほかの各地でも気温が20度を超え、10月並みの季節外れの暖かさとなっている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88142",
+  "archived": "2026-12-09"
  },
  {
   "cat": "economy",
@@ -170,6 +197,15 @@
   "source": "Yahoo Finance",
   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-08T04:57",
+  "title": "食料品の消費税減税法案、国民・公明の賛同にメド立たず　無所属議員にも働きかけ",
+  "summary": "食料品の消費税減税の関連法案をめぐり、自民党が国民民主党と公明党に協力を求めているが、両党は法案の修正などが必要だとしており、賛同を得られるメドは立っていない。与党側は無所属の議員などにも働きかけている。法案は9日に参議院の特別委員会で質疑が行われる予定。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
+  "archived": "2026-12-09"
  },
  {
   "cat": "crime",
@@ -485,6 +521,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87554",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "ai",
+  "date": "2026-12-07T13:54",
+  "title": "AIによる暗号の弱点探し、Googleなど3社が研究を停止と報道　NSAの要請で",
+  "summary": "Google、OpenAI、Anthropicの3社が、米国家安全保障局（NSA）の求めに応じ、AIで暗号の弱点を探す研究を止めたと報じられた。ロイター通信の報道として伝えたもので、NSAは研究者に機密取扱資格を義務づけるなどの規制も検討しているとされる。",
+  "source": "CoinDesk",
+  "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+  "archived": "2026-12-09"
  },
  {
   "cat": "disaster",

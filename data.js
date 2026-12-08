@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-09T02:52:01+09:00",
+ "updated": "2026-12-09T05:52:07+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,15 +33,19 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-08T05:00",
-   "text": "【速報】陸自3等陸尉が「私的訓練」後に死亡、鞭や竹刀で集団暴行の疑い　長野県警が捜査",
-   "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2",
-   "pin": true
+   "date": "2026-12-09T05:23",
+   "text": "NY株、上昇に転じる　ダウ平均は日本時間5時台に317ドル高",
+   "url": "https://fx.minkabu.jp/news/386584"
   },
   {
-   "date": "2026-12-09T02:10",
-   "text": "NY株、FRBの決定を前に小幅安　ダウ平均は5万353ドルで推移",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+   "date": "2026-12-09T04:54",
+   "text": "東京と地方の税収格差是正へ　法人事業税の再分配割合引き上げで調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88694"
+  },
+  {
+   "date": "2026-12-09T04:49",
+   "text": "モスクワの裁判所、北海道新聞記者の拘束への不服申し立てを却下",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725"
   },
   {
    "date": "2026-12-09T00:45",
@@ -97,21 +101,33 @@ window.NEWS = {
    "date": "2026-12-08T14:22",
    "text": "サウジ主導の連合軍、リヤド狙ったフーシ派の弾道ミサイルを迎撃と発表",
    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-  },
-  {
-   "date": "2026-12-08T14:01",
-   "text": "カタールのLNG船、ホルムズ海峡で飛翔体を受け出火　乗組員は無事",
-   "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43"
   }
  ],
  "articles": [
   {
    "cat": "economy",
-   "date": "2026-12-09T02:10",
-   "title": "NY株、FRBの決定を前に小幅安で推移　テスラ株の下落続く",
-   "summary": "8日のニューヨーク株式市場は、9日に控えるFRBの政策決定を前に方向感の乏しい値動きです。ダウ平均は現地午前11時半すぎの時点で5万353ドルと、前日より0.13％安くなりました。テスラ株は前日に続いて下落しています。",
-   "source": "モトリーフール（米）",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+   "date": "2026-12-09T05:23",
+   "title": "NY株、ダウ平均が上昇に転じる　日本時間5時台は317ドル高",
+   "summary": "8日のニューヨーク株式市場で、ダウ平均は日本時間9日午前5時台に前日より317ドル高い水準で推移しました。同じ時間帯のシカゴの日経平均先物は5万9830円でした。",
+   "source": "みんかぶ",
+   "url": "https://fx.minkabu.jp/news/386584"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T04:54",
+   "title": "東京と地方の税収格差、法人事業税の再分配割合を引き上げへ調整",
+   "summary": "来年度の税制改正で焦点となっている東京と他地域の税収格差について、政府は法人事業税のうち地方に再分配する割合を引き上げる方向で調整しています。現在の割合はおよそ3割です。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88694"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T04:49",
+   "title": "北海道新聞記者の拘束、弁護士の不服申し立てをモスクワの裁判所が却下",
+   "summary": "ロシアの治安機関に拘束されている北海道新聞の記者をめぐり、弁護士が拘束と勾留を不服として申し立てていましたが、モスクワの裁判所はこれを退けました。NHKが9日早朝に伝えました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725",
+   "top": true
   },
   {
    "cat": "conflict",
@@ -193,8 +209,7 @@ window.NEWS = {
    "title": "ドイツ東部の州で「ドイツのための選択肢」から州首相　極右とされる政党で戦後初",
    "summary": "ドイツ東部ザクセン・アンハルト州の議会で8日、州首相を決める投票があり、「ドイツのための選択肢（AfD）」のジークムント議員が賛成多数で選ばれた。AfDは一部の州で極右団体に認定されている。「極右」とされる政党からの州首相選出は第2次世界大戦後初めて。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673"
   },
   {
    "cat": "politics",
@@ -251,14 +266,6 @@ window.NEWS = {
    "summary": "経団連はEPA（経済連携協定）に関する提言をまとめました。EUがEVの公共調達などで域内の製品を優遇する措置の導入を目指していることについて、日本の幅広い産業への影響を懸念しています。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88572"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T19:00",
-   "title": "公明党、防衛費の安定財源確保を政府に提言　安保3文書の改定めぐり",
-   "summary": "公明党は8日、安全保障関連の3文書の改定に向けて政府に提言しました。防衛費について、安定した財源を確保したうえで、必要な経費を精査して積み上げるよう求めています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88575"
   },
   {
    "cat": "sports",
@@ -323,6 +330,14 @@ window.NEWS = {
    "summary": "国連人道問題調整事務所（OCHA）は、ガザ地区で雨が降り始めてから550件を超える洪水対応にあたったと発表しました。スーダンの西コルドファン州では2件のドローン攻撃があり、民間人数十人が死傷したと現地の情報源が伝えています。",
    "source": "国連ニュース（ヨーロピアン・スティング）",
    "url": "https://europeansting.com/2026/12/08/world-news-in-brief-heavy-rains-in-gaza-hunger-worsens-in-yemen-drone-attacks-in-sudan/"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-08T16:40",
+   "title": "9日は季節外れの高温が収まる　北海道は雪と路面凍結に注意",
+   "summary": "9日は本州の南に前線が停滞し、全国的に曇りや雨のすっきりしない天気となる見込みです。東日本と西日本の気温は8日よりかなり低くなり、九州から関東の最高気温は15度くらいの予想です。北海道は日本海側とオホーツク海側を中心に雪が降りやすく、路面の凍結に注意が必要です。",
+   "source": "ウェザーニュース",
+   "url": "https://weathernews.jp/news/202612/080131/"
   },
   {
    "cat": "economy",
@@ -399,6 +414,14 @@ window.NEWS = {
    "top": true
   },
   {
+   "cat": "ai",
+   "date": "2026-12-08T12:27",
+   "title": "Anthropicの数学者「AIでABC予想などを証明」と主張　証明本体は未公開",
+   "summary": "米Anthropicの数学者レベント・アルポゲ氏が、AI「Claude」を多用してABC予想など数論の難問の証明を得たとXで主張しました。公開されたのは命題を記したファイルだけで、証明の中身は含まれていません。第三者による検証もまだ行われていません。",
+   "source": "AI Weekly（米）",
+   "url": "https://aiweekly.co/alerts/anthropics-alpge-claims-claude-aided-abc-vojta-proofs"
+  },
+  {
    "cat": "politics",
    "date": "2026-12-08T12:21",
    "title": "立憲民主党、「民主改革の会」に再結集へ向けた協議を呼びかけへ",
@@ -421,14 +444,6 @@ window.NEWS = {
    "summary": "YouTubeは、すべてAIで生成された楽曲を音楽サブスクリプションの収益分配から順次外すと発表しました。対象の曲の配信は続けます。参加アーティストの歌声をAIでまねたコンテンツを検出するツールも順次提供します。",
    "source": "財経新聞",
    "url": "https://www.zaikei.co.jp/article/20261208/881122.html"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-08T12:10",
-   "title": "高知市で夏日、各地で20度超　12月に10月並みの暖かさ",
-   "summary": "8日は高気圧に覆われて太平洋側を中心に晴れ、高知市で夏日となった。ほかの各地でも気温が20度を超え、10月並みの季節外れの暖かさとなっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88142"
   },
   {
    "cat": "disaster",
@@ -527,14 +542,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-08T04:57",
-   "title": "食料品の消費税減税法案、国民・公明の賛同にメド立たず　無所属議員にも働きかけ",
-   "summary": "食料品の消費税減税の関連法案をめぐり、自民党が国民民主党と公明党に協力を求めているが、両党は法案の修正などが必要だとしており、賛同を得られるメドは立っていない。与党側は無所属の議員などにも働きかけている。法案は9日に参議院の特別委員会で質疑が行われる予定。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-08T01:23",
    "title": "イラン原子力トップ「最高指導者は核協議を認めず」　米ドローン撃墜も主張",
@@ -589,14 +596,6 @@ window.NEWS = {
    "summary": "7月の地震で震度7を観測した熊本県宇城市で、移動式コンテナハウスの設置作業が始まった。愛知・名古屋アジア大会などで使われたもので、仮設住宅として活用する。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87665"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-07T13:54",
-   "title": "AIによる暗号の弱点探し、Googleなど3社が研究を停止と報道　NSAの要請で",
-   "summary": "Google、OpenAI、Anthropicの3社が、米国家安全保障局（NSA）の求めに応じ、AIで暗号の弱点を探す研究を止めたと報じられた。ロイター通信の報道として伝えたもので、NSAは研究者に機密取扱資格を義務づけるなどの規制も検討しているとされる。",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
   },
   {
    "cat": "local",
