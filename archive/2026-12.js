@@ -83,12 +83,39 @@
  },
  {
   "cat": "politics",
+  "date": "2026-12-08T09:27",
+  "title": "真珠湾攻撃から85年、ハワイで追悼式典　海上幕僚長が初出席",
+  "summary": "旧日本軍による真珠湾攻撃から85年となり、ハワイの真珠湾に面した公園で犠牲者の追悼式典が開かれました。海上自衛隊トップの海上幕僚長が、アメリカ海軍の招待を受けて初めて出席しました。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88082",
+  "archived": "2026-12-09"
+ },
+ {
+  "cat": "politics",
   "date": "2026-12-08T07:53",
   "title": "米誌フォーブス「世界で最も影響力がある女性」、高市首相が1位に",
   "summary": "アメリカの経済誌フォーブスが「世界で最も影響力がある女性」を発表し、高市首相を1位に選んだ。2月の衆議院選挙での圧勝などを理由に挙げている。",
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-08T06:58",
+  "title": "NYダウ3日続落、340ドル安で終了　ナスダックは360ポイント安",
+  "summary": "7日のニューヨーク株式市場で、ダウ平均は前週末比340.18ドル安の5万420.61ドルで取引を終え、3営業日続落となった。ナスダック総合指数は360.74ポイント安の2万3826.04。AI産業の収益性への懸念に加え、9日のFOMC結果発表を前にした警戒感も重荷となった。",
+  "source": "共同通信（OANDA）",
+  "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801000248/",
+  "archived": "2026-12-09"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-08T06:35",
+  "title": "西日本・東日本で大気が非常に不安定　伊豆諸島で非常に激しい雨",
+  "summary": "前線や低気圧の影響で、8日も西日本と東日本で大気の状態が非常に不安定になっている。8日朝の時点で、東京の伊豆諸島では非常に激しい雨が降っている。大雨となった九州などでは地盤の緩んでいる所があり、最新の気象情報を確認してほしい。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090",
+  "archived": "2026-12-09"
  },
  {
   "cat": "conflict",
@@ -107,6 +134,15 @@
   "source": "TECH NOISY",
   "url": "https://tech-noisy.com/2026/12/08/ai-daily-news-2026-12-07/",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "medical",
+  "date": "2026-12-08T05:57",
+  "title": "ノーベル化学賞の硤合憲三さん、ストックホルムで会見　若い世代にエール",
+  "summary": "ノーベル賞の授賞式に出席するためストックホルムを訪れている東京理科大学の硤合憲三さんが、現地時間の7日に記者会見した。化学の面白さを語り、若い世代にエールを送った。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261207de88026",
+  "archived": "2026-12-09"
  },
  {
   "cat": "disaster",
@@ -242,6 +278,15 @@
   "source": "Yahoo Finance",
   "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "tech",
+  "date": "2026-12-07T20:45",
+  "title": "西武HDの会員情報、約286万人分が漏えい　会員照会の仕組みに不正アクセス",
+  "summary": "西武ホールディングスは7日、会員組織「SEIBU PRINCE CLUB」の約286万人分の個人情報が不正アクセスで漏えいしたと発表した。対象には氏名や住所、電話番号、メールアドレスなどが含まれる。ログインパスワードとクレジットカード番号は含まれないとしている。",
+  "source": "ビジネス+IT",
+  "url": "https://www.sbbit.jp/article/cont1/189098",
+  "archived": "2026-12-09"
  },
  {
   "cat": "disaster",

@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T23:51:19+09:00",
+ "updated": "2026-12-09T02:52:01+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -18,17 +18,17 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.65",
-   "change": "+0.12",
+   "value": "160.62",
+   "change": "+0.26",
    "up": true,
-   "note": "12/8 22:00 欧州（20時比）"
+   "note": "12/8 22:40 NY（前日比）"
   },
   {
    "name": "NYダウ",
-   "value": "50,420.61",
-   "change": "-340.18",
+   "value": "50,353",
+   "change": "-0.13%",
    "up": false,
-   "note": "12/7 終値"
+   "note": "12/9 1:31 取引中"
   }
  ],
  "breaking": [
@@ -37,6 +37,21 @@ window.NEWS = {
    "text": "【速報】陸自3等陸尉が「私的訓練」後に死亡、鞭や竹刀で集団暴行の疑い　長野県警が捜査",
    "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2",
    "pin": true
+  },
+  {
+   "date": "2026-12-09T02:10",
+   "text": "NY株、FRBの決定を前に小幅安　ダウ平均は5万353ドルで推移",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+  },
+  {
+   "date": "2026-12-09T00:45",
+   "text": "米、イラン産石油の輸送網に新制裁　攻撃なら「壊滅的な対応」と警告",
+   "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network"
+  },
+  {
+   "date": "2026-12-09T00:02",
+   "text": "皇后さま63歳の誕生日　災害の犠牲者を悼み被災者に思い",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635"
   },
   {
    "date": "2026-12-08T23:30",
@@ -74,21 +89,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
   },
   {
-   "date": "2026-12-08T19:10",
-   "text": "小学校の授業で児童に「踏み絵」　岡山市教委が処分など検討",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88599"
-  },
-  {
-   "date": "2026-12-08T16:04",
-   "text": "日経平均が反発、388円高の6万12円　3営業日ぶりに6万円台",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801001133/"
-  },
-  {
-   "date": "2026-12-08T15:48",
-   "text": "「グラブル」緊急メンテ終了時刻が未定に　別経路の不正アクセス判明",
-   "url": "https://www.gamespark.jp/article/2026/12/08/175800.html"
-  },
-  {
    "date": "2026-12-08T15:00",
    "text": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　富山地裁",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88332"
@@ -105,6 +105,39 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "economy",
+   "date": "2026-12-09T02:10",
+   "title": "NY株、FRBの決定を前に小幅安で推移　テスラ株の下落続く",
+   "summary": "8日のニューヨーク株式市場は、9日に控えるFRBの政策決定を前に方向感の乏しい値動きです。ダウ平均は現地午前11時半すぎの時点で5万353ドルと、前日より0.13％安くなりました。テスラ株は前日に続いて下落しています。",
+   "source": "モトリーフール（米）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-09T00:45",
+   "title": "米財務省、イラン産石油の輸送網に新たな制裁　長官は攻撃すれば「壊滅的な対応」と警告",
+   "summary": "アメリカ財務省は8日、イラン産石油の輸送を助けたとして、海運の仲介業者や企業などに制裁を科すと発表しました。モルドバや香港、イギリスの企業が含まれ、革命防衛隊に関係する輸送に関わったとしています。ベッセント長官は、イランが米軍や同盟国を攻撃すれば強力に反撃すると警告しました。",
+   "source": "ユーロニュース・ザ・ナショナル",
+   "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T00:02",
+   "title": "皇后さま、63歳の誕生日　災害の犠牲者を悼み被災者に思い",
+   "summary": "皇后さまは9日、63歳の誕生日を迎えられました。文書で感想を寄せ、この1年も国内外で地震や豪雨などの災害があったことに触れられました。亡くなった人たちを悼み、被災した人たちへの思いをつづられています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-09",
+   "title": "神奈川県の急性呼吸器感染症、前週より減少　全国平均は上回る",
+   "summary": "神奈川県衛生研究所は8日、11月23日から29日までの急性呼吸器感染症の報告数を発表しました。1定点あたり76.54人で前週の87.64人から減りましたが、全国平均の66.66人を上回っています。手洗いや換気などの対策を続けるよう呼びかけています。",
+   "source": "タウンニュース",
+   "url": "https://www.townnews.co.jp/0603/2026/12/09/865701.html"
+  },
   {
    "cat": "politics",
    "date": "2026-12-08T23:30",
@@ -143,7 +176,8 @@ window.NEWS = {
    "title": "モンベル、個人情報のべ約439万件が漏えい　クレジットカード番号の一部も",
    "summary": "アウトドア用品大手のモンベルは、自社サイトへの不正アクセスにより、会員などの個人情報がのべ約439万件漏えいしたと発表した。クレジットカード番号の一部も含まれるという。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+   "top": true
   },
   {
    "cat": "conflict",
@@ -169,6 +203,14 @@ window.NEWS = {
    "summary": "アメリカのトランプ大統領は、与野党の対立で政府機関が閉鎖された場合、世界各地に駐留する米軍を移動させざるを得ないと主張した。日本にも影響が及ぶのか、発言の真意が注目されている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T20:50",
+   "title": "「コンタクトのアイシティ」に不正アクセス　マイページなど一時停止",
+   "summary": "HOYAが運営するコンタクトレンズ専門店「アイシティ」は8日、システムへの第三者による不正アクセスを検知したと発表しました。マイページやアプリの一部機能などを止めています。メールアドレスや電話番号などに影響が及んだ可能性があり、外部の専門機関と調査を進めています。",
+   "source": "＠IT",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news090.html"
   },
   {
    "cat": "economy",
@@ -321,8 +363,7 @@ window.NEWS = {
    "title": "カタールのLNG船、ホルムズ海峡で飛翔体を受け出火　乗組員は無事",
    "summary": "英国海事貿易作戦センターによると、カタールの液化天然ガス（LNG）運搬船がオマーンのハサブ北東沖で正体不明の飛翔体を受け、火災が起きました。乗組員は無事と伝えられています。数時間前には同じ海域で原油タンカーも被弾していました。",
    "source": "News Minimalist（ヒンドゥスタン・タイムズの要約）",
-   "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43",
-   "top": true
+   "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43"
   },
   {
    "cat": "tech",
@@ -422,14 +463,6 @@ window.NEWS = {
    "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-08T09:27",
-   "title": "真珠湾攻撃から85年、ハワイで追悼式典　海上幕僚長が初出席",
-   "summary": "旧日本軍による真珠湾攻撃から85年となり、ハワイの真珠湾に面した公園で犠牲者の追悼式典が開かれました。海上自衛隊トップの海上幕僚長が、アメリカ海軍の招待を受けて初めて出席しました。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88082"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-08T09:19",
    "title": "7〜9月期GDP、年率0.8％減に下方修正　速報値は0.1％減",
@@ -462,36 +495,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-08T06:58",
-   "title": "NYダウ3日続落、340ドル安で終了　ナスダックは360ポイント安",
-   "summary": "7日のニューヨーク株式市場で、ダウ平均は前週末比340.18ドル安の5万420.61ドルで取引を終え、3営業日続落となった。ナスダック総合指数は360.74ポイント安の2万3826.04。AI産業の収益性への懸念に加え、9日のFOMC結果発表を前にした警戒感も重荷となった。",
-   "source": "共同通信（OANDA）",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801000248/"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-08T06:55",
    "title": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」　訪問先のイギリスで",
    "summary": "ウクライナのゼレンスキー大統領は訪問先のイギリスで、戦場でのロシアはここ数年で最も弱い状態にあるとの認識を示した。ウクライナ側が主導権を握りつつあると強調した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88088"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-08T06:35",
-   "title": "西日本・東日本で大気が非常に不安定　伊豆諸島で非常に激しい雨",
-   "summary": "前線や低気圧の影響で、8日も西日本と東日本で大気の状態が非常に不安定になっている。8日朝の時点で、東京の伊豆諸島では非常に激しい雨が降っている。大雨となった九州などでは地盤の緩んでいる所があり、最新の気象情報を確認してほしい。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-08T05:57",
-   "title": "ノーベル化学賞の硤合憲三さん、ストックホルムで会見　若い世代にエール",
-   "summary": "ノーベル賞の授賞式に出席するためストックホルムを訪れている東京理科大学の硤合憲三さんが、現地時間の7日に記者会見した。化学の面白さを語り、若い世代にエールを送った。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88026"
   },
   {
    "cat": "medical",
@@ -548,15 +557,6 @@ window.NEWS = {
    "summary": "サッカー女子の最新の世界ランキングで、日本代表は前回と同じ5位だった。11日に行われるワールドカップブラジル大会の組み合わせ抽選では、上位8チームが入る「ポット1」に入る。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88019"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-07T20:45",
-   "title": "西武HDの会員情報、約286万人分が漏えい　会員照会の仕組みに不正アクセス",
-   "summary": "西武ホールディングスは7日、会員組織「SEIBU PRINCE CLUB」の約286万人分の個人情報が不正アクセスで漏えいしたと発表した。対象には氏名や住所、電話番号、メールアドレスなどが含まれる。ログインパスワードとクレジットカード番号は含まれないとしている。",
-   "source": "ビジネス+IT",
-   "url": "https://www.sbbit.jp/article/cont1/189098",
-   "top": true
   },
   {
    "cat": "intl",
