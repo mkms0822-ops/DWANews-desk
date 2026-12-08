@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-09T05:52:07+09:00",
+ "updated": "2026-12-09T08:54:07+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -18,29 +18,64 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.62",
-   "change": "+0.26",
+   "value": "160.78",
+   "change": "円安",
    "up": true,
-   "note": "12/8 22:40 NY（前日比）"
+   "note": "12/8 NY終値"
   },
   {
    "name": "NYダウ",
-   "value": "50,353",
-   "change": "-0.13%",
-   "up": false,
-   "note": "12/9 1:31 取引中"
+   "value": "50,738.80",
+   "change": "+318.19",
+   "up": true,
+   "note": "12/8 終値"
   }
  ],
  "breaking": [
   {
-   "date": "2026-12-09T05:23",
-   "text": "NY株、上昇に転じる　ダウ平均は日本時間5時台に317ドル高",
-   "url": "https://fx.minkabu.jp/news/386584"
+   "date": "2026-12-09T08:15",
+   "text": "NYダウ反発、終値318ドル高の5万738ドル　円は1ドル＝160円78銭",
+   "url": "https://jp.investing.com/news/forex-news/article-1783724"
   },
   {
-   "date": "2026-12-09T04:54",
-   "text": "東京と地方の税収格差是正へ　法人事業税の再分配割合引き上げで調整",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88694"
+   "date": "2026-12-09T07:42",
+   "text": "米財務長官「イランのGDPは1年で25％縮小」　制裁の効果を強調",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736"
+  },
+  {
+   "date": "2026-12-09T07:37",
+   "text": "半導体迂回輸出問題の企業幹部、中国情報機関と接触か　米紙報道",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88734"
+  },
+  {
+   "date": "2026-12-09T07:15",
+   "text": "仏マクロン大統領、原子炉8基の追加建設を表明　電力需要増に対応",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88741"
+  },
+  {
+   "date": "2026-12-09T07:09",
+   "text": "パキスタンがアフガニスタンを越境攻撃　30人以上死亡と発表",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88726"
+  },
+  {
+   "date": "2026-12-09T06:18",
+   "text": "防衛費の財源、当面は増税しない案を政府内で検討",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
+  },
+  {
+   "date": "2026-12-09T06:17",
+   "text": "食料品の消費税減税法案、与党が11日の採決を模索",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701"
+  },
+  {
+   "date": "2026-12-09T05:50",
+   "text": "陸自隊員死亡、「私的な訓練」後に自力で立つのが難しい状態に",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88722"
+  },
+  {
+   "date": "2026-12-09T05:08",
+   "text": "JR山手線に自動運転導入へ　2035年ごろまでに運転士なし目指す",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724"
   },
   {
    "date": "2026-12-09T04:49",
@@ -48,44 +83,14 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725"
   },
   {
-   "date": "2026-12-09T00:45",
-   "text": "米、イラン産石油の輸送網に新制裁　攻撃なら「壊滅的な対応」と警告",
-   "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network"
-  },
-  {
    "date": "2026-12-09T00:02",
    "text": "皇后さま63歳の誕生日　災害の犠牲者を悼み被災者に思い",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635"
   },
   {
-   "date": "2026-12-08T23:30",
-   "text": "中国「日本の再軍備阻止」でロシアと一致と発表　王毅外相が会談",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670"
-  },
-  {
-   "date": "2026-12-08T22:44",
-   "text": "富国生命、学資保険などの預かり金残高も漏えい　不正アクセス",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88680"
-  },
-  {
-   "date": "2026-12-08T22:42",
-   "text": "共同通信が20代記者を諭旨解雇　記事盗用と発言ねつ造",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678"
-  },
-  {
    "date": "2026-12-08T22:40",
    "text": "モンベル、個人情報のべ約439万件漏えい　カード番号の一部も",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677"
-  },
-  {
-   "date": "2026-12-08T22:15",
-   "text": "米国防長官、政府閉鎖ならウクライナ支援停止の草案メモ　米報道",
-   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
-  },
-  {
-   "date": "2026-12-08T22:13",
-   "text": "ドイツ東部の州で「極右」とされるAfDから州首相選出　戦後初",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673"
   },
   {
    "date": "2026-12-08T22:07",
@@ -96,21 +101,129 @@ window.NEWS = {
    "date": "2026-12-08T15:00",
    "text": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　富山地裁",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88332"
-  },
-  {
-   "date": "2026-12-08T14:22",
-   "text": "サウジ主導の連合軍、リヤド狙ったフーシ派の弾道ミサイルを迎撃と発表",
-   "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
   }
  ],
  "articles": [
   {
+   "cat": "ai",
+   "date": "2026-12-09T08:21",
+   "title": "Anthropic、暗号の解読につながる研究でのClaude利用を制限",
+   "summary": "AI企業のAnthropicが利用ポリシーを改定し、広く使われている暗号の解読につながる研究にAI「Claude」を使うことを制限したと伝えられました。",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-08-spacex-tesla-merger-talks-end-anthropic-curbs-cryptography-research/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09T08:18",
+   "title": "EU、AWSとマイクロソフトのAzureをデジタル市場法の規制対象に指定",
+   "summary": "EUは、アマゾンのAWSとマイクロソフトのAzureを、デジタル市場法で特別な義務を負う「ゲートキーパー」に指定しました。対応までの期間は6か月で、アマゾンは異議を申し立てるとしています。",
+   "source": "ボストン・レポート（米）",
+   "url": "https://thebostonreport.com/2026/12/08/evening-briefing-december-8-2026"
+  },
+  {
    "cat": "economy",
-   "date": "2026-12-09T05:23",
-   "title": "NY株、ダウ平均が上昇に転じる　日本時間5時台は317ドル高",
-   "summary": "8日のニューヨーク株式市場で、ダウ平均は日本時間9日午前5時台に前日より317ドル高い水準で推移しました。同じ時間帯のシカゴの日経平均先物は5万9830円でした。",
-   "source": "みんかぶ",
-   "url": "https://fx.minkabu.jp/news/386584"
+   "date": "2026-12-09T08:15",
+   "title": "NYダウ反発、終値は318ドル高の5万738ドル　ハイテク株に買い戻し",
+   "summary": "8日のニューヨーク株式市場でダウ平均は反発し、前日より318ドル19セント高い5万738ドル80セントで取引を終えました。ソフトウエアなどハイテク株が買い戻され、ナスダックも上昇しました。円相場は1ドル＝160円78銭で引けています。",
+   "source": "フィスコ（Investing.com）",
+   "url": "https://jp.investing.com/news/forex-news/article-1783724"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-09T07:42",
+   "title": "米財務長官「イランのGDPは1年で25％縮小」　制裁の効果を強調",
+   "summary": "アメリカのベッセント財務長官は、イランのGDPが1年間で25％縮小する見通しだと主張しました。イランを孤立させるための一連の経済制裁が効果を上げていると強調しています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-09T07:37",
+   "title": "半導体迂回輸出問題の「メガスピード」、幹部が中国情報機関と接触か　米紙報道",
+   "summary": "エヌビディアの先端半導体が中国に迂回輸出された可能性がある問題で、関連が取り沙汰されている企業「メガスピード」の複数の幹部が、中国の情報機関と連絡を取っていた可能性があると米有力紙が報じました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88734"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-09T07:29",
+   "title": "洪水や干ばつを議論する「国連水会議」、UAEで開幕",
+   "summary": "気候変動の影響による洪水や干ばつなど、水をめぐる問題を話し合う「国連水会議」がUAE＝アラブ首長国連邦で始まりました。国連のグテーレス事務総長は、水資源を守るための協力を各国に呼びかけました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88728"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T07:19",
+   "title": "米民主党のオカシオコルテス下院議員、2028年の上院選に立候補表明",
+   "summary": "アメリカ民主党の若手左派を代表するオカシオコルテス下院議員が、2028年の上院議員選挙への立候補を表明しました。同じ年の大統領選挙の候補としても名前が挙がっていましたが、大統領選には出ないことになります。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88729"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-09T07:15",
+   "title": "フランス、原子炉8基を追加建設へ　AIなどの電力需要増に対応",
+   "summary": "フランスのマクロン大統領は8日、すでに計画している6基に加えて、さらに8基の原子炉を建設する方針を明らかにしました。AIの普及などに伴う電力需要の増加に対応する狙いです。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88741"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-09T07:09",
+   "title": "パキスタン、アフガニスタンを越境攻撃　30人以上死亡と発表",
+   "summary": "パキスタン政府は、アフガニスタンにある武装組織の拠点を攻撃し、30人以上が死亡したと発表しました。今月パキスタン国内で起きた鉱山関連施設の襲撃に関わった人物などを殺害したと主張しています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88726"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-09T06:24",
+   "title": "ノーベル化学賞の硤合憲三さんが記念講演　「生命の起源の謎の解明を」",
+   "summary": "ノーベル賞の授賞式を前に、化学賞に選ばれた東京理科大学栄誉教授の硤合憲三さんが、ストックホルムで記念講演を行いました。講演では若手の研究者に、生命の起源の謎の解明を呼びかけました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88707"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09T06:20",
+   "title": "宮城の山中2遺体、容疑者は遺棄したとみられる日も通常どおり勤務か",
+   "summary": "宮城県の山中で先月、女性2人の遺体が見つかった事件で、横浜市の女子高校生の遺体を遺棄した疑いで再逮捕された34歳の容疑者についての続報です。遺棄したとみられる日も、ふだんどおり働いていたことが捜査関係者への取材で分かりました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88742"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T06:18",
+   "title": "来年度からの防衛費の財源、当面は増税しない案　政府内で検討",
+   "summary": "来年度からの防衛費の財源をめぐり、政府内で当面は増税をしない案が出ています。税収の増加や歳入・歳出の改革で見通しをつけ、必要になれば改めて検討するという内容です。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-09T06:17",
+   "title": "食料品の消費税減税法案、与党が11日の採決を模索　会期末へ攻防",
+   "summary": "食料品の消費税減税に関する法案について、与党は9日の質疑で参議院の審議時間が十分に積み上がるとして、11日の採決を目指しています。野党は一段の審議や党首討論の開催を求める構えで、会期末に向けて駆け引きが激しくなりそうです。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701",
+   "top": true
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-09T05:50",
+   "title": "陸自隊員死亡、「私的な訓練」後に自力で立つのが難しい状態に",
+   "summary": "長野県松本市で9月、陸上自衛隊の20代の隊員が「私的な訓練」と称する集まりに参加した後に死亡した事件の続報です。隊員は集まりの後、自分で立つのが難しい状態になっていたことが分かりました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88722"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09T05:08",
+   "title": "JR山手線に自動運転導入へ　2035年ごろまでに運転士なし目指す",
+   "summary": "JR東日本は、山手線で自動運転の導入を進め、2035年ごろまでに運転士が乗務しない運行を目指すと発表しました。実現すれば、都市部の主要路線では世界初だとしています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724"
   },
   {
    "cat": "politics",
@@ -126,8 +239,7 @@ window.NEWS = {
    "title": "北海道新聞記者の拘束、弁護士の不服申し立てをモスクワの裁判所が却下",
    "summary": "ロシアの治安機関に拘束されている北海道新聞の記者をめぐり、弁護士が拘束と勾留を不服として申し立てていましたが、モスクワの裁判所はこれを退けました。NHKが9日早朝に伝えました。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725"
   },
   {
    "cat": "conflict",
@@ -147,28 +259,20 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635"
   },
   {
+   "cat": "intl",
+   "date": "2026-12-09",
+   "title": "ブラジル外務省前で爆発を示唆した男を逮捕　官庁街を一時封鎖",
+   "summary": "ブラジルの首都ブラジリアで、外務省前に車を止めて爆発を起こすと脅した男が、警察との交渉の末に投降し逮捕されました。周辺の道路は封鎖され、外務省と保健省の職員が避難しました。",
+   "source": "ブラジル日報",
+   "url": "https://brasilnippou.com/ja/articles/261209-17brasil"
+  },
+  {
    "cat": "medical",
    "date": "2026-12-09",
    "title": "神奈川県の急性呼吸器感染症、前週より減少　全国平均は上回る",
    "summary": "神奈川県衛生研究所は8日、11月23日から29日までの急性呼吸器感染症の報告数を発表しました。1定点あたり76.54人で前週の87.64人から減りましたが、全国平均の66.66人を上回っています。手洗いや換気などの対策を続けるよう呼びかけています。",
    "source": "タウンニュース",
    "url": "https://www.townnews.co.jp/0603/2026/12/09/865701.html"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T23:30",
-   "title": "中国の王毅外相、ロシア高官と会談　「日本の再軍備阻止」で一致と中国側発表",
-   "summary": "中国の王毅外相がロシア政府の高官と会談し、日本の「再軍備」の企てを阻止するとの認識で一致したと、中国側が発表した。日中関係の悪化が続くなかでの発表となった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-08T23:28",
-   "title": "ゴルフの習慣と健康寿命の関連は　日本プロゴルフ協会などが調査開始",
-   "summary": "ゴルフと健康寿命の関連を検証する調査を、日本プロゴルフ協会などが始めた。ことしの調査では、ゴルフの習慣がある人は身体機能や社会参加への意識などが高い傾向がみられたという。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88683"
   },
   {
    "cat": "tech",
@@ -220,28 +324,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-08T20:50",
-   "title": "「コンタクトのアイシティ」に不正アクセス　マイページなど一時停止",
-   "summary": "HOYAが運営するコンタクトレンズ専門店「アイシティ」は8日、システムへの第三者による不正アクセスを検知したと発表しました。マイページやアプリの一部機能などを止めています。メールアドレスや電話番号などに影響が及んだ可能性があり、外部の専門機関と調査を進めています。",
-   "source": "＠IT",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news090.html"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-08T19:43",
    "title": "中国の貿易黒字、11月までで1兆1500億ドル余り　輸出拡大続く",
    "summary": "中国のことし1月から11月までの貿易黒字が1兆1500億ドル余り、日本円でおよそ185兆円になりました。輸出の拡大が続いているためで、年間で過去最大だった去年を上回る見通しです。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88507"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T19:31",
-   "title": "高齢者の定義見直しへ、厚労省の作業チームが初会合",
-   "summary": "厚生労働省は8日、高齢者の定義の見直しに向けた作業チームの初会合を開きました。社会保障と労働の分野で、制度ごとに定められた年齢区分を横断的に検討します。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88616"
   },
   {
    "cat": "disaster",
@@ -348,14 +436,6 @@ window.NEWS = {
    "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801001133/"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-08T15:48",
-   "title": "「グラブル」の緊急メンテ、終了時刻が未定に　別の侵入経路の不正アクセスが判明",
-   "summary": "Cygamesは8日、「グランブルーファンタジー」の緊急メンテナンスについて、午後5時としていた終了予定を未定に変更しました。サーバーを運用するNHNテコラスが、当初とは別の経路による不正アクセスを確認したためです。「ウマ娘」などもメンテナンス中で、情報漏えいの有無は分かっていません。",
-   "source": "Game*Spark",
-   "url": "https://www.gamespark.jp/article/2026/12/08/175800.html"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-08T15:00",
    "title": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　一転して強盗殺人罪を認定",
@@ -389,14 +469,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88280"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-08T13:56",
-   "title": "生後3か月の娘を揺さぶり大けがさせた疑い　40歳の父親を逮捕　東京",
-   "summary": "東京都内の自宅で、生後3か月の娘を赤ちゃん用のいすごと持ち上げて揺さぶるなどし、脳に大けがをさせたとして、40歳の父親が傷害の疑いで逮捕された。捜査関係者への取材で分かった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88295"
-  },
-  {
    "cat": "local",
    "date": "2026-12-08T13:28",
    "title": "サンタ姿の約100人がボウリング　栃木・那須塩原市",
@@ -420,14 +492,6 @@ window.NEWS = {
    "summary": "米Anthropicの数学者レベント・アルポゲ氏が、AI「Claude」を多用してABC予想など数論の難問の証明を得たとXで主張しました。公開されたのは命題を記したファイルだけで、証明の中身は含まれていません。第三者による検証もまだ行われていません。",
    "source": "AI Weekly（米）",
    "url": "https://aiweekly.co/alerts/anthropics-alpge-claims-claude-aided-abc-vojta-proofs"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T12:21",
-   "title": "立憲民主党、「民主改革の会」に再結集へ向けた協議を呼びかけへ",
-   "summary": "立憲民主党は、党出身の衆議院議員が設立した「民主改革の会」に対し、再結集に向けた協議を呼びかける方針を確認しました。衆参両院に所属議員がいる体制で政権と向き合う必要があるとしています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88235"
   },
   {
    "cat": "crime",
@@ -462,14 +526,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88207"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-08T11:15",
-   "title": "宮城の山中2遺体、横浜の女子高校生の遺体遺棄疑いで34歳の男を再逮捕",
-   "summary": "11月27日に宮城県の山中で女性2人の遺体が見つかった事件で、警察は8日、34歳の男を再逮捕した。横浜市の女子高校生の遺体を遺棄した疑いが持たれている。男はこの女子高校生を連れ去った疑いですでに逮捕されていた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88165"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-08T09:46",
    "title": "豪警察、中国のためのスパイ活動の疑いでシドニーの40歳の男を逮捕",
@@ -486,14 +542,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-08T08:49",
-   "title": "10月の消費支出、実質1.4％減　11か月連続のマイナス",
-   "summary": "総務省が発表した10月の家計調査で、2人以上の世帯の消費支出は物価変動の影響を除いた実質で前の年の同じ月より1.4％減った。減少は11か月連続となる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88104"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-08T07:27",
    "title": "米ゴールデングローブ賞、「急に具合が悪くなる」と「ゴジラ-0.0」が候補に",
@@ -507,7 +555,8 @@ window.NEWS = {
    "title": "ICC締約国会議、アメリカと対話するグループ設置へ　制裁の撤回を求める",
    "summary": "オランダで開かれた国際刑事裁判所（ICC）の締約国会議は、ICCに制裁を科したアメリカと対話を行うグループを設けることで一致した。制裁の撤回などを求めていく方針だ。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88089",
+   "top": true
   },
   {
    "cat": "conflict",
@@ -542,22 +591,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-08T01:23",
-   "title": "イラン原子力トップ「最高指導者は核協議を認めず」　米ドローン撃墜も主張",
-   "summary": "イランの原子力部門トップが、最高指導者は核協議を認めていないとの認識を示しました。イラン軍はホルムズ海峡に近いケシム島の南方で米軍のドローンを撃墜したと発表しましたが、革命防衛隊は先に、電子戦装置で無傷のまま捕獲したと説明しており、食い違っています。",
-   "source": "AFP通信（エクスプレス・トリビューン）",
-   "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-08",
-   "title": "ロシア、ドローン129機でウクライナ攻撃　11州で被害、1人死亡",
-   "summary": "ウクライナ側によると、ロシア軍は8日にかけての夜間、ドローン129機で攻撃し、このうち96機が無力化されました。発電施設や変電所などを含め11州で被害が出て、ヘルソンで1人が死亡、ポルタワでは集合住宅への攻撃で8人がけがをしました。",
-   "source": "h.ua・LB.ua",
-   "url": "https://en.h.ua/2026/12/08/russia-launches-129-drones-at-ukraine"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-07T21:51",
    "title": "なでしこジャパン、世界ランキング5位を維持　W杯抽選は「ポット1」に",
@@ -580,22 +613,6 @@ window.NEWS = {
    "summary": "日銀が17・18日の金融政策決定会合で、政策金利を1.25%から1.5%へ引き上げる公算が大きいとロイターが関係筋の話として伝えた。実施されれば今年3回目の利上げで、1995年以来の水準となる。",
    "source": "ロイター（ニューズウィーク日本版）",
    "url": "https://www.newsweekjapan.jp/articles/-/342446"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-07T16:53",
-   "title": "欧州4か国で密航組織を摘発、計12人を逮捕　ユーロポール発表",
-   "summary": "ユーロポールは、小型船による密航に関わったとされる組織の捜査で、オランダ、フランス、ドイツ、英国で計12人が逮捕されたと発表した。捜査は2024年に始まり、12か所を捜索した。密航船1回あたりの利益は10万〜30万ユーロと推定されている。",
-   "source": "DutchNews",
-   "url": "https://www.dutchnews.nl/2026/12/europol-cracks-down-on-human-trafficking-ring-arrest-in-nl/"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-07T14:35",
-   "title": "熊本地震の被災地・宇城市、アジア大会のコンテナハウスを仮設住宅に　設置始まる",
-   "summary": "7月の地震で震度7を観測した熊本県宇城市で、移動式コンテナハウスの設置作業が始まった。愛知・名古屋アジア大会などで使われたもので、仮設住宅として活用する。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87665"
   },
   {
    "cat": "local",
@@ -633,14 +650,6 @@ window.NEWS = {
   },
   {
    "cat": "ai",
-   "date": "2026-12-07T01:18",
-   "title": "米AI大手など6社、外部の安全監査人を年内に起用へ　ホワイトハウスとの合意で",
-   "summary": "ホワイトハウスとのAI合意に署名したOpenAI、Anthropic、グーグル、メタ、エヌビディア、スペースXの6社が、12月31日までに外部の安全監査人を起用することになった。社内の安全監視チームの設置も同じ期限で、取り組みは法的義務ではなく自主的なものとされる。",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
-  },
-  {
-   "cat": "ai",
    "date": "2026-12-06T23:29",
    "title": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見と発表　新暗号への移行を前倒し",
    "summary": "OpenAIとAnthropicは5日の共同声明で、未公開のAIモデルが広く使われる暗号技術に数学的な弱点を見つけたと明らかにした。差し迫った脅威ではないとしつつ、自社の耐量子暗号への移行を2027年上半期に前倒しする。技術的な詳細は公表していない。",
@@ -655,15 +664,6 @@ window.NEWS = {
    "summary": "柔道のグランドスラム東京大会は6日に最終日を迎え、男子66キロ級で武岡毅が優勝した。五輪2連覇中の阿部一二三は2回戦に勝った後、左手小指のけがで棄権した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87343",
-   "top": true
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-05T11:32",
-   "title": "トランプ氏「中国は史上最大の軍拡」　1兆5000億ドルの国防費可決を要求",
-   "summary": "トランプ米大統領は4日、カリフォルニア州で開かれた国防フォーラムで演説し、「中国は近代史上最大の軍拡を行っている」と述べ、議会に対し1兆5000億ドルの国防投資の関連法案を年内に可決するよう求めた。",
-   "source": "産経新聞（イザ！）",
-   "url": "https://www.iza.ne.jp/article/20261205-YHDKCJKQHVK5NDBBCSZFG3HGDQ/?outputType=amp",
    "top": true
   },
   {
