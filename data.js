@@ -1,13 +1,13 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T08:52:38+09:00",
+ "updated": "2026-12-08T11:52:14+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "59,623.36",
-   "change": "-321.37",
+   "value": "59,357",
+   "change": "-266",
    "up": false,
-   "note": "12/7 終値"
+   "note": "12/8 午前終値"
   },
   {
    "name": "TOPIX",
@@ -18,10 +18,10 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.37",
-   "change": "+0.02",
-   "up": true,
-   "note": "12/8 8:00 東京（NY終値比）"
+   "value": "160.31",
+   "change": "-0.34",
+   "up": false,
+   "note": "12/8 10:00 東京（前日比）"
   },
   {
    "name": "NYダウ",
@@ -39,14 +39,29 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-08T11:30",
+   "text": "日経平均、午前終値は266円安の5万9357円　3日続落の展開",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612080500"
+  },
+  {
+   "date": "2026-12-08T09:46",
+   "text": "豪警察、中国のためのスパイ活動の疑いで40歳の男を逮捕　シドニー",
+   "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+  },
+  {
+   "date": "2026-12-08T09:27",
+   "text": "真珠湾攻撃85年、ハワイで追悼式典　海上幕僚長が初出席",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88082"
+  },
+  {
+   "date": "2026-12-08T09:19",
+   "text": "7〜9月期GDP改定値、年率0.8％減に下方修正",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105"
+  },
+  {
    "date": "2026-12-08T07:53",
    "text": "米誌フォーブス「世界で最も影響力がある女性」、高市首相が1位に",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88107"
-  },
-  {
-   "date": "2026-12-08T07:27",
-   "text": "米ゴールデングローブ賞候補に「急に具合が悪くなる」「ゴジラ-0.0」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88072"
   },
   {
    "date": "2026-12-08T07:19",
@@ -84,27 +99,44 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de87991"
   },
   {
-   "date": "2026-12-07T21:48",
-   "text": "ウクライナ軍総司令官「夏以降、人的損失が減少」　徹底抗戦を継続",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88018"
-  },
-  {
    "date": "2026-12-07T21:12",
    "text": "テスラとスペースX、合併協議を打ち切り　企業価値の評価などで合意できず",
    "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
-  },
-  {
-   "date": "2026-12-07T20:45",
-   "text": "西武HDの会員サイトに不正アクセス、約286万人分の個人情報漏えい",
-   "url": "https://www.sbbit.jp/article/cont1/189098"
-  },
-  {
-   "date": "2026-12-07",
-   "text": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
-   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz"
   }
  ],
  "articles": [
+  {
+   "cat": "economy",
+   "date": "2026-12-08T11:30",
+   "title": "日経平均、午前は266円安の5万9357円　3日続落の展開",
+   "summary": "8日午前の東京株式市場で、日経平均株価は前日より266円安い5万9357円で取引を終えました。取引開始直後には下げ幅が600円を超える場面もありましたが、その後は下げ幅を縮めました。",
+   "source": "株探",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612080500"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-08T09:46",
+   "title": "豪警察、中国のためのスパイ活動の疑いでシドニーの40歳の男を逮捕",
+   "summary": "オーストラリア連邦警察は8日、中国の情報機関のために活動した疑いで、シドニーの40歳の男を逮捕しました。香港の民主活動家の個人情報を集めるため私立探偵を雇ったほか、宗教指導者や豪政府高官の情報も提供した疑いが持たれています。",
+   "source": "ABCニュース（豪）",
+   "url": "https://www.abc.net.au/news/2026-12-08/afp-charges-suspected-chinese-spy-in-sydney/107473820"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T09:27",
+   "title": "真珠湾攻撃から85年、ハワイで追悼式典　海上幕僚長が初出席",
+   "summary": "旧日本軍による真珠湾攻撃から85年となり、ハワイの真珠湾に面した公園で犠牲者の追悼式典が開かれました。海上自衛隊トップの海上幕僚長が、アメリカ海軍の招待を受けて初めて出席しました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88082"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-08T09:19",
+   "title": "7〜9月期GDP、年率0.8％減に下方修正　速報値は0.1％減",
+   "summary": "内閣府が8日に発表した7〜9月期のGDP改定値は、物価変動を除く実質で年率換算0.8％のマイナスでした。11月に公表された速報値の0.1％減から引き下げられました。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105"
+  },
   {
    "cat": "politics",
    "date": "2026-12-08T07:53",
@@ -154,12 +186,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-08T06:06",
-   "title": "シリアのアサド政権崩壊から2年　対米関係を強化も復興は道半ば",
-   "summary": "シリアでアサド政権が崩壊してから8日で2年となった。暫定政府はアメリカとの関係を強めるなど国際社会への復帰を進めているが、住宅の再建など、10年以上続いた内戦からの復興は途上にある。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88031"
+   "cat": "ai",
+   "date": "2026-12-08T06:00",
+   "title": "AIはAI開発を自力でこなせるか　Metaと4大学が性能テストを公開",
+   "summary": "Metaの研究部門とスタンフォード大学など4大学が、AIエージェントが大規模言語モデルの開発作業を自律的に進められるかを測るテストを公開しました。29の課題で構成され、最も成績の良いAIでも達成率は3.4％にとどまったと伝えられています。",
+   "source": "TECH NOISY",
+   "url": "https://tech-noisy.com/2026/12/08/ai-daily-news-2026-12-07/"
   },
   {
    "cat": "medical",
@@ -168,6 +200,14 @@ window.NEWS = {
    "summary": "ノーベル賞の授賞式に出席するためストックホルムを訪れている東京理科大学の硤合憲三さんが、現地時間の7日に記者会見した。化学の面白さを語り、若い世代にエールを送った。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88026"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-08T05:54",
+   "title": "関東〜九州で12月としては異例の暖かさ　東京23℃、高知は初の夏日か",
+   "summary": "日本気象協会によると、8日は関東から九州で気温が上がり、東京で23℃、高知と宮崎で25℃の予想です。高知で25℃以上になれば、12月としては観測史上初めてです。7日は全国46地点で12月の最高気温の記録を更新しました。",
+   "source": "tenki.jp",
+   "url": "https://tenki.jp/forecaster/y_nakagawa/2026/12/08/41570.html"
   },
   {
    "cat": "medical",
@@ -228,20 +268,20 @@ window.NEWS = {
    "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-07T23:42",
-   "title": "花王、パーム油などの海外調達先で見解公表　第三者機関の調査を受け",
-   "summary": "花王は、原材料のパーム油などの海外調達先をめぐり、第三者機関の調査結果を受けた見解を公表した。香港の投資ファンドから、環境や人権上の問題を指摘されていた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88041"
+   "cat": "conflict",
+   "date": "2026-12-08T01:23",
+   "title": "イラン原子力トップ「最高指導者は核協議を認めず」　米ドローン撃墜も主張",
+   "summary": "イランの原子力部門トップが、最高指導者は核協議を認めていないとの認識を示しました。イラン軍はホルムズ海峡に近いケシム島の南方で米軍のドローンを撃墜したと発表しましたが、革命防衛隊は先に、電子戦装置で無傷のまま捕獲したと説明しており、食い違っています。",
+   "source": "AFP通信（エクスプレス・トリビューン）",
+   "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-07T22:58",
-   "title": "中国・上海市トップ、張国清副首相が兼任へ　前任は規律違反の疑いで調査と伝えられる",
-   "summary": "中国国営の新華社通信は、張国清副首相が上海市トップを兼任すると伝えた。前任者は重大な規律違反の疑いで調査を受けていると伝えられていた。習近平国家主席も務めたことのあるポストで、張氏の最高指導部入りの可能性が注目されている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88040"
+   "cat": "crime",
+   "date": "2026-12-08",
+   "title": "陸自隊員の「私的訓練」死亡、小泉防衛相「個別事案の捜査」と回答控える",
+   "summary": "小泉防衛相は8日の閣議後会見で、陸上自衛隊員が私的な訓練に参加後に死亡したとの報道について、捜査に関わるとして回答を控えました。そのうえで冥福を祈り、判明した事実関係に基づいて適切に対応する考えを示しました。",
+   "source": "共同通信（デイリースポーツ）",
+   "url": "https://www.daily.co.jp/society/national/2026/12/08/0021115294.shtml"
   },
   {
    "cat": "ai",
@@ -282,6 +322,14 @@ window.NEWS = {
    "summary": "ウクライナ軍の総司令官は、今年の夏以降、軍の人的損失が減ったとの認識を示した。ロシア軍の前進を食い止めているとして、徹底抗戦を続ける考えを強調した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88018"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-07T21:30",
+   "title": "「ウマ娘」などCygamesの5作品が緊急メンテ　管理会社のサーバーに不正アクセスの痕跡",
+   "summary": "Cygamesは7日、「ウマ娘 プリティーダービー」や「グランブルーファンタジー」など5作品で緊急メンテナンスを行いました。サーバーを管理するNHNテコラスが、第三者による不正アクセスの痕跡を確認したためです。NHNテコラスは、侵入経路の特定と遮断は済ませたとしています。",
+   "source": "AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483249/"
   },
   {
    "cat": "economy",
@@ -342,22 +390,6 @@ window.NEWS = {
    "url": "https://news.ksb.co.jp/ann/article/17112821"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-07T18:28",
-   "title": "サイバー攻撃で停止のLGエナジー、米国の7工場で生産再開",
-   "summary": "サイバー攻撃を受けて全社的に操業を止めていた韓国の電池大手LGエナジーソリューションが、世界15工場のうち米国の7工場で生産を再開した。残る8工場も段階的に再開する予定だが、全面再開の時期は示していない。",
-   "source": "ロイター（ニューズウィーク日本版）",
-   "url": "https://www.newsweekjapan.jp/articles/-/342458"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-07T18:27",
-   "title": "富山・氷見市の50代女性を災害関連死に認定　8月の記録的大雨",
-   "summary": "8月の記録的な大雨で浸水などの被害が相次いだ富山県氷見市で、避難所に避難し、循環器系の病気で亡くなった50代の女性が災害関連死と認定された。この大雨での災害関連死の認定は初めて。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87934"
-  },
-  {
    "cat": "politics",
    "date": "2026-12-07T18:17",
    "title": "出産無償化、基本単価55万円程度で調整　妊婦本人への現金給付も",
@@ -396,14 +428,6 @@ window.NEWS = {
    "summary": "埼玉県越谷市の自宅の浴室で74歳の父親を湯船に沈めて殺害しようとした疑いで、同居する38歳の息子が逮捕された。父親は現場で死亡が確認された。息子は介護などによる生活苦を供述したが、介護の実態はなかったという。",
    "source": "ABEMA TIMES",
    "url": "https://times.abema.tv/articles/-/10295223"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-07T15:45",
-   "title": "日経平均は続落、終値321円安の5万9623円　AI・半導体株の売りが重し",
-   "summary": "7日の東京株式市場で日経平均は前週末比321円37銭安の5万9623円36銭と続落した。TOPIXも23.49ポイント安の3892.88。AIなどの先行きへの不透明感から半導体関連に売りが出た。",
-   "source": "共同通信（OANDA）",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120701000977/"
   },
   {
    "cat": "disaster",
@@ -562,19 +586,19 @@ window.NEWS = {
   {
    "cat": "conflict",
    "date": "2026-12-07",
+   "title": "ロシアの夜間攻撃で4人死亡、数十人負傷　ウクライナ首相が発表",
+   "summary": "ウクライナの首相は、ロシアによる夜間攻撃で4人が死亡し、子どもを含む数十人が負傷したと発表しました。ウクライナ空軍は、飛来したドローン114機のうち88機を撃墜または無力化したとしています。クリビーリフでは集合住宅にドローンが直撃しました。",
+   "source": "アナドル通信",
+   "url": "https://www.aa.com.tr/en/eurasia/ukraine-says-4-killed-dozens-injured-in-russian-overnight-attacks/4150390"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-07",
    "title": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
    "summary": "イランの革命防衛隊と軍は7日、ホルムズ海峡で石油タンカー計4隻が機雷に触れて炎上したと発表した。内訳は革命防衛隊の発表が3隻、軍の発表が1隻。いずれもイラン側の発表で、第三者機関による確認は伝えられていない。",
    "source": "ブリュッセル・タイムズ",
    "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz",
    "top": true
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-07",
-   "title": "サウジ南西部ファラサン島の発電所に攻撃　連合軍「フーシ派による」、負傷者なし",
-   "summary": "サウジアラビア主導の連合軍は7日、南西部ファラサン島の発電所がフーシ派の攻撃を受けたと発表した。負傷者はいないとしている。被害の程度は明らかにされていない。",
-   "source": "新華社",
-   "url": "https://english.news.cn/20261207/0cb7c0d0a2184db886621405d71b47e9/c.html"
   },
   {
    "cat": "ai",
@@ -619,30 +643,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/7d49a9541fd85f84e494474c249475db34612e4f"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-06T00:07",
-   "title": "中国・福建省のトンネルで車両火災、26人死亡　煙が充満、バスの乗客ら",
-   "summary": "中国福建省寧徳市のトンネル内で5日午前0時ごろ、大型トレーラーから出火し、大量の煙が発生して後方の大型バスの乗客ら計26人が死亡した。トレーラーのタイヤから出た火が積み荷のプラスチック製品に引火したとみられ、運転手は荷台部分を切り離して逃げた。当局が運転手ら5人の身柄を拘束した。",
-   "source": "共同通信（47NEWS)",
-   "url": "https://www.47news.jp/15334093.html"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-06",
-   "title": "イスラエル、ハマス軍事部門トップを殺害と発表　ガザ市の住宅への空爆で少なくとも4人死亡",
-   "summary": "イスラエルのネタニヤフ首相とカッツ国防相は6日、ガザ市への攻撃でハマス軍事部門トップのナフェズ・サビフ氏を殺害したと発表した。現地の病院関係者によると、住宅の建物への空爆で少なくとも4人が死亡した。発表直後の時点でハマスの反応は出ていない。",
-   "source": "アルジャジーラ",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-05T15:00",
-   "title": "ホンダ、新社長に四竈真人取締役　三部敏宏社長は会長に　2027年4月1日付",
-   "summary": "ホンダが四竈真人取締役（49）を社長に昇格させる方針を固めたことが分かった。三部敏宏社長（65）は会長に退く。就任は2027年4月1日付の見通しで、社長交代は6年ぶり。",
-   "source": "時事通信",
-   "url": "https://www.jiji.com/jc/article?k=2026120500312&g=eco"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-05T11:32",
    "title": "トランプ氏「中国は史上最大の軍拡」　1兆5000億ドルの国防費可決を要求",
@@ -667,14 +667,6 @@ window.NEWS = {
    "summary": "米半導体大手エヌビディアが、米証券取引委員会（SEC）への四半期報告書（フォーム10-Q）の提出を期限内にできず、延期を届け出た。フアンCEOを巡る調査で、財務報告の内部統制に重大な不備があったという。株価は4日に7.8%安の138.81ドルとなった。報告書は9日までに提出する方針。",
    "source": "読売新聞（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/c79bd6655ef6d672f62106893e8ebd295bea5b20"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-04T08:00",
-   "title": "YouTube、完全AI生成の音楽をサブスク収益分配の対象外へ　声のなりすまし検出ツールも",
-   "summary": "YouTubeは、人間の関与がない完全AI生成の楽曲について、サブスクリプション収益の分配を取りやめる方針を明らかにした。AIを補助的に使った作品は引き続き対象で、低品質なAI楽曲はおすすめ表示を減らす。アーティストの歌声を模倣したコンテンツを見つける「声の類似検出」ツールも導入する。適用開始日は示されていない。",
-   "source": "YouTube公式ブログ",
-   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
   },
   {
    "cat": "local",
