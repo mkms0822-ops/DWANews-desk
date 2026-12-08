@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T20:51:59+09:00",
+ "updated": "2026-12-08T23:51:19+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -18,10 +18,10 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.59",
-   "change": "-0.06",
-   "up": false,
-   "note": "12/8 19:10 ロンドン（前日比）"
+   "value": "160.65",
+   "change": "+0.12",
+   "up": true,
+   "note": "12/8 22:00 欧州（20時比）"
   },
   {
    "name": "NYダウ",
@@ -39,29 +39,44 @@ window.NEWS = {
    "pin": true
   },
   {
-   "date": "2026-12-08T19:43",
-   "text": "中国の貿易黒字、11月までで1兆1500億ドル余り　輸出拡大続く",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88507"
+   "date": "2026-12-08T23:30",
+   "text": "中国「日本の再軍備阻止」でロシアと一致と発表　王毅外相が会談",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670"
   },
   {
-   "date": "2026-12-08T19:31",
-   "text": "高齢者の定義見直しへ、厚労省の作業チームが初会合",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88616"
+   "date": "2026-12-08T22:44",
+   "text": "富国生命、学資保険などの預かり金残高も漏えい　不正アクセス",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88680"
   },
   {
-   "date": "2026-12-08T19:14",
-   "text": "那覇の繁華街火災、延焼のおそれなくなる　けが人の情報なし",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88473"
+   "date": "2026-12-08T22:42",
+   "text": "共同通信が20代記者を諭旨解雇　記事盗用と発言ねつ造",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678"
+  },
+  {
+   "date": "2026-12-08T22:40",
+   "text": "モンベル、個人情報のべ約439万件漏えい　カード番号の一部も",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677"
+  },
+  {
+   "date": "2026-12-08T22:15",
+   "text": "米国防長官、政府閉鎖ならウクライナ支援停止の草案メモ　米報道",
+   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+  },
+  {
+   "date": "2026-12-08T22:13",
+   "text": "ドイツ東部の州で「極右」とされるAfDから州首相選出　戦後初",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673"
+  },
+  {
+   "date": "2026-12-08T22:07",
+   "text": "トランプ大統領「政府閉鎖なら米軍移動」と主張　日本にも影響か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
   },
   {
    "date": "2026-12-08T19:10",
    "text": "小学校の授業で児童に「踏み絵」　岡山市教委が処分など検討",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88599"
-  },
-  {
-   "date": "2026-12-08T18:14",
-   "text": "広島の森下暢仁投手、FAでソフトバンクへの移籍を発表",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88477"
   },
   {
    "date": "2026-12-08T16:04",
@@ -79,11 +94,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88332"
   },
   {
-   "date": "2026-12-08T14:46",
-   "text": "米政府の予算期限が11日に迫る　政府機関の一部閉鎖を回避できるか",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88197"
-  },
-  {
    "date": "2026-12-08T14:22",
    "text": "サウジ主導の連合軍、リヤド狙ったフーシ派の弾道ミサイルを迎撃と発表",
    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
@@ -92,19 +102,74 @@ window.NEWS = {
    "date": "2026-12-08T14:01",
    "text": "カタールのLNG船、ホルムズ海峡で飛翔体を受け出火　乗組員は無事",
    "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43"
-  },
-  {
-   "date": "2026-12-08T13:56",
-   "text": "生後3か月の娘を揺さぶり大けがさせた疑い、40歳の父親を逮捕　東京",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88295"
-  },
-  {
-   "date": "2026-12-08T12:28",
-   "text": "東京都心の年間降水量2230ミリ、観測史上最多　88年ぶり更新",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88141"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "date": "2026-12-08T23:30",
+   "title": "中国の王毅外相、ロシア高官と会談　「日本の再軍備阻止」で一致と中国側発表",
+   "summary": "中国の王毅外相がロシア政府の高官と会談し、日本の「再軍備」の企てを阻止するとの認識で一致したと、中国側が発表した。日中関係の悪化が続くなかでの発表となった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88670"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-08T23:28",
+   "title": "ゴルフの習慣と健康寿命の関連は　日本プロゴルフ協会などが調査開始",
+   "summary": "ゴルフと健康寿命の関連を検証する調査を、日本プロゴルフ協会などが始めた。ことしの調査では、ゴルフの習慣がある人は身体機能や社会参加への意識などが高い傾向がみられたという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88683"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T22:44",
+   "title": "富国生命、学資保険などの預かり金残高も漏えい　不正アクセスの調査で判明",
+   "summary": "富国生命は、不正アクセスによる個人情報の漏えいについて調査した結果、学資保険などの預かり金の残高も漏えいしていたと発表した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88680"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08T22:42",
+   "title": "共同通信、20代記者を諭旨解雇　他社記事の盗用と発言のねつ造",
+   "summary": "共同通信社は、新潟支局の20代の記者が他の報道機関の記事を盗用し、取材相手の発言もねつ造していたとして、諭旨解雇の懲戒処分にしたと発表した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88678"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T22:40",
+   "title": "モンベル、個人情報のべ約439万件が漏えい　クレジットカード番号の一部も",
+   "summary": "アウトドア用品大手のモンベルは、自社サイトへの不正アクセスにより、会員などの個人情報がのべ約439万件漏えいしたと発表した。クレジットカード番号の一部も含まれるという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-08T22:15",
+   "title": "米国防長官、政府閉鎖ならウクライナ支援を停止する草案メモ　米報道",
+   "summary": "アメリカのヘグセス国防長官が、予算が成立せず政府機関が閉鎖された場合にウクライナ支援を止め、欧州から部隊を撤退させる内容の草案メモを作成したと、米メディアのポリティコが報じた。",
+   "source": "Just Security（ポリティコ報道の要約）",
+   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T22:13",
+   "title": "ドイツ東部の州で「ドイツのための選択肢」から州首相　極右とされる政党で戦後初",
+   "summary": "ドイツ東部ザクセン・アンハルト州の議会で8日、州首相を決める投票があり、「ドイツのための選択肢（AfD）」のジークムント議員が賛成多数で選ばれた。AfDは一部の州で極右団体に認定されている。「極右」とされる政党からの州首相選出は第2次世界大戦後初めて。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T22:07",
+   "title": "トランプ大統領、政府閉鎖なら「米軍移動」を主張　日本への影響も焦点",
+   "summary": "アメリカのトランプ大統領は、与野党の対立で政府機関が閉鎖された場合、世界各地に駐留する米軍を移動させざるを得ないと主張した。日本にも影響が及ぶのか、発言の真意が注目されている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
+  },
   {
    "cat": "economy",
    "date": "2026-12-08T19:43",
@@ -186,6 +251,14 @@ window.NEWS = {
    "url": "https://www.euronews.com/2026/12/08/portuguese-police-foil-plot-to-smuggle-three-tonnes-of-cocaine-in-ambulances"
   },
   {
+   "cat": "ai",
+   "date": "2026-12-08T17:38",
+   "title": "OpenAIとAnthropic、AIの進歩の速さを示す指標を初公表　減速の基準は一致せず",
+   "summary": "OpenAIとAnthropicが、自社のAIモデルの進歩の度合いを示す指標を初めて公表した。ただ、何を単位に測るかや、どの水準で開発を減速させるかについて両社の見解は一致していない。",
+   "source": "AFP通信（デイリー・サバフ）",
+   "url": "https://www.dailysabah.com/business/economy/openai-anthropic-unveil-ai-speedometers-but-no-brakes"
+  },
+  {
    "cat": "local",
    "date": "2026-12-08T17:29",
    "title": "宮崎県、暑さに強いスイートピーの新品種を披露",
@@ -226,14 +299,6 @@ window.NEWS = {
    "url": "https://www.gamespark.jp/article/2026/12/08/175800.html"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-08T15:32",
-   "title": "ID管理基盤「Josys」、不正アクセスで停止のサービスを一部再開",
-   "summary": "ジョーシスは8日正午から、不正アクセスを受けて止めていたID管理基盤「Josys」を、機能と接続元を絞って段階的に再開しました。外部アプリとの連携に使うアクセスキーが盗まれた可能性があります。影響を受けた企業の数は公表していません。",
-   "source": "Impress Watch",
-   "url": "https://www.watch.impress.co.jp/docs/news/2162877.html"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-08T15:00",
    "title": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　一転して強盗殺人罪を認定",
@@ -243,28 +308,12 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "politics",
-   "date": "2026-12-08T14:46",
-   "title": "米政府の予算期限、11日に迫る　一部閉鎖を回避できるか",
-   "summary": "アメリカ政府の当面の予算が12月11日に期限を迎える。議会の調整によって政府機関の一部閉鎖を避けられるかが焦点となっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88197"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-08T14:22",
    "title": "サウジ主導の連合軍、リヤド狙った弾道ミサイルを迎撃と発表　フーシ派が発射",
    "summary": "サウジアラビア主導の連合軍は、イエメンのフーシ派が首都リヤドに向けて発射した弾道ミサイルを迎撃したと発表した。一方、米国のバンス副大統領は、ホルムズ海峡付近の米軍への脅威は大規模な戦闘作戦を正当化するものではないとの認識を示した。",
    "source": "ガルフ・ニュース",
    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-08T14:08",
-   "title": "東京メトロ、丸ノ内線で自動運転の実証試験　運転免許のない係員での運行めざす",
-   "summary": "東京メトロは8日、未明に丸ノ内線で行った自動運転の実証試験の様子を公開した。運転士の免許を持たない係員だけでも列車を運行できる、新たな仕組みの導入を目指している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88251"
   },
   {
    "cat": "conflict",
@@ -290,14 +339,6 @@ window.NEWS = {
    "summary": "東京都内の自宅で、生後3か月の娘を赤ちゃん用のいすごと持ち上げて揺さぶるなどし、脳に大けがをさせたとして、40歳の父親が傷害の疑いで逮捕された。捜査関係者への取材で分かった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88295"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T13:51",
-   "title": "新築マンションの投機的な売買抑制、自民税調で議論　慎重な配慮求める声も",
-   "summary": "来年度の税制改正に向け、自民党の税制調査会は新築マンションの投機目的の売買を抑える税制措置について意見を交わした。取引の抑制を求める意見の一方、一定の配慮が必要だとする意見も出た。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88293"
   },
   {
    "cat": "local",
@@ -461,14 +502,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88024"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-08T05:33",
-   "title": "防衛費の水準「日本が主体的に判断」　政府、与党との調整を加速へ",
-   "summary": "安保関連3文書の改定作業が進む中、アメリカのヘグセス国防長官が日本は防衛費を増やすべきだとの考えを示した。政府は、水準はあくまで日本が主体的に決めるとの立場で、与党との調整を急ぐ方針だ。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88023"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-08T05:04",
    "title": "バドミントンのアン・セヨン、4年連続で世界連盟の年間最優秀選手に",
@@ -490,8 +523,7 @@ window.NEWS = {
    "title": "食料品の消費税減税法案、国民・公明の賛同にメド立たず　無所属議員にも働きかけ",
    "summary": "食料品の消費税減税の関連法案をめぐり、自民党が国民民主党と公明党に協力を求めているが、両党は法案の修正などが必要だとしており、賛同を得られるメドは立っていない。与党側は無所属の議員などにも働きかけている。法案は9日に参議院の特別委員会で質疑が行われる予定。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022"
   },
   {
    "cat": "conflict",
@@ -502,28 +534,12 @@ window.NEWS = {
    "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-08",
-   "title": "陸自隊員の「私的訓練」死亡、小泉防衛相「個別事案の捜査」と回答控える",
-   "summary": "小泉防衛相は8日の閣議後会見で、陸上自衛隊員が私的な訓練に参加後に死亡したとの報道について、捜査に関わるとして回答を控えました。そのうえで冥福を祈り、判明した事実関係に基づいて適切に対応する考えを示しました。",
-   "source": "共同通信（デイリースポーツ）",
-   "url": "https://www.daily.co.jp/society/national/2026/12/08/0021115294.shtml"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-08",
    "title": "ロシア、ドローン129機でウクライナ攻撃　11州で被害、1人死亡",
    "summary": "ウクライナ側によると、ロシア軍は8日にかけての夜間、ドローン129機で攻撃し、このうち96機が無力化されました。発電施設や変電所などを含め11州で被害が出て、ヘルソンで1人が死亡、ポルタワでは集合住宅への攻撃で8人がけがをしました。",
    "source": "h.ua・LB.ua",
    "url": "https://en.h.ua/2026/12/08/russia-launches-129-drones-at-ukraine"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-07T21:53",
-   "title": "AIが見つけた暗号の弱点、対象の方式は未公表　耐量子の米標準には影響なし",
-   "summary": "OpenAIとAnthropicの未公開AIモデルの検証で見つかった暗号の弱点について、両社は影響を受ける方式や発見の詳細を伏せている。米政府に報告し、公開時期を調整中という。米国の標準機関NISTが定めた耐量子暗号の標準には影響しないとしている。",
-   "source": "Help Net Security",
-   "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
   },
   {
    "cat": "sports",
@@ -541,14 +557,6 @@ window.NEWS = {
    "source": "ビジネス+IT",
    "url": "https://www.sbbit.jp/article/cont1/189098",
    "top": true
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-07T19:15",
-   "title": "暖冬傾向の予測でも大雪のリスク　大学や国の研究チームが2023年の大雪を分析",
-   "summary": "車の立ち往生などが相次いだ2023年の大雪について、大学や国の研究チームが分析結果をまとめた。温暖化で海水温が高くなっていたところに北極並みの寒気が流れ込み、雪雲が発達したとみられる。暖冬傾向の予測でも大雪のリスクはあるとしている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87753"
   },
   {
    "cat": "intl",
@@ -631,14 +639,6 @@ window.NEWS = {
    "summary": "ホワイトハウスとのAI合意に署名したOpenAI、Anthropic、グーグル、メタ、エヌビディア、スペースXの6社が、12月31日までに外部の安全監査人を起用することになった。社内の安全監視チームの設置も同じ期限で、取り組みは法的義務ではなく自主的なものとされる。",
    "source": "The Next Web",
    "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-07",
-   "title": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
-   "summary": "イランの革命防衛隊と軍は7日、ホルムズ海峡で石油タンカー計4隻が機雷に触れて炎上したと発表した。内訳は革命防衛隊の発表が3隻、軍の発表が1隻。いずれもイラン側の発表で、第三者機関による確認は伝えられていない。",
-   "source": "ブリュッセル・タイムズ",
-   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz"
   },
   {
    "cat": "ai",
