@@ -1,27 +1,27 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-08T14:52:49+09:00",
+ "updated": "2026-12-08T17:53:11+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "59,456.78",
-   "change": "-166.58",
-   "up": false,
-   "note": "12/8 後場寄り付き"
+   "value": "60,012.33",
+   "change": "+388.97",
+   "up": true,
+   "note": "12/8 終値"
   },
   {
    "name": "TOPIX",
-   "value": "3,877.75",
-   "change": "-15.13",
-   "up": false,
-   "note": "12/8 後場寄り付き"
+   "value": "3,893.24",
+   "change": "+0.36",
+   "up": true,
+   "note": "12/8 終値"
   },
   {
    "name": "ドル/円",
-   "value": "160.31",
-   "change": "-0.34",
+   "value": "160.52",
+   "change": "-0.13",
    "up": false,
-   "note": "12/8 10:00 東京（前日比）"
+   "note": "12/8 17:00 東京（前日比）"
   },
   {
    "name": "NYダウ",
@@ -39,14 +39,29 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-08T17:22",
+   "text": "那覇の国際通り付近で火災、消火活動続く　午後5時時点でけが人の情報なし",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88473"
+  },
+  {
+   "date": "2026-12-08T16:04",
+   "text": "日経平均が反発、388円高の6万12円　3営業日ぶりに6万円台",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801001133/"
+  },
+  {
+   "date": "2026-12-08T15:48",
+   "text": "「グラブル」緊急メンテ終了時刻が未定に　別経路の不正アクセス判明",
+   "url": "https://www.gamespark.jp/article/2026/12/08/175800.html"
+  },
+  {
+   "date": "2026-12-08T15:00",
+   "text": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　富山地裁",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88332"
+  },
+  {
    "date": "2026-12-08T14:46",
    "text": "米政府の予算期限が11日に迫る　政府機関の一部閉鎖を回避できるか",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88197"
-  },
-  {
-   "date": "2026-12-08T14:31",
-   "text": "日本郵政と日本郵便の合併、藤井総務相「検討は望ましい」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88306"
   },
   {
    "date": "2026-12-08T14:22",
@@ -54,19 +69,14 @@ window.NEWS = {
    "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
   },
   {
-   "date": "2026-12-08T14:06",
-   "text": "富山の交番襲撃、差し戻し裁判で主文後回し　富山地裁",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88288"
+   "date": "2026-12-08T14:01",
+   "text": "カタールのLNG船、ホルムズ海峡で飛翔体を受け出火　乗組員は無事",
+   "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43"
   },
   {
    "date": "2026-12-08T13:56",
    "text": "生後3か月の娘を揺さぶり大けがさせた疑い、40歳の父親を逮捕　東京",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88295"
-  },
-  {
-   "date": "2026-12-08T12:55",
-   "text": "日経平均、後場は166円安の5万9456円で開始　下げ幅を縮小",
-   "url": "https://www.zaikei.co.jp/article/20261208/881152.html"
   },
   {
    "date": "2026-12-08T12:28",
@@ -92,19 +102,74 @@ window.NEWS = {
    "date": "2026-12-08T09:19",
    "text": "7〜9月期GDP改定値、年率0.8％減に下方修正",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88105"
-  },
-  {
-   "date": "2026-12-08T06:58",
-   "text": "NYダウ3日続落、340ドル安の5万420ドルで終了　AI関連に売り",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801000248/"
-  },
-  {
-   "date": "2026-12-08T06:35",
-   "text": "【大雨】西・東日本で大気が非常に不安定　伊豆諸島で非常に激しい雨",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88090"
   }
  ],
  "articles": [
+  {
+   "cat": "local",
+   "date": "2026-12-08T17:29",
+   "title": "宮崎県、暑さに強いスイートピーの新品種を披露",
+   "summary": "宮崎県は8日、特産のスイートピーの新品種を披露しました。開発したのは2品種で、暑さに強いことなどが特長です。県は産地の発展につながると期待しています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88496"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-08T17:26",
+   "title": "NASA、次世代宇宙望遠鏡の初画像を公開　広い範囲を高精細に観測",
+   "summary": "NASAは7日、今年8月に打ち上げた次世代の宇宙望遠鏡で撮影した画像を初めて公開しました。広い範囲を高い精度で観測できるのが特徴で、宇宙の謎の解明にどこまで迫れるか注目されています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88408"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-08T17:22",
+   "title": "那覇の国際通り付近で火災　平和通りのアーケードに煙、消火活動続く",
+   "summary": "8日午後4時すぎ、那覇市牧志の国際通り周辺の建物で火事があり、消防が消火にあたっています。午後5時の時点でけが人の情報はなく、警察と消防が逃げ遅れた人がいないか確認しています。近くの平和通りのアーケードには一時煙が充満し、通行止めになりました。",
+   "source": "NHK・琉球新報",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88473"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-08T17:01",
+   "title": "ガザで豪雨、洪水と避難が拡大　スーダンではドローン攻撃で民間人に死傷者",
+   "summary": "国連人道問題調整事務所（OCHA）は、ガザ地区で雨が降り始めてから550件を超える洪水対応にあたったと発表しました。スーダンの西コルドファン州では2件のドローン攻撃があり、民間人数十人が死傷したと現地の情報源が伝えています。",
+   "source": "国連ニュース（ヨーロピアン・スティング）",
+   "url": "https://europeansting.com/2026/12/08/world-news-in-brief-heavy-rains-in-gaza-hunger-worsens-in-yemen-drone-attacks-in-sudan/"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-08T16:04",
+   "title": "日経平均が反発、終値6万12円　3営業日ぶりに6万円台を回復",
+   "summary": "8日の東京株式市場で、日経平均株価は前日より388円97銭高い6万12円33銭で取引を終えました。朝方は前日の米ハイテク株安を受けて下落しましたが、AI・半導体関連の銘柄が買い戻されました。TOPIXは0.36ポイント高い3893.24でした。",
+   "source": "共同通信（OANDA）",
+   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026120801001133/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T15:48",
+   "title": "「グラブル」の緊急メンテ、終了時刻が未定に　別の侵入経路の不正アクセスが判明",
+   "summary": "Cygamesは8日、「グランブルーファンタジー」の緊急メンテナンスについて、午後5時としていた終了予定を未定に変更しました。サーバーを運用するNHNテコラスが、当初とは別の経路による不正アクセスを確認したためです。「ウマ娘」などもメンテナンス中で、情報漏えいの有無は分かっていません。",
+   "source": "Game*Spark",
+   "url": "https://www.gamespark.jp/article/2026/12/08/175800.html"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-08T15:32",
+   "title": "ID管理基盤「Josys」、不正アクセスで停止のサービスを一部再開",
+   "summary": "ジョーシスは8日正午から、不正アクセスを受けて止めていたID管理基盤「Josys」を、機能と接続元を絞って段階的に再開しました。外部アプリとの連携に使うアクセスキーが盗まれた可能性があります。影響を受けた企業の数は公表していません。",
+   "source": "Impress Watch",
+   "url": "https://www.watch.impress.co.jp/docs/news/2162877.html"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-08T15:00",
+   "title": "富山の交番襲撃、差し戻し審で元自衛官に死刑判決　一転して強盗殺人罪を認定",
+   "summary": "2018年に富山市の交番で警察官を刺殺し、奪った拳銃で警備員を射殺したとして強盗殺人などの罪に問われた30歳の元自衛官に、富山地裁は8日、求刑どおり死刑を言い渡しました。最初の一審は強盗殺人罪の成立を認めず無期懲役としましたが、名古屋高裁が事実誤認を理由に破棄し、審理を差し戻していました。",
+   "source": "NHK・KSB瀬戸内海放送（ANN）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88332",
+   "top": true
+  },
   {
    "cat": "politics",
    "date": "2026-12-08T14:46",
@@ -138,12 +203,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88251"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-08T14:06",
-   "title": "富山の交番襲撃、差し戻し裁判で主文後回し　元自衛官の被告に判決",
-   "summary": "8年前に富山市の交番で警察官が殺害され、奪われた拳銃で警備員も殺害された事件の差し戻し裁判で、富山地裁は8日、主文を冒頭で述べず判決理由の説明から始めた。元自衛官の被告は強盗殺人などの罪に問われている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88288"
+   "cat": "conflict",
+   "date": "2026-12-08T14:01",
+   "title": "カタールのLNG船、ホルムズ海峡で飛翔体を受け出火　乗組員は無事",
+   "summary": "英国海事貿易作戦センターによると、カタールの液化天然ガス（LNG）運搬船がオマーンのハサブ北東沖で正体不明の飛翔体を受け、火災が起きました。乗組員は無事と伝えられています。数時間前には同じ海域で原油タンカーも被弾していました。",
+   "source": "News Minimalist（ヒンドゥスタン・タイムズの要約）",
+   "url": "https://www.newsminimalist.com/articles/qatari-lng-tanker-catches-fire-after-strike-in-strait-of-hormuz-1eda2b43",
+   "top": true
   },
   {
    "cat": "tech",
@@ -178,28 +244,21 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88206"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-08T12:55",
-   "title": "日経平均、後場は166円安で開始　午前から下げ幅を縮小",
-   "summary": "8日の東京株式市場で、日経平均株価の午後の取引は前日比166円58銭安の5万9456円78銭で始まった。午前の終値より下げ幅が縮まった。TOPIXは15.13ポイント安の3877.75だった。",
-   "source": "財経新聞（フィスコ）",
-   "url": "https://www.zaikei.co.jp/article/20261208/881152.html"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-08T12:45",
-   "title": "和歌山の新宮と田辺で12月初の夏日　近畿で季節外れの暖かさ",
-   "summary": "近畿地方は8日、午前中から気温が上がり、和歌山県の新宮市と田辺市栗栖川で25度以上の夏日となった。どちらも12月の夏日は統計開始以来初めてで、体調管理への注意が呼びかけられている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88264"
-  },
-  {
    "cat": "disaster",
    "date": "2026-12-08T12:28",
    "title": "東京都心の年間降水量2230ミリ、観測史上最多に　88年ぶりに記録更新",
    "summary": "東京都心の今年の降水量が7日までに2230ミリに達し、年間の観測記録を88年ぶりに塗り替えた。前線や低気圧の影響で、各地で曇りや雨の日が続いている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88141"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88141",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-08T12:21",
+   "title": "立憲民主党、「民主改革の会」に再結集へ向けた協議を呼びかけへ",
+   "summary": "立憲民主党は、党出身の衆議院議員が設立した「民主改革の会」に対し、再結集に向けた協議を呼びかける方針を確認しました。衆参両院に所属議員がいる体制で政権と向き合う必要があるとしています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88235"
   },
   {
    "cat": "crime",
@@ -210,12 +269,28 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88232"
   },
   {
+   "cat": "ai",
+   "date": "2026-12-08T12:19",
+   "title": "YouTube、完全AI生成の楽曲をサブスク収益の分配対象から除外へ　配信は継続",
+   "summary": "YouTubeは、すべてAIで生成された楽曲を音楽サブスクリプションの収益分配から順次外すと発表しました。対象の曲の配信は続けます。参加アーティストの歌声をAIでまねたコンテンツを検出するツールも順次提供します。",
+   "source": "財経新聞",
+   "url": "https://www.zaikei.co.jp/article/20261208/881122.html"
+  },
+  {
    "cat": "disaster",
    "date": "2026-12-08T12:10",
    "title": "高知市で夏日、各地で20度超　12月に10月並みの暖かさ",
    "summary": "8日は高気圧に覆われて太平洋側を中心に晴れ、高知市で夏日となった。ほかの各地でも気温が20度を超え、10月並みの季節外れの暖かさとなっている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88142"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-08T12:08",
+   "title": "北海道余市町で住宅火災、1人死亡　1人けが",
+   "summary": "8日朝、北海道余市町の住宅で火事があり、焼け跡から1人が遺体で見つかりました。別の1人がけがをして病院に運ばれています。この家に住む70代の女性と連絡が取れておらず、警察が詳しく調べています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88249"
   },
   {
    "cat": "crime",
@@ -351,8 +426,7 @@ window.NEWS = {
    "title": "【速報】陸自の20代3等陸尉、「私的訓練」参加後に死亡　鞭や竹刀で集団暴行の疑い、長野県警が傷害致死視野に捜査",
    "summary": "長野県松本市の山中で9月20日前後の数日間、陸上自衛隊の隊員や元隊員らが「私的な訓練」と称する集まりを開き、参加した弘前駐屯地（青森県）所属の20代の男性3等陸尉が、青森県に戻った数日後に死亡していたことが分かった。鞭や竹刀を使った集団暴行を受けた可能性があり、長野県警が傷害致死容疑などを視野に捜査し、防衛省も事実関係の確認を進めている。",
    "source": "読売新聞オンライン（Yahoo!ニュース）・NHK",
-   "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2",
-   "top": true
+   "url": "https://news.yahoo.co.jp/articles/6686e7f8f95592f54ede17e01d14d0f7b77050e2"
   },
   {
    "cat": "politics",
@@ -362,14 +436,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88022",
    "top": true
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-08T02:30",
-   "title": "南アフリカの港湾、サイバー攻撃で停止したコンテナターミナルを段階的に再開",
-   "summary": "南アフリカの国営港湾運営会社は7日、サイバー攻撃の影響で止まっていたコンテナターミナルの再開を始めた。運用システムへの接続は回復し、残る施設も段階的に再開する。現時点でデータ流出を示す証拠はないとしている。",
-   "source": "AP通信（ABCニュース）",
-   "url": "https://abcnews.com/Technology/wireStory/south-africas-ports-operator-races-restore-container-terminal-138727471"
   },
   {
    "cat": "conflict",
@@ -404,28 +470,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88019"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-07T21:50",
-   "title": "高市首相、支援金の対象は「年収上限480万円程度を想定」　消費税減税めぐり",
-   "summary": "食料品の消費税減税をめぐり、高市首相は、支援金の対象となる年収の上限を480万円程度と想定していると述べた。国会は今週会期末を迎え、与野党の動きが慌ただしくなっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87991"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-07T21:48",
    "title": "ウクライナ軍総司令官「夏以降、人的損失が減少」　徹底抗戦の継続を強調",
    "summary": "ウクライナ軍の総司令官は、今年の夏以降、軍の人的損失が減ったとの認識を示した。ロシア軍の前進を食い止めているとして、徹底抗戦を続ける考えを強調した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88018"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-07T21:30",
-   "title": "「ウマ娘」などCygamesの5作品が緊急メンテ　管理会社のサーバーに不正アクセスの痕跡",
-   "summary": "Cygamesは7日、「ウマ娘 プリティーダービー」や「グランブルーファンタジー」など5作品で緊急メンテナンスを行いました。サーバーを管理するNHNテコラスが、第三者による不正アクセスの痕跡を確認したためです。NHNテコラスは、侵入経路の特定と遮断は済ませたとしています。",
-   "source": "AUTOMATON",
-   "url": "https://automaton-media.com/articles/newsjp/20261207-483249/"
   },
   {
    "cat": "economy",
@@ -442,15 +492,6 @@ window.NEWS = {
    "summary": "西武ホールディングスは7日、会員組織「SEIBU PRINCE CLUB」の約286万人分の個人情報が不正アクセスで漏えいしたと発表した。対象には氏名や住所、電話番号、メールアドレスなどが含まれる。ログインパスワードとクレジットカード番号は含まれないとしている。",
    "source": "ビジネス+IT",
    "url": "https://www.sbbit.jp/article/cont1/189098",
-   "top": true
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-07T19:27",
-   "title": "前線は8日にかけ停滞　九州・中国地方などで激しい雨の見込み、警戒を",
-   "summary": "前線が8日にかけて停滞し、九州や中国地方などで激しい雨が降る見込みだ。九州北部では6日に大雨となっており、地盤の緩んでいる所がある。土砂災害に警戒し、最新の気象情報や避難情報を確認してほしい。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87443",
    "top": true
   },
   {
@@ -550,14 +591,6 @@ window.NEWS = {
    "url": "https://ryukyushimpo.jp/kyodo/entry-5629808.html"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-07T10:12",
-   "title": "ホルムズ海峡付近のF16墜落、別の米軍機が誤って目標として捕捉か　米中央軍",
-   "summary": "米中央軍は、4日にホルムズ海峡付近でF16戦闘機が墜落した原因について、別の米軍機が誤って攻撃目標として捕捉したためとみられると公表した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87496"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-07T09:54",
    "title": "卓球の混合団体W杯、日本は準優勝　決勝で中国に敗れる",
@@ -600,29 +633,12 @@ window.NEWS = {
    "url": "https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"
   },
   {
-   "cat": "ai",
-   "date": "2026-12-07",
-   "title": "Cohere、音声認識AI「Transcribe 2」を公開　小型版も、14言語に対応",
-   "summary": "AI企業のCohereが、音声を文字に起こすモデル「Transcribe 2」と小型版「Nano」を公開した。どちらもダウンロードして使えるオープンソースで、14言語に対応する。小型版は日常の端末で動かすことを想定している。",
-   "source": "The Neuron",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-07",
-   "title": "ロシアの夜間攻撃で4人死亡、数十人負傷　ウクライナ首相が発表",
-   "summary": "ウクライナの首相は、ロシアによる夜間攻撃で4人が死亡し、子どもを含む数十人が負傷したと発表しました。ウクライナ空軍は、飛来したドローン114機のうち88機を撃墜または無力化したとしています。クリビーリフでは集合住宅にドローンが直撃しました。",
-   "source": "アナドル通信",
-   "url": "https://www.aa.com.tr/en/eurasia/ukraine-says-4-killed-dozens-injured-in-russian-overnight-attacks/4150390"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-07",
    "title": "イラン側「ホルムズ海峡でタンカー4隻が機雷に触れ炎上」と発表",
    "summary": "イランの革命防衛隊と軍は7日、ホルムズ海峡で石油タンカー計4隻が機雷に触れて炎上したと発表した。内訳は革命防衛隊の発表が3隻、軍の発表が1隻。いずれもイラン側の発表で、第三者機関による確認は伝えられていない。",
    "source": "ブリュッセル・タイムズ",
-   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz",
-   "top": true
+   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz"
   },
   {
    "cat": "ai",
@@ -641,22 +657,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261206de87343",
    "top": true
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-06T14:03",
-   "title": "京都で「寛永行幸」400年の再現行列　京都御苑から二条城へ、華やかな装束で練り歩く",
-   "summary": "江戸時代初期の1626年、後水尾天皇が二条城へ出向いた「寛永行幸」から400年を記念し、6日に京都市内で再現行列が行われた。華やかな装束をまとった参加者が京都御苑から二条城までを練り歩いた。",
-   "source": "京都新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/45f4024645110dd3b4c492caafe2ba05b33cdeed"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-06T10:00",
-   "title": "インフルエンザ“だらだら流行”続く　流行入りから3か月、急拡大せず長期化",
-   "summary": "今季のインフルエンザは、流行入りから約3か月がたっても患者が急増せず、低い水準でだらだらと続く異例の推移となっている。年末年始は人の移動が増えるため、手洗いや換気、体調不良時の無理な外出を控えるなど基本的な対策を続けたい。",
-   "source": "読売新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/7d49a9541fd85f84e494474c249475db34612e4f"
   },
   {
    "cat": "intl",
