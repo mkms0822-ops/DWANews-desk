@@ -1,13 +1,13 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-09T14:46:42+09:00",
+ "updated": "2026-12-09T17:45:50+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "59,296.51",
-   "change": "-715.82",
+   "value": "59,354.99",
+   "change": "-657.34",
    "up": false,
-   "note": "12/9 後場寄り"
+   "note": "12/9 終値"
   },
   {
    "name": "TOPIX",
@@ -18,10 +18,10 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "160.70〜80円台",
-   "change": "ほぼ横ばい",
+   "value": "161.22円",
+   "change": "+0.5円前後（円安）",
    "up": true,
-   "note": "12/9 12:56時点"
+   "note": "12/9 17時時点"
   },
   {
    "name": "NYダウ",
@@ -32,6 +32,26 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-09T16:36",
+   "text": "北朝鮮が弾道ミサイルの可能性あるものを発射　すでに落下と推定",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89050"
+  },
+  {
+   "date": "2026-12-09T16:07",
+   "text": "JAL・ANAなど航空各社でシステム障害　全国で欠航や遅れ相次ぐ",
+   "url": "https://news.yahoo.co.jp/articles/cb6996ac39c45b20ecaa085918bef61ad352d3d7"
+  },
+  {
+   "date": "2026-12-09T15:30",
+   "text": "日経平均、大引けは657円安の5万9354円　半導体株に売り",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612090910"
+  },
+  {
+   "date": "2026-12-09T15:00",
+   "text": "トランプ氏側近ハセット氏、FRBに利下げ要求メールと報道",
+   "url": "https://www.jiji.com/jc/article?k=2026120900778&g=int"
+  },
   {
    "date": "2026-12-09T14:06",
    "text": "JAL、羽田など複数空港で搭乗・保安検査システムに不具合　復旧めど立たず",
@@ -46,11 +66,6 @@ window.NEWS = {
    "date": "2026-12-09T13:23",
    "text": "宮城2遺体、遺棄の日の朝に容疑者の車が山へ向かう姿　防犯カメラに",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88855"
-  },
-  {
-   "date": "2026-12-09T12:56",
-   "text": "日経平均、後場は715円安で始まる　半導体株に売り続く",
-   "url": "https://www.zaikei.co.jp/article/20261209/881361.html"
   },
   {
    "date": "2026-12-09T12:04",
@@ -87,31 +102,25 @@ window.NEWS = {
    "date": "2026-12-09T07:15",
    "text": "仏マクロン大統領、原子炉8基の追加建設を表明　電力需要増に対応",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88741"
-  },
-  {
-   "date": "2026-12-09T07:09",
-   "text": "パキスタンがアフガニスタンを越境攻撃　30人以上死亡と発表",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88726"
-  },
-  {
-   "date": "2026-12-09T06:18",
-   "text": "防衛費の財源、当面は増税しない案を政府内で検討",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
-  },
-  {
-   "date": "2026-12-09T06:17",
-   "text": "食料品の消費税減税法案、与党が11日の採決を模索",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701"
   }
  ],
  "articles": [
   {
-   "cat": "tech",
-   "date": "2026-12-09T14:06",
-   "title": "JAL、羽田など複数空港で保安検査・搭乗口のシステムに不具合　復旧めど立たず",
-   "summary": "日本航空によると、9日午後0時半ごろから羽田をはじめ国内の複数の空港で、保安検査場や搭乗口のシステムに不具合が起きている。羽田では一部の自動チェックイン機を止め、係員の手作業で対応している。",
+   "cat": "politics",
+   "top": true,
+   "date": "2026-12-09T16:36",
+   "title": "北朝鮮が弾道ミサイルの可能性あるものを発射　防衛省「すでに落下と推定」",
+   "summary": "防衛省は9日夕方、北朝鮮から弾道ミサイルの可能性があるものが日本海に向けて発射されたと発表した。すでに落下したとみられ、政府は日本への影響や詳しい飛行状況について情報収集を進めている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88940"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261209de89050"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-09T15:30",
+   "title": "日経平均、大引けは657円安の5万9354円　半導体株安とFOMC前の警戒感",
+   "summary": "9日の東京株式市場で日経平均株価は大幅に反落し、終値は前日比657円34銭安の5万9354円99銭だった。米国の半導体株安を受けて東京エレクトロンやアドバンテストが売られ、2銘柄で600円超押し下げた。",
+   "source": "株探",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612090910"
   },
   {
    "cat": "economy",
@@ -128,14 +137,6 @@ window.NEWS = {
    "summary": "宮城県七ヶ宿町の山中で女性2人の遺体が見つかった事件で、横浜市の女子高校生の遺体を遺棄した疑いで34歳の容疑者が再逮捕された。防犯カメラには、遺棄されたとみられる日の朝に容疑者の車が現場の山へ向かう様子が映っていた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88855"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-09T12:56",
-   "title": "日経平均、後場は715円安で始まる　半導体株への売りが続く",
-   "summary": "9日後場の日経平均は前日比715円安の5万9296円で取引が始まった。東京エレクトロンやアドバンテスト、キオクシアHDなど半導体関連が下げを主導し、東エレク1銘柄で指数を約366円押し下げた午前の流れが続いている。",
-   "source": "財経新聞（フィスコ）",
-   "url": "https://www.zaikei.co.jp/article/20261209/881361.html"
   },
   {
    "cat": "local",
@@ -296,8 +297,7 @@ window.NEWS = {
    "title": "食料品の消費税減税法案、与党が11日の採決を模索　会期末へ攻防",
    "summary": "食料品の消費税減税に関する法案について、与党は9日の質疑で参議院の審議時間が十分に積み上がるとして、11日の採決を目指しています。野党は一段の審議や党首討論の開催を求める構えで、会期末に向けて駆け引きが激しくなりそうです。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88701"
   },
   {
    "cat": "crime",
@@ -339,6 +339,30 @@ window.NEWS = {
    "source": "ユーロニュース・ザ・ナショナル",
    "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
    "top": true
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "JAL・ANAなど国内航空各社でシステム障害　JALは復旧も欠航・遅れ続く",
+   "summary": "9日昼過ぎから日本航空の保安検査場や搭乗口のシステムに不具合が出て、全日空やソラシドエア、エア・ドゥなどでも障害が確認された。JALのシステムは復旧したが、全国の国内線で欠航や遅れが相次ぎ混乱が続いた。",
+   "source": "関西テレビ（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/cb6996ac39c45b20ecaa085918bef61ad352d3d7"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-09",
+   "title": "ハセット氏がFRBに利下げ求めるメール　トランプ氏は「世界一低く」と主張",
+   "summary": "トランプ大統領の側近ハセット氏が、FRBに利下げを求めるメールを送っていたと米メディアが報じた。トランプ氏は米国の金利を世界で最も低くすべきだと改めて主張しており、FRBの独立性をめぐる議論が続きそうだ。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026120900778&g=int"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-09",
+   "title": "鶴岡で「大黒様のお歳夜」　ハタハタ不漁でも伝統の膳を守る",
+   "summary": "山形県鶴岡市で、大黒様に豆料理やハタハタを供えて豊作や商売繁盛を願う「大黒様のお歳夜」が行われた。ハタハタは記録的な不漁となっているが、地元の人たちは伝統を途切れさせたくないと準備を続けた。",
+   "source": "YBC山形放送（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/26fb8293bbfff24fd7bb2b8f6f9313ea8d425759"
   },
   {
    "cat": "conflict",
@@ -414,14 +438,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
   },
   {
-   "cat": "economy",
-   "date": "2026-12-08T19:43",
-   "title": "中国の貿易黒字、11月までで1兆1500億ドル余り　輸出拡大続く",
-   "summary": "中国のことし1月から11月までの貿易黒字が1兆1500億ドル余り、日本円でおよそ185兆円になりました。輸出の拡大が続いているためで、年間で過去最大だった去年を上回る見通しです。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88507"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-08T18:21",
    "title": "甲子園球場、「銀傘」拡張へ照明塔の撤去始まる",
@@ -460,14 +476,6 @@ window.NEWS = {
    "summary": "OpenAIとAnthropicが、自社のAIモデルの進歩の度合いを示す指標を初めて公表した。ただ、何を単位に測るかや、どの水準で開発を減速させるかについて両社の見解は一致していない。",
    "source": "AFP通信（デイリー・サバフ）",
    "url": "https://www.dailysabah.com/business/economy/openai-anthropic-unveil-ai-speedometers-but-no-brakes"
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-08T17:29",
-   "title": "宮崎県、暑さに強いスイートピーの新品種を披露",
-   "summary": "宮崎県は8日、特産のスイートピーの新品種を披露しました。開発したのは2品種で、暑さに強いことなどが特長です。県は産地の発展につながると期待しています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88496"
   },
   {
    "cat": "medical",
@@ -543,28 +551,12 @@ window.NEWS = {
    "url": "https://aiweekly.co/alerts/anthropics-alpge-claims-claude-aided-abc-vojta-proofs"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-08T12:20",
-   "title": "小泉防衛相、妻・滝川クリステルさんの人身事故で被害者と家族に謝罪",
-   "summary": "小泉防衛相は8日の閣議後会見で、妻の滝川クリステルさんが6日に起こした人身事故について、被害者とその家族に謝罪した。救助にあたった人たちへの感謝も述べた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88232"
-  },
-  {
    "cat": "ai",
    "date": "2026-12-08T12:19",
    "title": "YouTube、完全AI生成の楽曲をサブスク収益の分配対象から除外へ　配信は継続",
    "summary": "YouTubeは、すべてAIで生成された楽曲を音楽サブスクリプションの収益分配から順次外すと発表しました。対象の曲の配信は続けます。参加アーティストの歌声をAIでまねたコンテンツを検出するツールも順次提供します。",
    "source": "財経新聞",
    "url": "https://www.zaikei.co.jp/article/20261208/881122.html"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-08T12:08",
-   "title": "北海道余市町で住宅火災、1人死亡　1人けが",
-   "summary": "8日朝、北海道余市町の住宅で火事があり、焼け跡から1人が遺体で見つかりました。別の1人がけがをして病院に運ばれています。この家に住む70代の女性と連絡が取れておらず、警察が詳しく調べています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88249"
   },
   {
    "cat": "intl",
@@ -622,14 +614,6 @@ window.NEWS = {
    "summary": "サッカー女子の最新の世界ランキングで、日本代表は前回と同じ5位だった。11日に行われるワールドカップブラジル大会の組み合わせ抽選では、上位8チームが入る「ポット1」に入る。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261207de88019"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-07T18:40",
-   "title": "駅ホーム突き落とし事件、中国外務省「誰も見たくない悲劇」　反日教育は否定",
-   "summary": "先月、東京・中央区の駅のホームで女子大学生が突き落とされて死亡し、中国籍の容疑者が逮捕された事件について、中国外務省の報道官が遺憾の意を示した。一方で「反日教育」は存在しないと主張した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87941"
   },
   {
    "cat": "economy",
