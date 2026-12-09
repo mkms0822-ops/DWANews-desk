@@ -46,6 +46,24 @@
   "archived": "2026-12-09"
  },
  {
+  "cat": "tech",
+  "date": "2026-12-09T08:18",
+  "title": "EU、AWSとマイクロソフトのAzureをデジタル市場法の規制対象に指定",
+  "summary": "EUは、アマゾンのAWSとマイクロソフトのAzureを、デジタル市場法で特別な義務を負う「ゲートキーパー」に指定しました。対応までの期間は6か月で、アマゾンは異議を申し立てるとしています。",
+  "source": "ボストン・レポート（米）",
+  "url": "https://thebostonreport.com/2026/12/08/evening-briefing-december-8-2026",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-09T07:42",
+  "title": "米財務長官「イランのGDPは1年で25％縮小」　制裁の効果を強調",
+  "summary": "アメリカのベッセント財務長官は、イランのGDPが1年間で25％縮小する見通しだと主張しました。イランを孤立させるための一連の経済制裁が効果を上げていると強調しています。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736",
+  "archived": "2026-12-10"
+ },
+ {
   "cat": "disaster",
   "date": "2026-12-09T07:29",
   "title": "洪水や干ばつを議論する「国連水会議」、UAEで開幕",
@@ -91,6 +109,15 @@
   "archived": "2026-12-09"
  },
  {
+  "cat": "tech",
+  "date": "2026-12-09T05:08",
+  "title": "JR山手線に自動運転導入へ　2035年ごろまでに運転士なし目指す",
+  "summary": "JR東日本は、山手線で自動運転の導入を進め、2035年ごろまでに運転士が乗務しない運行を目指すと発表しました。実現すれば、都市部の主要路線では世界初だとしています。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
+  "archived": "2026-12-10"
+ },
+ {
   "cat": "politics",
   "date": "2026-12-09T04:54",
   "title": "東京と地方の税収格差、法人事業税の再分配割合を引き上げへ調整",
@@ -98,6 +125,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88694",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-09T04:49",
+  "title": "北海道新聞記者の拘束、弁護士の不服申し立てをモスクワの裁判所が却下",
+  "summary": "ロシアの治安機関に拘束されている北海道新聞の記者をめぐり、弁護士が拘束と勾留を不服として申し立てていましたが、モスクワの裁判所はこれを退けました。NHKが9日早朝に伝えました。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725",
+  "archived": "2026-12-10"
  },
  {
   "cat": "economy",
@@ -170,6 +206,15 @@
   "source": "Just Security（ポリティコ報道の要約）",
   "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-08T22:07",
+  "title": "トランプ大統領、政府閉鎖なら「米軍移動」を主張　日本への影響も焦点",
+  "summary": "アメリカのトランプ大統領は、与野党の対立で政府機関が閉鎖された場合、世界各地に駐留する米軍を移動させざるを得ないと主張した。日本にも影響が及ぶのか、発言の真意が注目されている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649",
+  "archived": "2026-12-10"
  },
  {
   "cat": "tech",
@@ -971,6 +1016,15 @@
   "source": "AsiaOne",
   "url": "https://www.asiaone.com/world/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-across-south",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "local",
+  "date": "2026-12-07T12:53",
+  "title": "大阪・海遊館でラッコ4頭の公開始まる　アラスカ州で保護",
+  "summary": "大阪市港区の水族館「海遊館」で7日、米アラスカ州で保護されたラッコ4頭の公開が始まった。国内で公開されているラッコはこれまで1頭だけだった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261207de87642",
+  "archived": "2026-12-10"
  },
  {
   "cat": "politics",

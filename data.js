@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-09T23:45:09+09:00",
+ "updated": "2026-12-10T02:46:26+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,16 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-10",
+   "text": "ロシアの裁判所、北海道新聞記者の勾留を3カ月延長",
+   "url": "https://www.jiji.com/jc/article?k=2026121000013&g=flash&m=rss"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "ロシアのエネ施設攻撃でウクライナ2都市が全域停電　数十万人に影響",
+   "url": "https://news.yahoo.co.jp/articles/4fbfb58a658880962d96f5eb8534e759e44e76c0"
+  },
   {
    "date": "2026-12-09T19:57",
    "text": "東京電力EP、外部サービスに不正アクセス　最大91万人分の個人情報漏えいの恐れ",
@@ -92,19 +102,17 @@ window.NEWS = {
    "date": "2026-12-09T11:52",
    "text": "石川・中能登町の児童クラブで異臭、子どもら8人搬送",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88846"
-  },
-  {
-   "date": "2026-12-09T11:17",
-   "text": "名古屋市千種区で住宅火災　男性1人が意識不明で搬送",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88778"
-  },
-  {
-   "date": "2026-12-09T06:52",
-   "text": "青森・岩手で最大震度4の地震　関東・静岡でも震度1",
-   "url": "https://www.at-s.com/snews/article/ats/1865384.html"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "date": "2026-12-10",
+   "title": "ロシアの裁判所、北海道新聞記者の勾留を3カ月延長",
+   "summary": "ロシアで拘束されている北海道新聞の記者について、現地の裁判所が勾留期間を3カ月延ばす判断をした。弁護士による不服申し立てが退けられたのに続く措置で、日本政府は早期の解放を求めている。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026121000013&g=flash&m=rss"
+  },
   {
    "cat": "medical",
    "date": "2026-12-09T20:10",
@@ -300,28 +308,12 @@ window.NEWS = {
    "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-08-spacex-tesla-merger-talks-end-anthropic-curbs-cryptography-research/"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-09T08:18",
-   "title": "EU、AWSとマイクロソフトのAzureをデジタル市場法の規制対象に指定",
-   "summary": "EUは、アマゾンのAWSとマイクロソフトのAzureを、デジタル市場法で特別な義務を負う「ゲートキーパー」に指定しました。対応までの期間は6か月で、アマゾンは異議を申し立てるとしています。",
-   "source": "ボストン・レポート（米）",
-   "url": "https://thebostonreport.com/2026/12/08/evening-briefing-december-8-2026"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-09T08:15",
    "title": "NYダウ反発、終値は318ドル高の5万738ドル　ハイテク株に買い戻し",
    "summary": "8日のニューヨーク株式市場でダウ平均は反発し、前日より318ドル19セント高い5万738ドル80セントで取引を終えました。ソフトウエアなどハイテク株が買い戻され、ナスダックも上昇しました。円相場は1ドル＝160円78銭で引けています。",
    "source": "フィスコ（Investing.com）",
    "url": "https://jp.investing.com/news/forex-news/article-1783724"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-09T07:42",
-   "title": "米財務長官「イランのGDPは1年で25％縮小」　制裁の効果を強調",
-   "summary": "アメリカのベッセント財務長官は、イランのGDPが1年間で25％縮小する見通しだと主張しました。イランを孤立させるための一連の経済制裁が効果を上げていると強調しています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88736"
   },
   {
    "cat": "intl",
@@ -378,22 +370,6 @@ window.NEWS = {
    "summary": "来年度からの防衛費の財源をめぐり、政府内で当面は増税をしない案が出ています。税収の増加や歳入・歳出の改革で見通しをつけ、必要になれば改めて検討するという内容です。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-09T05:08",
-   "title": "JR山手線に自動運転導入へ　2035年ごろまでに運転士なし目指す",
-   "summary": "JR東日本は、山手線で自動運転の導入を進め、2035年ごろまでに運転士が乗務しない運行を目指すと発表しました。実現すれば、都市部の主要路線では世界初だとしています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-09T04:49",
-   "title": "北海道新聞記者の拘束、弁護士の不服申し立てをモスクワの裁判所が却下",
-   "summary": "ロシアの治安機関に拘束されている北海道新聞の記者をめぐり、弁護士が拘束と勾留を不服として申し立てていましたが、モスクワの裁判所はこれを退けました。NHKが9日早朝に伝えました。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88725"
   },
   {
    "cat": "conflict",
@@ -453,6 +429,46 @@ window.NEWS = {
    "url": "https://www.townnews.co.jp/0603/2026/12/09/865701.html"
   },
   {
+   "cat": "politics",
+   "date": "2026-12-09",
+   "title": "イスラエル国会、ネタニヤフ政権が推した裁判官人事の法律を撤廃",
+   "summary": "イスラエル国会は、ネタニヤフ首相側が後押ししてきた裁判官の選任に関する法律を撤廃した。司法の独立をめぐって国内で長く対立が続いてきた制度で、政権運営への影響が注目される。",
+   "source": "アルジャジーラ",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-09",
+   "title": "ロシアがエネルギー施設への攻撃を強化　ウクライナ2都市で全域停電",
+   "summary": "ロシア軍によるエネルギー施設への攻撃で、ウクライナ東部のドニプロと北部のチェルニヒウで市全域が停電した。地元当局によると数十万人が影響を受け、冬場の電力供給への懸念が強まっている。",
+   "source": "ロイター",
+   "url": "https://news.yahoo.co.jp/articles/4fbfb58a658880962d96f5eb8534e759e44e76c0"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "オーストラリアのSNS禁止法、TikTokが初の罰金対象に",
+   "summary": "16歳未満のSNS利用を制限するオーストラリアの法律をめぐり、TikTokが初めて罰金を科される企業となった。各国が子どものSNS規制を検討する中、運用の行方が注目されている。",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-09",
+   "title": "メタ、EUのターゲティング広告禁止をめぐる裁判で敗訴",
+   "summary": "EUの裁判所は、個人データを使ったターゲティング広告の禁止措置に対するメタの訴えを退けた。欧州での広告事業の見直しを迫られる可能性がある。",
+   "source": "Investing.com（ロイター）",
+   "url": "https://www.investing.com/news/stock-market-news/eu-court-dismisses-meta-challenge-against-eu-ban-on-targeted-advertising-5075632"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-09",
+   "title": "福島・浪江町の避難指示、2027年度末までに解除へ",
+   "summary": "東京電力福島第一原発事故で浪江町に残る避難指示について、2027年度末までに解除する方針が示された。帰還に向けた生活環境の整備が課題となる。",
+   "source": "ジャパンタイムズ",
+   "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/namie-fukushima-evacuation-order/"
+  },
+  {
    "cat": "tech",
    "date": "2026-12-08T22:40",
    "title": "モンベル、個人情報のべ約439万件が漏えい　クレジットカード番号の一部も",
@@ -468,14 +484,6 @@ window.NEWS = {
    "summary": "ドイツ東部ザクセン・アンハルト州の議会で8日、州首相を決める投票があり、「ドイツのための選択肢（AfD）」のジークムント議員が賛成多数で選ばれた。AfDは一部の州で極右団体に認定されている。「極右」とされる政党からの州首相選出は第2次世界大戦後初めて。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261208de88673"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-08T22:07",
-   "title": "トランプ大統領、政府閉鎖なら「米軍移動」を主張　日本への影響も焦点",
-   "summary": "アメリカのトランプ大統領は、与野党の対立で政府機関が閉鎖された場合、世界各地に駐留する米軍を移動させざるを得ないと主張した。日本にも影響が及ぶのか、発言の真意が注目されている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88649"
   },
   {
    "cat": "sports",
@@ -630,14 +638,6 @@ window.NEWS = {
    "summary": "日銀が17・18日の金融政策決定会合で、政策金利を1.25%から1.5%へ引き上げる公算が大きいとロイターが関係筋の話として伝えた。実施されれば今年3回目の利上げで、1995年以来の水準となる。",
    "source": "ロイター（ニューズウィーク日本版）",
    "url": "https://www.newsweekjapan.jp/articles/-/342446"
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-07T12:53",
-   "title": "大阪・海遊館でラッコ4頭の公開始まる　アラスカ州で保護",
-   "summary": "大阪市港区の水族館「海遊館」で7日、米アラスカ州で保護されたラッコ4頭の公開が始まった。国内で公開されているラッコはこれまで1頭だけだった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261207de87642"
   },
   {
    "cat": "economy",
