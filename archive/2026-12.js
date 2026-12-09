@@ -1,6 +1,33 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "economy",
+  "date": "2026-12-10T04:10",
+  "title": "FRB、0.25％の利上げを決定　政策金利は4.00〜4.25％に",
+  "summary": "米連邦準備制度理事会（FRB）は9日まで開いた金融政策会合で、政策金利の誘導目標を0.25％引き上げ4.00〜4.25％とした。市場予想どおりの決定で、2027年末の金利見通しの中央値は4.625％。ウォーシュ議長は会見でドル相場や住宅市場の動向に言及した。",
+  "source": "みんかぶ",
+  "url": "https://fx.minkabu.jp/news/386719",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-09T19:11",
+  "title": "広島の歯科医院で2人死亡　患者の男が院長を拳銃で撃ち、その後自殺か",
+  "summary": "広島市安佐南区の歯科医院で男性2人が死亡した事件で、警察は患者の男が院長を拳銃で撃って殺害し、その後に自殺した可能性があるとみて調べている。第三者が関与した形跡はないとされ、拳銃の入手経路や動機の解明が焦点となる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88760",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-09T19:09",
+  "title": "陸自隊員が「私的訓練」後に死亡　「精神力を鍛えるため」と説明",
+  "summary": "長野県で陸上自衛隊の20代の隊員が「私的な訓練」に参加した後に死亡した問題で、訓練は精神力を鍛える目的だったと説明されていることがわかった。警察は集団で暴行が加えられた疑いもあるとみて、当時の状況を詳しく調べている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de89220",
+  "archived": "2026-12-10"
+ },
+ {
   "cat": "tech",
   "date": "2026-12-09T14:06",
   "title": "JAL、羽田など複数空港で保安検査・搭乗口のシステムに不具合　復旧めど立たず",
@@ -26,6 +53,15 @@
   "source": "ザイFX！・ウエルスアドバイザー",
   "url": "https://zai.diamond.jp/articles/-/500452",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-09T11:17",
+  "title": "名古屋市千種区で住宅火災　男性1人が意識不明で搬送",
+  "summary": "9日、名古屋市千種区の住宅で火事がありました。火元の住宅から男性1人が救助されましたが、意識不明の状態で病院に運ばれました。NHKが午前11時すぎに伝えた時点で、消防が消火活動を続けています。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88778",
+  "archived": "2026-12-10"
  },
  {
   "cat": "crime",
@@ -71,6 +107,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261209de88728",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-09T07:15",
+  "title": "フランス、原子炉8基を追加建設へ　AIなどの電力需要増に対応",
+  "summary": "フランスのマクロン大統領は8日、すでに計画している6基に加えて、さらに8基の原子炉を建設する方針を明らかにしました。AIの普及などに伴う電力需要の増加に対応する狙いです。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261209de88741",
+  "archived": "2026-12-10"
  },
  {
   "cat": "crime",
@@ -161,6 +206,15 @@
   "source": "関西テレビ（Yahoo!ニュース）",
   "url": "https://news.yahoo.co.jp/articles/cb6996ac39c45b20ecaa085918bef61ad352d3d7",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-09",
+  "title": "イスラエル国会、ネタニヤフ政権が推した裁判官人事の法律を撤廃",
+  "summary": "イスラエル国会は、ネタニヤフ首相側が後押ししてきた裁判官の選任に関する法律を撤廃した。司法の独立をめぐって国内で長く対立が続いてきた制度で、政権運営への影響が注目される。",
+  "source": "アルジャジーラ",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law",
+  "archived": "2026-12-10"
  },
  {
   "cat": "politics",
@@ -278,6 +332,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261208de88575",
   "archived": "2026-12-09"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-08T18:21",
+  "title": "甲子園球場、「銀傘」拡張へ照明塔の撤去始まる",
+  "summary": "甲子園球場で8日、照明塔を撤去する作業が本格的に始まりました。暑さ対策などのため、スタンドを覆う屋根「銀傘」を広げる工事の一環です。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261208de88491",
+  "archived": "2026-12-10"
  },
  {
   "cat": "local",
