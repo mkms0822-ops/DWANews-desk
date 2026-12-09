@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-09T20:46:45+09:00",
+ "updated": "2026-12-09T23:45:09+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -99,9 +99,9 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88778"
   },
   {
-   "date": "2026-12-09T10:45",
-   "text": "米コミック作家フランク・ミラーさん死去、69歳　「シン・シティ」など",
-   "url": "https://www.cnn.co.jp/showbiz/35256055.html"
+   "date": "2026-12-09T06:52",
+   "text": "青森・岩手で最大震度4の地震　関東・静岡でも震度1",
+   "url": "https://www.at-s.com/snews/article/ats/1865384.html"
   }
  ],
  "articles": [
@@ -354,6 +354,14 @@ window.NEWS = {
    "summary": "パキスタン政府は、アフガニスタンにある武装組織の拠点を攻撃し、30人以上が死亡したと発表しました。今月パキスタン国内で起きた鉱山関連施設の襲撃に関わった人物などを殺害したと主張しています。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261209de88726"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-09T06:52",
+   "title": "青森・岩手で震度4の地震　関東や静岡でも震度1",
+   "summary": "9日午前6時52分ごろ、青森県と岩手県で最大震度4の揺れを観測する地震がありました。東京都や神奈川県、千葉県、静岡県東部などでも震度1を観測しました。",
+   "source": "静岡新聞",
+   "url": "https://www.at-s.com/snews/article/ats/1865384.html"
   },
   {
    "cat": "medical",
