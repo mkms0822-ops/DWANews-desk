@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-10T22:38+09:00",
+ "updated": "2026-12-11T05:41+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,8 +39,48 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-11T05:32",
+   "text": "【速報】イスラエル議会が新政権を信任　ネタニヤフ首相退任",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
+  },
+  {
+   "date": "2026-12-11T05:22",
+   "text": "芥川賞の候補作5作品発表　3人が初の候補",
+   "url": "https://news.web.nhk/newsweb#1211-2"
+  },
+  {
+   "date": "2026-12-11T05:19",
+   "text": "プーチン大統領、ウクライナ東部州の掌握に自信示す",
+   "url": "https://news.web.nhk/newsweb#1211-3"
+  },
+  {
+   "date": "2026-12-11T05:01",
+   "text": "ノーベル平和賞授賞式　ピレイ氏「正義こそが平和に不可欠」",
+   "url": "https://news.web.nhk/newsweb#1211-4"
+  },
+  {
+   "date": "2026-12-11T04:43",
+   "text": "トランプ大統領、中国との貿易摩擦の「休戦」延長の意向",
+   "url": "https://news.web.nhk/newsweb#1211-5"
+  },
+  {
+   "date": "2026-12-11T01:43",
+   "text": "全国銀行協会、約8000人分の借入額情報が漏えいのおそれ",
+   "url": "https://news.web.nhk/newsweb#1211-6"
+  },
+  {
+   "date": "2026-12-11T01:35",
+   "text": "硤合憲三さんにノーベル化学賞のメダル授与",
+   "url": "https://news.web.nhk/newsweb#1211-7"
+  },
+  {
+   "date": "2026-12-11T01:21",
+   "text": "楽天証券、156万件余の情報漏えいの可能性",
+   "url": "https://news.web.nhk/newsweb#1211-8"
+  },
+  {
    "date": "2026-12-10T19:48",
-   "text": "【速報】北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
+   "text": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
    "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1"
   },
   {
@@ -62,57 +102,81 @@ window.NEWS = {
    "date": "2026-12-10T16:17",
    "text": "青山学院大・原晋監督、来月の箱根駅伝を最後に退任へ",
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#hara"
-  },
-  {
-   "date": "2026-12-10T16:13",
-   "text": "陸自隊員死亡「病院に行きたくないと言われた」と参加者が説明",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89599"
-  },
-  {
-   "date": "2026-12-10T16:11",
-   "text": "北朝鮮が弾道ミサイルの可能性があるもの発射　防衛省",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623"
-  },
-  {
-   "date": "2026-12-10T15:40",
-   "text": "食料品の消費税減税法案、あす首相に質疑　自民・立民が合意",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#taxbill"
-  },
-  {
-   "date": "2026-12-10T15:30",
-   "text": "日経平均459円高の5万9814円で反発　TOPIXも上昇",
-   "url": "https://kabutan.jp/news/marketnews/?b=n202612100892"
-  },
-  {
-   "date": "2026-12-10T15:10",
-   "text": "出光興産のカーシェアに不正アクセス　個人情報が漏えい",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#idemitsu"
-  },
-  {
-   "date": "2026-12-10T14:14",
-   "text": "消費税減税の影響受ける外食に、政府が7%分の割引クーポン支援策",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#coupon"
-  },
-  {
-   "date": "2026-12-10T13:41",
-   "text": "民改、立民と再結集に向けた協議に入る方針を確認",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#minkai"
-  },
-  {
-   "date": "2026-12-10T12:50",
-   "text": "ホンダ新社長に49歳の四竈氏",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#honda"
   }
  ],
  "articles": [
+  {
+   "cat": "intl",
+   "date": "2026-12-11T05:32",
+   "title": "イスラエル議会が新政権を信任　ネタニヤフ首相退任",
+   "summary": "イスラエル議会は10日、アイゼンコット氏を首相とする新政権を賛成多数で信任した。ネタニヤフ首相は退任した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-11T05:22",
+   "title": "芥川賞の候補作5作品発表　3人が初の候補",
+   "summary": "芥川賞の候補作5作品が発表され、3人が初めて候補となった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-2"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11T05:19",
+   "title": "プーチン大統領、ウクライナ東部州の掌握に自信示す",
+   "summary": "ロシアのプーチン大統領は、侵攻5年を前にウクライナ東部の州の掌握に自信を示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-3"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-11T05:01",
+   "title": "ノーベル平和賞授賞式　ピレイ氏「正義こそが平和に不可欠」",
+   "summary": "ノーベル平和賞の授賞式で、ピレイ氏は平和には正義が欠かせないと訴えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-4"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-11T04:43",
+   "title": "トランプ大統領、中国との貿易摩擦の「休戦」延長の意向",
+   "summary": "アメリカのトランプ大統領は、中国との貿易摩擦の休戦を延長する意向を示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-5"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11T01:43",
+   "title": "全国銀行協会、約8000人分の借入額情報が漏えいのおそれ",
+   "summary": "全国銀行協会は、約8000人分の借入額の情報が漏えいしたおそれがあると明らかにした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-6"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-11T01:35",
+   "title": "硤合憲三さんにノーベル化学賞のメダル授与",
+   "summary": "不斉自己触媒反応を発見した硤合憲三さんに、ノーベル化学賞のメダルが授与された。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-7"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-11T01:21",
+   "title": "楽天証券、156万件余の情報漏えいの可能性",
+   "summary": "楽天証券は、不正アクセスにより156万件余りの情報が漏えいした可能性があると明らかにした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb#1211-8"
+  },
   {
    "cat": "conflict",
    "date": "2026-12-10T19:48",
    "title": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
    "summary": "防衛省によると、10日午後4時4分ごろと4時16分ごろに発射され、飛距離は約560kmと約590km。日本のEEZ外の日本海に落下したと推定され、航空機や船舶の被害は確認されていない。政府は北朝鮮に厳重に抗議した。",
    "source": "テレビ朝日系（ANN）",
-   "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1",
-   "top": true
+   "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1"
   },
   {
    "cat": "intl",
@@ -521,70 +585,6 @@ window.NEWS = {
    "summary": "衆院の議員定数削減法案をめぐり、自民党は参院での審議入りを求めたが立憲民主党と折り合わなかった。野党は消費税減税法案との並行審議を拒否しており、12日の会期末に向けて1週間程度の延長が確実との見方が与党内で出ている。",
    "source": "KSB瀬戸内海放送（ANN）",
    "url": "https://news.ksb.co.jp/ann/article/17103490"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-03T15:47",
-   "title": "ロシア国防省、ウクライナの無人機918機を撃墜と発表　2夜連続の大規模攻撃",
-   "summary": "ロシア国防省は3日、国内各地とクリミア半島上空で夜間にウクライナの無人機918機を撃墜したと発表した。ウクライナ側の大規模な無人機攻撃は2夜連続で、モスクワ周辺でも66機が迎撃され、ロストフ州では列車の運行に影響が出た。",
-   "source": "AFPBB News（AFP）",
-   "url": "https://www.afpbb.com/articles/-/3665483"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-03T15:36",
-   "title": "日経平均は977円高、6万1609円で6日続伸　約半年ぶり　今夜は日米財務相が会談",
-   "summary": "3日の東京株式市場で日経平均株価は前日比977円17銭高の6万1609円90銭と、6月以来約半年ぶりの6営業日続伸となった。米IT大手の設備投資計画を受けてAI関連への懸念が後退し、半導体などハイテク株に買いが広がった。円相場は1ドル＝160円台後半で推移。日本時間3日午後11時から片山財務相とベッセント米財務長官がオンラインで会談し、為替について意見を交わす見通し。",
-   "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-03T13:01",
-   "title": "熊本県で震度4の地震、M4.5　八代市・宇城市など　津波の心配なし",
-   "summary": "3日午後1時1分ごろ、熊本県熊本地方を震源とする地震があり、八代市、宇城市、美里町、西原村で震度4を観測した。震源の深さは約10キロ、地震の規模はマグニチュード4.5と推定される。長崎県雲仙市や熊本市南区、宮崎県の一部などでも震度3を観測した。この地震による津波の心配はない。",
-   "source": "日本気象協会 tenki.jp",
-   "url": "https://tenki.jp/forecaster/deskpart/2026/12/03/41527.html"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-03T12:44",
-   "title": "参院野党6党、消費減税と定数削減の「並行審議」認めず",
-   "summary": "会期末が12日に迫るなか、参院の野党6党の国対委員長が会談し、食料品の消費税減税関連法案と衆院定数削減法案を同時に審議することには応じないことで一致した。与党側にもこの方針を伝えた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261203de85511"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-03T11:00",
-   "title": "ホルムズ海峡でタンカーが機雷で爆発とイラン革命防衛隊　リヤドではミサイル破片で4人負傷",
-   "summary": "イラン革命防衛隊は、ホルムズ海峡で石油タンカーが機雷に触れて爆発・炎上したと発表した。同隊が認めていない南側の航路で海峡を出ようとしていたと主張している。サウジアラビアではフーシ派の巡航ミサイルを迎撃した際の破片がリヤドのビルに当たり、4人がけがをした。",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-03T10:14",
-   "title": "【速報】失効した運転免許証の個人情報を警察が不正流用、11府県警に拡大　神奈川は54署中53署",
-   "summary": "神奈川県警の警備部門が、更新時に回収した失効運転免許証の顔写真や住所などの個人情報を、公安捜査などの資料に無断で流用していた問題で、警察庁は3日、新潟・山梨・静岡・愛知・京都・大阪・兵庫・福岡・長崎・大分の10府県警でも2023年度以降に同様の行為があったと明らかにした。神奈川では全54署のうち、免許業務をしていない1署を除く53署で確認された。警察庁は個人情報保護法への理解が不十分だったとして、期間を区切らずに全国で調査を続け、得た個人情報は調査後にすべて削除する方針。",
-   "source": "テレビ朝日系（ANN）／共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/9431ffd038ce4d059ffc3a585ad2ca1beee41d7f"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-03T09:09",
-   "title": "【訃報】漫画家のつのだじろうさん死去、90歳　「恐怖新聞」「うしろの百太郎」",
-   "summary": "「恐怖新聞」「うしろの百太郎」などのホラー漫画で知られる漫画家のつのだじろうさんが2日、喉頭がんのため東京都渋谷区の病院で亡くなった。90歳。東京都出身。1955年にデビューし、梶原一騎さん原作の「空手バカ一代」もヒットさせた。弟で歌手のつのだ☆ひろさんが3日、自身のフェイスブックで訃報を伝えた。",
-   "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/808821f02e2cab2cb57f9c68779fec1edf4a6124"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-03T08:00",
-   "title": "【続報】ロシアの大規模攻撃、ウクライナ全土で24人死亡　キーウのドイツ大使館も被害",
-   "summary": "ロシアは2日、無人機とミサイルでウクライナ各地を攻撃し、内相によると全土で24人が死亡、90人が負傷した。キーウ州で10人、ハルキウのバスターミナルで6人が死亡し、キーウのドイツ大使館は窓ガラスが割れる被害を受けた。米国務長官はNATO会合で紛争拡大の危険に言及した。",
-   "source": "AFPBB News（AFP）",
-   "url": "https://www.afpbb.com/articles/-/3665359"
   }
  ]
 };

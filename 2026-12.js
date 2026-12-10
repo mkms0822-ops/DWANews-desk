@@ -1,6 +1,78 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "intl",
+  "date": "2026-12-11T05:32",
+  "title": "イスラエル議会が新政権を信任　ネタニヤフ首相退任",
+  "summary": "イスラエル議会は10日、アイゼンコット氏を首相とする新政権を賛成多数で信任した。ネタニヤフ首相は退任した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T05:22",
+  "title": "芥川賞の候補作5作品発表　3人が初の候補",
+  "summary": "芥川賞の候補作5作品が発表され、3人が初めて候補となった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-2",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T05:19",
+  "title": "プーチン大統領、ウクライナ東部州の掌握に自信示す",
+  "summary": "ロシアのプーチン大統領は、侵攻5年を前にウクライナ東部の州の掌握に自信を示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-3",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T05:01",
+  "title": "ノーベル平和賞授賞式　ピレイ氏「正義こそが平和に不可欠」",
+  "summary": "ノーベル平和賞の授賞式で、ピレイ氏は平和には正義が欠かせないと訴えた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-4",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-11T04:43",
+  "title": "トランプ大統領、中国との貿易摩擦の「休戦」延長の意向",
+  "summary": "アメリカのトランプ大統領は、中国との貿易摩擦の休戦を延長する意向を示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-5",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-11T01:43",
+  "title": "全国銀行協会、約8000人分の借入額情報が漏えいのおそれ",
+  "summary": "全国銀行協会は、約8000人分の借入額の情報が漏えいしたおそれがあると明らかにした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-6",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T01:35",
+  "title": "硤合憲三さんにノーベル化学賞のメダル授与",
+  "summary": "不斉自己触媒反応を発見した硤合憲三さんに、ノーベル化学賞のメダルが授与された。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-7",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-11T01:21",
+  "title": "楽天証券、156万件余の情報漏えいの可能性",
+  "summary": "楽天証券は、不正アクセスにより156万件余りの情報が漏えいした可能性があると明らかにした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb#1211-8",
+  "archived": "2026-12-11"
+ },
+ {
   "cat": "conflict",
   "date": "2026-12-10T19:48",
   "title": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
