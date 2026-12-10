@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-10T16:37+09:00",
+ "updated": "2026-12-10T22:38+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,6 +39,26 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-10T19:48",
+   "text": "【速報】北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
+   "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1"
+  },
+  {
+   "date": "2026-12-10T17:22",
+   "text": "韓国国会、最高裁長官の弾劾案を可決　職務停止に",
+   "url": "https://portal.sina.com.hk/news-intl/sina/2026/12/10/2012362/%E5%8D%97%E9%9F%93%E5%9C%8B%E6%9C%83%E8%A1%A8%E6%B1%BA%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7%E5%8B%95%E8%AD%B0%E6%A1%88/"
+  },
+  {
+   "date": "2026-12-10T15:30",
+   "text": "自民青年局、総裁選の党員投票年齢を18歳以上に引き下げ提言",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#youth"
+  },
+  {
+   "date": "2026-12-10T15:28",
+   "text": "自民作業チーム、首相の国会出席のあり方で意見交換",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89583"
+  },
+  {
    "date": "2026-12-10T16:17",
    "text": "青山学院大・原晋監督、来月の箱根駅伝を最後に退任へ",
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#hara"
@@ -50,7 +70,7 @@ window.NEWS = {
   },
   {
    "date": "2026-12-10T16:11",
-   "text": "【速報】北朝鮮が弾道ミサイルの可能性があるもの発射　防衛省",
+   "text": "北朝鮮が弾道ミサイルの可能性があるもの発射　防衛省",
    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623"
   },
   {
@@ -82,29 +102,26 @@ window.NEWS = {
    "date": "2026-12-10T12:50",
    "text": "ホンダ新社長に49歳の四竈氏",
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#honda"
-  },
-  {
-   "date": "2026-12-10T12:48",
-   "text": "「スクイーズ」加熱によるやけどに注意　消費者庁",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#squeeze"
-  },
-  {
-   "date": "2026-12-10T12:09",
-   "text": "広島の歯科医院で院長と患者死亡　銃創はそれぞれ1か所",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#hiroshima"
-  },
-  {
-   "date": "2026-12-10T12:05",
-   "text": "足利事件で再審無罪の菅家利和さん死去　80歳",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89448"
-  },
-  {
-   "date": "2026-12-10T09:27",
-   "text": "日本の探査機「みお」分離に成功　水星観測へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89362"
   }
  ],
  "articles": [
+  {
+   "cat": "conflict",
+   "date": "2026-12-10T19:48",
+   "title": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
+   "summary": "防衛省によると、10日午後4時4分ごろと4時16分ごろに発射され、飛距離は約560kmと約590km。日本のEEZ外の日本海に落下したと推定され、航空機や船舶の被害は確認されていない。政府は北朝鮮に厳重に抗議した。",
+   "source": "テレビ朝日系（ANN）",
+   "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1",
+   "top": true
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-10T17:22",
+   "title": "韓国国会、最高裁長官の弾劾案を可決　職務停止に",
+   "summary": "韓国国会は曹喜大（チョ・ヒデ）大法院長の弾劾訴追案を可決した。曹氏は直ちに職務停止となり、憲法裁判所が審理する。",
+   "source": "新浪香港",
+   "url": "https://portal.sina.com.hk/news-intl/sina/2026/12/10/2012362/%E5%8D%97%E9%9F%93%E5%9C%8B%E6%9C%83%E8%A1%A8%E6%B1%BA%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7%E5%8B%95%E8%AD%B0%E6%A1%88/"
+  },
   {
    "cat": "sports",
    "date": "2026-12-10T16:17",
@@ -127,8 +144,7 @@ window.NEWS = {
    "title": "北朝鮮が弾道ミサイルの可能性があるもの発射　防衛省",
    "summary": "防衛省は、北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表した。海上保安庁は船舶に対し、落下物を見つけても近づかないよう呼びかけている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623"
   },
   {
    "cat": "politics",
@@ -139,12 +155,28 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#taxbill"
   },
   {
+   "cat": "politics",
+   "date": "2026-12-10T15:30",
+   "title": "自民青年局、総裁選の党員投票年齢を18歳以上に引き下げ提言",
+   "summary": "自民党青年局は、総裁選挙の党員投票の年齢を18歳以上に引き下げるよう提言した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#youth"
+  },
+  {
    "cat": "economy",
    "date": "2026-12-10T15:30",
    "title": "日経平均459円高の5万9814円で反発　TOPIXも上昇",
    "summary": "10日の日経平均株価は前日比459円05銭高の5万9814円04銭で取引を終えた。TOPIXは23.72ポイント高の3894.61。",
    "source": "株探",
    "url": "https://kabutan.jp/news/marketnews/?b=n202612100892"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-10T15:28",
+   "title": "自民作業チーム、首相の国会出席のあり方で意見交換",
+   "summary": "自民党の国会改革の作業チームで、外交に専念できる環境を整えるべきだといった指摘が出た。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89583"
   },
   {
    "cat": "crime",
@@ -553,38 +585,6 @@ window.NEWS = {
    "summary": "ロシアは2日、無人機とミサイルでウクライナ各地を攻撃し、内相によると全土で24人が死亡、90人が負傷した。キーウ州で10人、ハルキウのバスターミナルで6人が死亡し、キーウのドイツ大使館は窓ガラスが割れる被害を受けた。米国務長官はNATO会合で紛争拡大の危険に言及した。",
    "source": "AFPBB News（AFP）",
    "url": "https://www.afpbb.com/articles/-/3665359"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-03T07:21",
-   "title": "ロシア、ウクライナ駐在の外交官にキーウからの退避を要求　英大使公邸の被害は「情報戦」と主張",
-   "summary": "ロシア大統領府の報道官は2日、大使館など民間施設を攻撃対象にするつもりはないとしながらも、ウクライナに駐在する外交官に退避を求めた。前日の攻撃でキーウの英国大使公邸が被害を受けたことについては「英国政府による情報戦の一環」と主張した。西側諸国の外交官は、ウクライナを国際的に孤立させる狙いがあるとみて、要求に応じていない。",
-   "source": "中央日報日本語版（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/001d56d744a626fb92d13cf5514c800dfbd8c3b2"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-03",
-   "title": "【訃報】元イエローキャブ社長の野田義治さん死去、80歳　グラビアアイドルブームの火付け役",
-   "summary": "グラビアアイドルブームの火付け役として知られる芸能事務所「イエローキャブ」の元社長で、サンズエンタテインメント社長の野田義治さんが3日、都内の病院で亡くなった。80歳。富山県出身。渡辺プロダクションでマネジャーを務めた後、イエローキャブで小池栄子さんやMEGUMIさん、佐藤江梨子さんらを育て、自らもテレビに出演して人気を集めた。11月中旬にはテレビ番組に元気な姿で出演していた。",
-   "source": "スポニチアネックス（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/1614cb4b15215cf1f4ee1dc14dc41f56d49a9d04"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-03",
-   "title": "乳児に暴行し死なせた疑い、同居の39歳の男を逮捕　山梨",
-   "summary": "山梨県で乳児に暴行を加えて死なせたとして、同居する39歳の男が警察に逮捕された。警察が当時の状況や詳しい経緯を調べている。",
-   "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/324ab4af53e63944ce7d92113cd8e244fd62863f"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-02T14:14",
-   "title": "「ルフィ」グループのトップに死刑求刑　狛江の強盗致死事件など、強盗致死での求刑は異例",
-   "summary": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、東京・狛江市で90歳の女性が死亡した事件などに指示役として関与したとして強盗致死などの罪に問われている特殊詐欺グループのトップの被告（42）に対し、検察は死刑を求刑した。検察側は「強盗集団を統率し、金さえ奪えれば人の死を意に介さなかった」と指摘。被告側は無罪などを主張している。判決は14日に言い渡される。",
-   "source": "テレビ朝日系（ANN）",
-   "url": "https://news.yahoo.co.jp/articles/fe78be9637f3ce6db0f83be933320f37f1d7a61d"
   }
  ]
 };

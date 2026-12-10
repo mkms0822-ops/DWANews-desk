@@ -1,6 +1,42 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "conflict",
+  "date": "2026-12-10T19:48",
+  "title": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
+  "summary": "防衛省によると、10日午後4時4分ごろと4時16分ごろに発射され、飛距離は約560kmと約590km。日本のEEZ外の日本海に落下したと推定され、航空機や船舶の被害は確認されていない。政府は北朝鮮に厳重に抗議した。",
+  "source": "テレビ朝日系（ANN）",
+  "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-10T17:22",
+  "title": "韓国国会、最高裁長官の弾劾案を可決　職務停止に",
+  "summary": "韓国国会は曹喜大（チョ・ヒデ）大法院長の弾劾訴追案を可決した。曹氏は直ちに職務停止となり、憲法裁判所が審理する。",
+  "source": "新浪香港",
+  "url": "https://portal.sina.com.hk/news-intl/sina/2026/12/10/2012362/%E5%8D%97%E9%9F%93%E5%9C%8B%E6%9C%83%E8%A1%A8%E6%B1%BA%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7%E5%8B%95%E8%AD%B0%E6%A1%88/",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-10T15:30",
+  "title": "自民青年局、総裁選の党員投票年齢を18歳以上に引き下げ提言",
+  "summary": "自民党青年局は、総裁選挙の党員投票の年齢を18歳以上に引き下げるよう提言した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#youth",
+  "archived": "2026-12-10"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-10T15:28",
+  "title": "自民作業チーム、首相の国会出席のあり方で意見交換",
+  "summary": "自民党の国会改革の作業チームで、外交に専念できる環境を整えるべきだといった指摘が出た。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261210de89583",
+  "archived": "2026-12-10"
+ },
+ {
   "cat": "sports",
   "date": "2026-12-10T16:17",
   "title": "青山学院大・原晋監督、来月の箱根駅伝を最後に退任へ",
