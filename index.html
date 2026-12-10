@@ -583,7 +583,7 @@ footer p{margin:0 0 6px;max-width:70em}
    <li>投稿する写真は、送信前にこの端末内で縮小します。</li>
    <li><b>アクセス集計</b>：サイトの改善のため、ページが表示された回数と、ボタン・リンクが押された回数（押された場所の名前のみ）を数えています。今日・今月すでに訪問したかどうかの印をこの端末内（localStorage）に保存し、訪問者数を数えるのに使います。氏名・メールアドレス・IPアドレスなど個人を特定する情報は記録しません。ブラウザの「トラッキング拒否」設定をオンにしている場合は数えません。</li></ul>
    <h4>4. 外部サービス</h4>
-   <ul><li>文字の表示に Google Fonts、記事投稿のログインに Google アカウント（Google Identity Services）、相場の表示に TradingView、地震・津波情報の表示に P2P地震情報（気象庁発表の中継）を利用しています。読み込みの際、IPアドレスなどの通信情報が各社に送られることがあります。</li>
+   <ul><li>文字の表示に Google Fonts、記事投稿のログインに Google アカウント（Google Identity Services）、相場の表示に TradingView、天気・上空の気温の表示に Open-Meteo、地震・津波情報の表示に P2P地震情報（気象庁発表の中継）を利用しています。読み込みの際、IPアドレスなどの通信情報が各社に送られることがあります。</li>
    <li>本サイトは GitHub Pages（および claude.ai の公開基盤）上で配信しており、アクセス記録が配信基盤側に残る場合があります。</li>
    <li>記事の「元記事を読む」から移動した先のサイトでの情報の扱いは、各サイトの方針に従います。</li></ul>
    <h4>5. 広告の配信について</h4>
@@ -3383,6 +3383,144 @@ if(location.hash==="#privacy")openM("privacy");
 if(location.hash==="#notify")openNotify();
 if(location.hash==="#org")openM("org");
 }
+</script>
+<style>
+#tornado-bar{margin:10px 16px 0;padding:14px 16px;border-radius:12px;background:#c4161c;color:#fff;border:3px solid #7f1d1d;font-size:16px;line-height:1.6}
+#tornado-bar strong{display:block;font-size:22px}#tornado-bar span{display:block}
+#tornado-bar[hidden]{display:none}
+.atm-line{font-size:15px;margin:8px 0}
+.atm-wrap{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:10px}
+.atm-tbl{border-collapse:collapse;width:100%;min-width:820px;font-size:14px;font-variant-numeric:tabular-nums}
+.atm-tbl th,.atm-tbl td{padding:7px 8px;border-bottom:1px solid #9ca3af;text-align:right;white-space:nowrap}
+.atm-tbl thead th{position:sticky;top:0;background:var(--bg);color:var(--ink);z-index:2}
+.atm-tbl tbody th{position:sticky;left:0;text-align:left;background:inherit}
+.atm-tbl td:nth-child(2){text-align:left;white-space:normal;min-width:150px}
+.atm-tbl small{display:block;font-weight:400;font-size:12px}
+.atm-key{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}.atm-key span{padding:3px 10px;border-radius:999px;border:1px solid #9ca3af}
+.atm-l3{background:#c4161c;color:#fff}.atm-l2{background:#ffb74d;color:#1a1a1a}.atm-l1{background:#fff176;color:#1a1a1a}.atm-l0{background:var(--bg);color:var(--ink)}.atm-l-1{background:#e5e7eb;color:#374151}
+</style>
+<script>
+/* 大気の状態・竜巻注意情報 */
+(()=>{
+const J='https://www.jma.go.jp/bosai/';
+const P='北海道:016000:43.06,141.35|青森県:020000:40.82,140.74|岩手県:030000:39.70,141.15|宮城県:040000:38.27,140.87|秋田県:050000:39.72,140.10|山形県:060000:38.24,140.36|福島県:070000:37.75,140.47|茨城県:080000:36.34,140.45|栃木県:090000:36.57,139.88|群馬県:100000:36.39,139.06|埼玉県:110000:35.86,139.65|千葉県:120000:35.60,140.12|東京都:130000:35.69,139.69|神奈川県:140000:35.45,139.64|新潟県:150000:37.90,139.02|富山県:160000:36.70,137.21|石川県:170000:36.59,136.63|福井県:180000:36.07,136.22|山梨県:190000:35.66,138.57|長野県:200000:36.65,138.18|岐阜県:210000:35.39,136.72|静岡県:220000:34.98,138.38|愛知県:230000:35.18,136.91|三重県:240000:34.73,136.51|滋賀県:250000:35.00,135.87|京都府:260000:35.02,135.76|大阪府:270000:34.69,135.52|兵庫県:280000:34.69,135.18|奈良県:290000:34.69,135.83|和歌山県:300000:34.23,135.17|鳥取県:310000:35.50,134.24|島根県:320000:35.47,133.05|岡山県:330000:34.66,133.93|広島県:340000:34.40,132.46|山口県:350000:34.19,131.47|徳島県:360000:34.07,134.56|香川県:370000:34.34,134.04|愛媛県:380000:33.84,132.77|高知県:390000:33.56,133.53|福岡県:400000:33.61,130.42|佐賀県:410000:33.25,130.30|長崎県:420000:32.74,129.87|熊本県:430000:32.79,130.74|大分県:440000:33.24,131.61|宮崎県:450000:31.91,131.42|鹿児島県:460100:31.56,130.56|沖縄県:471000:26.21,127.68'
+ .split('|').map(x=>{const[n,c,ll]=x.split(':'),[a,o]=ll.split(',').map(Number);return{n,c,a,o}});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const hm=d=>d?new Date(d).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'—';
+const get=(u,text)=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return text?r.text():r.json()});
+const S={obs:{},obsAt:null,up:{},upAt:null,ov:{},ovAt:0,tor:null,torAt:null};
+let table,obsKey='',stations,busy={};
+
+/* 竜巻注意情報 */
+async function tornado(){
+ try{
+  const list=await get(J+'information/data/r8/tornado.json');
+  const now=Date.now();
+  S.tor=list.filter(x=>x.infoType!=='取消'&&now-Date.parse(x.reportDatetime)<2*36e5&&now<Date.parse(x.validDatetime||x.validMap||0)||
+    x.infoType!=='取消'&&!x.validDatetime&&!x.validMap&&now-Date.parse(x.reportDatetime)<70*6e4);
+  S.torAt=now;S.torErr=false;
+ }catch(e){S.torErr=true;if(S.torAt&&now0()-S.torAt>10*6e4)S.tor=null}
+ draw();
+}
+const now0=()=>Date.now();
+const torPrefs=()=>new Set((S.tor||[]).flatMap(x=>(x.areaCodes||[x.areaCode]).map(c=>String(c).slice(0,2))));
+
+/* 府県天気概況の「大気の状態が不安定」 */
+async function overview(){
+ if(now0()-S.ovAt<5*6e4)return;S.ovAt=now0();
+ await Promise.all(P.map(async p=>{try{
+  const j=await get(J+'forecast/data/overview_forecast/'+p.c+'.json');
+  if(now0()-Date.parse(j.reportDatetime)>24*36e5){delete S.ov[p.c];return}
+  const t=(j.headlineText||'')+(j.text||''),hit=t.replace(/\s/g,'').split('。').find(s=>/大気の状態(が|は)?(非常に)?不安定/.test(s));
+  S.ov[p.c]={lv:!hit?0:hit.includes('非常に')?2:1,text:hit?hit+'。':'',at:j.reportDatetime};
+ }catch(e){delete S.ov[p.c]}}));
+ draw();
+}
+
+/* 地上気温（アメダス実況・10分ごと） */
+async function surface(){
+ const latest=(await get(J+'amedas/data/latest_time.txt',true)).trim();
+ if(latest===obsKey)return;
+ stations=stations||await get(J+'amedas/const/amedastable.json');
+ const key=latest.slice(0,19).replace(/[-:T]/g,'');
+ const map=await get(J+'amedas/data/map/'+key+'.json');
+ P.forEach(p=>{let best=null,min=1e9;
+  for(const id in map){const s=stations[id],t=map[id].temp;if(!s||!t||t[0]==null||t[1]!==0)continue;
+   const d=(s.lat[0]+s.lat[1]/60-p.a)**2+((s.lon[0]+s.lon[1]/60-p.o)*.82)**2;
+   if(d<min){min=d;best={t:t[0],name:s.kjName,alt:s.alt}}}
+  S.obs[p.c]=best});
+ obsKey=latest;S.obsAt=latest;draw();
+}
+
+/* 上空の気温（Open-Meteoの予報値を高度で内挿） */
+const LV=[1000,950,925,850,700,500];
+function at(h,i,m){
+ const a=LV.map(l=>[h['geopotential_height_'+l+'hPa']?.[i],h['temperature_'+l+'hPa']?.[i]]).filter(x=>x[0]!=null&&x[1]!=null);
+ for(let k=0;k<a.length-1;k++){const[z1,t1]=a[k],[z2,t2]=a[k+1];if(m<=z2)return t1+(t2-t1)*(m-z1)/(z2-z1)}
+ return null;
+}
+async function upper(){
+ if(S.upAt&&now0()-S.upAt<30*6e4)return;
+ const key=window.DWA_CONFIG?.OPEN_METEO_KEY;
+ const vars=LV.flatMap(l=>['temperature_'+l+'hPa','geopotential_height_'+l+'hPa']).join(',');
+ const j=await get('https://'+(key?'customer-':'')+'api.open-meteo.com/v1/forecast?latitude='+P.map(p=>p.a)+'&longitude='+P.map(p=>p.o)+'&hourly='+vars+'&forecast_hours=2&timezone=Asia%2FTokyo'+(key?'&apikey='+encodeURIComponent(key):''));
+ j.forEach((r,n)=>{const h=r.hourly;S.up[P[n].c]={h5:at(h,0,500),h15:at(h,0,1500),top:h.temperature_500hPa?.[0],time:h.time[0]}});
+ S.upAt=now0();draw();
+}
+
+function judge(p){
+ const s=S.obs[p.c],u=S.up[p.c],o=S.ov[p.c],why=[];let lv=0;
+ const up=(n,w)=>{lv=Math.max(lv,n);why.push(w)};
+ if(torPrefs().has(p.c.slice(0,2)))up(3,'竜巻注意情報');
+ if(o?.lv)up(o.lv+1,o.lv===2?'非常に不安定（気象台）':'不安定（気象台）');
+ const fresh=S.upAt&&now0()-S.upAt<2*36e5&&s&&u;
+ if(fresh&&u.top!=null){const d=s.t-u.top;if(d>=40)up(2,'上空との差40℃以上');else if(d>=35)up(1,'上空との差35℃以上')}
+ if(fresh&&u.h15!=null&&1500-s.alt>500&&(s.t-u.h15)/(1500-s.alt)*1000>=8.5)up(1,'下層の気温差が大きい');
+ const complete=fresh&&u.top!=null&&o;
+ return{lv:lv||(complete?0:-1),why};
+}
+const NAME={'-1':'データ不足','0':'目立つ兆候なし','1':'注意','2':'警戒','3':'危険'};
+const f=v=>v==null||isNaN(v)?'—':v.toFixed(1);
+
+function draw(){
+ const bar=$('tornado-bar'),tor=S.tor||[];
+ const names=x=>(x.areaTag||[]).map(a=>a.name).join('・');
+ bar.hidden=!tor.length;
+ bar.innerHTML=tor.length?'<strong>🌪 竜巻注意情報 発表中</strong><span>'+tor.map(x=>esc(x.headTitle||names(x))+'（'+hm(x.reportDatetime)+'発表）').join('／')+'</span><span>空の様子に注意し、雷や急な風の変化があれば頑丈な建物へ避難してください。</span>':'';
+ if(!$('atm-tor'))return;
+ $('atm-tor').innerHTML=S.torErr?'<p class="wx-note">竜巻注意情報を確認できません。<a href="'+J+'map.html#element=tornado&contents=information" target="_blank" rel="noopener">気象庁で確認</a>してください。</p>':
+  S.torAt?'<p class="atm-line">竜巻注意情報：'+(tor.length?'<b>発表中（上の赤いバー）</b>':'現在、発表はありません')+'（確認 '+hm(S.torAt)+'）</p>':'';
+ const bad=P.filter(p=>S.ov[p.c]?.lv),got=P.filter(p=>S.ov[p.c]).length;
+ const lv=bad.some(p=>S.ov[p.c].lv===2)?3:2;
+ $('atm-card').innerHTML=bad.length?'<div class="wx-warn-card wx-warn-lv'+lv+'"><h3>大気の状態が不安定な地域があります（'+bad.length+'都道府県）</h3>'+bad.map(p=>'<p class="wx-warn-row"><span class="wx-warn-label">'+p.n+(S.ov[p.c].lv===2?'（非常に不安定）':'')+'</span>　'+esc(S.ov[p.c].text)+'</p>').join('')+'</div>':
+  '<p class="atm-line">'+(got===47?'気象台の天気概況に「大気の状態が不安定」の記述はありません。':got?'確認できた'+got+'都道府県の天気概況に記述はありません（残りは未確認）。':'天気概況を確認できていません。')+'</p>';
+ $('atm-time').textContent='地上の実況 '+hm(S.obsAt)+'／上空の予報 '+hm(S.up[P[0].c]?.time&&S.up[P[0].c].time+'+09:00')+'の値';
+ table.innerHTML=P.map(p=>{const s=S.obs[p.c],u=S.up[p.c]||{},r=judge(p),t=s?.t,d=v=>t==null||v==null?null:t-v;
+  return '<tr class="atm-l'+r.lv+'"><th scope="row">'+p.n+(s?'<small>'+esc(s.name)+' '+s.alt+'m</small>':'')+'</th><td><b>'+NAME[r.lv]+'</b>'+(r.why.length?'<small>'+r.why.join('、')+'</small>':'')+'</td>'+
+  [t,u.h5,u.h15,d(u.h5),u.h5==null||u.h15==null?null:u.h5-u.h15,d(u.h15),u.top,d(u.top)].map(v=>'<td>'+f(v)+'</td>').join('')+'</tr>'}).join('');
+}
+
+const visible=()=>!document.hidden&&$('wx-panel-warning')?.offsetParent!==null;
+const run=(k,fn)=>{if(busy[k])return;busy[k]=1;fn().catch(()=>{$('atm-err').textContent='一部の気温データを取得できませんでした。1分後に再確認します。'}).finally(()=>busy[k]=0)};
+function tick(){
+ if(!document.hidden)run('tor',tornado);
+ if(visible()){$('atm-err').textContent='';run('ov',overview);run('sf',surface);run('up',upper)}else draw();
+}
+const box=document.createElement('div');box.id='atm';
+box.innerHTML='<h3 class="wx-sub">大気の状態</h3><div id="atm-tor"></div><div id="atm-card" aria-live="polite"></div>'+
+'<h3 class="wx-sub">都道府県別の気温と気温差（℃）</h3><p class="wx-desc" id="atm-time"></p><p class="wx-note" id="atm-err"></p>'+
+'<p class="atm-key"><span class="atm-l3">危険：竜巻注意情報、非常に不安定</span><span class="atm-l2">警戒：不安定、上空5500m付近との差40℃以上</span><span class="atm-l1">注意：差35℃以上、下層の気温差が大きい</span><span class="atm-l0">目立つ兆候なし</span></p>'+
+'<div class="atm-wrap"><table class="atm-tbl"><thead><tr>'+['都道府県','状態','地上','500m','1500m','地上−500m','500m−1500m','地上−1500m','上空約5500m','地上−5500m'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody></tbody></table></div>'+
+'<p class="wx-src">地上：気象庁アメダス（県庁所在地付近）。竜巻注意情報・天気概況：気象庁。上空：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>の数値予報（高度は海抜）。色分けは本サイト独自の目安で、気象庁の発表ではありません。表示がなくても安全とは限りません。</p>';
+$('wx-warnings').after(box);table=box.querySelector('tbody');
+const bar=document.createElement('div');bar.id='tornado-bar';bar.setAttribute('role','alert');bar.hidden=true;
+$('warn-status').before(bar);
+tick();setInterval(tick,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+document.addEventListener('click',()=>setTimeout(()=>{if(visible())tick()},100));
+addEventListener('hashchange',()=>setTimeout(tick,100));
+})();
 </script>
 </body>
 </html>
