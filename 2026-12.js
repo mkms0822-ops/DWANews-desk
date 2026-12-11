@@ -1,6 +1,141 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "economy",
+  "date": "2026-12-11T15:36",
+  "title": "日経平均2249円安の5万7564円で大引け　TOPIXも3%近く下落",
+  "summary": "11日の日経平均株価は前日比2249円43銭安の5万7564円61銭で取引を終えた。TOPIXは115.37ポイント安の3779.24。",
+  "source": "財経新聞",
+  "url": "https://www.zaikei.co.jp/article/20261211/881886.html",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-11T13:49",
+  "title": "大分発の3人乗り小型機、九州四国の沖合で連絡取れず",
+  "summary": "大分空港を離陸した3人乗りの小型機が、九州と四国の沖合で連絡が取れなくなっている。訓練で飛行していたとみられる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90024",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T13:52",
+  "title": "陸自隊員死亡事件、小泉防衛相が実態把握を指示",
+  "summary": "小泉防衛大臣は、陸上自衛隊員の死亡事件を受けて、陸上幕僚長に実態の把握を指示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90086",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T12:47",
+  "title": "食料品の消費税減税法案、午後の採決へぎりぎりの調整",
+  "summary": "食料品の消費税減税法案は、午後の採決をめぐって与野党の調整が続いた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T13:20",
+  "title": "高市首相、来週のG20サミットで経済成長などの取り組み訴えへ",
+  "summary": "高市首相は来週のG20サミットに出席し、経済成長などの取り組みを訴える考えを示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90100",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-11T11:58",
+  "title": "サントリーのシステム障害はサイバー攻撃　きょうは出荷できず",
+  "summary": "サントリーはシステム障害がサイバー攻撃によるもので、11日は出荷できないと明らかにした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-11T11:54",
+  "title": "宮城の山中で女性2人の遺体　1人は静岡県の大学生と判明",
+  "summary": "宮城県の山中で女性2人の遺体が見つかり、身元不明だった1人は静岡県の大学生と判明した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89960",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T12:18",
+  "title": "イスラエル新首相「ガザ和平計画を尊重し完全に実施」",
+  "summary": "イスラエルのアイゼンコット新首相は、ガザの和平計画を尊重し完全に実施すると述べた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-11T13:50",
+  "title": "日経平均が急落　前場は1925円安の5万7888円、一時2000円超安",
+  "summary": "11日の東京株式市場で日経平均株価は大幅に反落し、前場を1925円92銭安の5万7888円12銭で終えた。米株急落の流れを受け、AI関連などが売られた。",
+  "source": "財経新聞",
+  "url": "https://www.zaikei.co.jp/article/20261211/881834.html",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T13:20",
+  "title": "首相「防衛費の財源の議論進める」　関文科相は続投の考え",
+  "summary": "高市首相は防衛費の財源の議論を進める考えを示し、関大臣には引き続き職務にあたってもらうとした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89962",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T13:26",
+  "title": "福岡県の海外活動、知事ら執行部でも不適正な経理処理4件",
+  "summary": "福岡県で、知事ら執行部の海外活動でも不適正な経理処理が4件判明した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90102",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-11T11:33",
+  "title": "北朝鮮の金与正氏「核保有の意志は不変」　米韓に反発",
+  "summary": "北朝鮮の金与正氏は、核保有の意志は変わらないとして、アメリカと韓国に反発した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T07:57",
+  "title": "米タイム誌「今年の人」にアンソロピックのアモデイCEO",
+  "summary": "アメリカのタイム誌は今年の人に、AI企業アンソロピックのアモデイCEOを選んだ。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-11T07:21",
+  "title": "円相場、一時1ドル161円台後半　約4か月半ぶりの円安水準",
+  "summary": "円相場は一時1ドル161円台後半まで下落した。片山財務相は必要があれば果断な措置をとるとしてけん制した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
+  "archived": "2026-12-11"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-11T07:17",
+  "title": "NYダウ1586ドル安、約2週間ぶりに5万ドル割れ",
+  "summary": "10日のニューヨーク市場でダウ平均は1586ドル58セント安の4万9148ドル59セントで取引を終えた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
+  "archived": "2026-12-11"
+ },
+ {
   "cat": "intl",
   "date": "2026-12-11T05:32",
   "title": "イスラエル議会が新政権を信任　ネタニヤフ首相退任",
