@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-12T21:17+09:00",
+ "updated": "2026-12-13T01:15+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,8 +39,23 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-12T22:55",
+   "text": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
+  },
+  {
+   "date": "2026-12-12T22:02",
+   "text": "ラグビー　花園近鉄ライナーズの選手、路上トラブルで活動参加停止",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90702"
+  },
+  {
+   "date": "2026-12-12T21:49",
+   "text": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
+  },
+  {
    "date": "2026-12-12T19:18",
-   "text": "【速報】セルビア　防衛産業の工場で大規模な爆発　死傷者多数か",
+   "text": "【速報】セルビアで工場爆発　7人死亡、約1300人けが",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
   },
   {
@@ -87,24 +102,33 @@ window.NEWS = {
    "date": "2026-12-12T16:46",
    "text": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
-  },
-  {
-   "date": "2026-12-12T16:20",
-   "text": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4"
-  },
-  {
-   "date": "2026-12-12T15:14",
-   "text": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581"
-  },
-  {
-   "date": "2026-12-12T03:37",
-   "text": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6"
   }
  ],
  "articles": [
+  {
+   "cat": "sports",
+   "date": "2026-12-12T22:55",
+   "title": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
+   "summary": "フィギュアスケートのグランプリファイナルで、島田麻央が優勝した。日本勢が表彰台を独占した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-12T22:02",
+   "title": "ラグビー　花園近鉄ライナーズの選手、路上トラブルで活動参加停止",
+   "summary": "ラグビーの花園近鉄ライナーズは、路上でのトラブルがあった選手を活動参加停止とした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90702"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-12T21:49",
+   "title": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
+   "summary": "イランが、アメリカの支援提案を「侮辱だ」として拒否したと、アメリカのメディアが報じた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
+  },
   {
    "cat": "sports",
    "date": "2026-12-12T20:38",
@@ -139,9 +163,9 @@ window.NEWS = {
   },
   {
    "cat": "intl",
-   "date": "2026-12-12T19:18",
-   "title": "セルビア　防衛産業の工場で大規模な爆発　死傷者多数か",
-   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、多数の死傷者が出ているとみられる。",
+   "date": "2026-12-12T22:10",
+   "title": "セルビアで工場爆発　7人死亡、約1300人けが　ロイター通信",
+   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、ロイター通信は7人が死亡し、約1300人がけがをしたと伝えた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
    "top": true
@@ -561,30 +585,6 @@ window.NEWS = {
    "summary": "防衛省によると、10日午後4時4分ごろと4時16分ごろに発射され、飛距離は約560kmと約590km。日本のEEZ外の日本海に落下したと推定され、航空機や船舶の被害は確認されていない。政府は北朝鮮に厳重に抗議した。",
    "source": "テレビ朝日系（ANN）",
    "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-10T17:22",
-   "title": "韓国国会、最高裁長官の弾劾案を可決　職務停止に",
-   "summary": "韓国国会は曹喜大（チョ・ヒデ）大法院長の弾劾訴追案を可決した。曹氏は直ちに職務停止となり、憲法裁判所が審理する。",
-   "source": "新浪香港",
-   "url": "https://portal.sina.com.hk/news-intl/sina/2026/12/10/2012362/%E5%8D%97%E9%9F%93%E5%9C%8B%E6%9C%83%E8%A1%A8%E6%B1%BA%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7%E5%8B%95%E8%AD%B0%E6%A1%88/"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-10T16:17",
-   "title": "青山学院大・原晋監督、来月の箱根駅伝を最後に退任へ",
-   "summary": "青山学院大学の原晋監督が、来月の箱根駅伝を最後に退任する。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#hara"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-10T16:13",
-   "title": "陸自隊員死亡「病院に行きたくないと言われた」と参加者が説明",
-   "summary": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりの後に死亡した事件で、参加者が、隊員から家族の反対を理由に病院に行きたくないと言われたと話していることが分かった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89599"
   }
  ]
 };
