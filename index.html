@@ -3087,7 +3087,7 @@ const CATS=[
 const NAME=Object.fromEntries(CATS.map(c=>[c.id,c.name]));
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
-const D=window.NEWS||{articles:[],markets:[]};
+let D=window.NEWS||{articles:[],markets:[]};
 let AR=[],AST=0,ALD=0;
 const AIX=window.ARCHIVE_INDEX||{total:0,months:[]};
 function rebuildAR(){const src=window.ARCHIVE&&window.ARCHIVE.articles?window.ARCHIVE.articles:Object.values(window.ARCHIVE_MONTHS||{}).flat();
@@ -3102,7 +3102,7 @@ function loadArchive(){
   sc.onload=sc.onerror=()=>{ALD++;if(--left===0)AST=2;rebuildAR();render()};document.body.appendChild(sc)});
 }
 const arcCount=()=>AST===2?AR.length:(+AIX.total||0);
-const arts=(D.articles||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+let arts=(D.articles||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 const fmt=d=>{const m=String(d||"").match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);return m?`${+m[2]}月${+m[3]}日${m[4]?` ${m[4]}:${m[5]}`:""}`:esc(d)};
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return""}};
 const DLINKS=[
@@ -3128,7 +3128,7 @@ const card=a=>`<article class="card">${srcCard(a)}
  <div class="acts"><a class="more" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(a.source)}）</a>${shareBtn(a)}</div></article>`;
 
 
-const BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
+let BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
 const tm=d=>{const m=String(d||"").match(/T(\d{2}):(\d{2})/);const n=String(d||"").match(/-(\d{2})-(\d{2})/);return (n?`${+n[1]}/${+n[2]} `:"")+(m?`${m[1]}:${m[2]}`:"")};
 const tr=document.getElementById("tr");
 function buildTicker(L){
@@ -3145,8 +3145,9 @@ if(window.DWA&&DWA.READY)DWA.get("breaking").then(j=>{LIVE_GAS=(j&&j.items||[]).
 if(window.DWA&&DWA.onQuake)DWA.onQuake(L=>{const k=JSON.stringify(L);if(k===rebuildTicker._eq)return;rebuildTicker._eq=k;LIVE_EQ=L;rebuildTicker()});
 const tp=document.getElementById("tp"),tk=document.getElementById("tick");
 tp.addEventListener("click",()=>{const p=tk.classList.toggle("paused");tp.setAttribute("aria-pressed",p);tp.textContent=p?"再生":"一時停止"});
-document.getElementById("upd").textContent=fmt(D.updated);document.getElementById("upd2").textContent=fmt(D.updated);
-document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc(m.name)}</span><b>${esc(m.value)}</b><span class="${m.up?"u":"d"}">${m.up?"▲":"▼"} ${esc(m.change)}</span><small>${esc(m.note)}</small></li>`).join("");
+function showHead(){document.getElementById("upd").textContent=fmt(D.updated);document.getElementById("upd2").textContent=fmt(D.updated);
+document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc(m.name)}</span><b>${esc(m.value)}</b><span class="${m.up?"u":"d"}">${m.up?"▲":"▼"} ${esc(m.change)}</span><small>${esc(m.note)}</small></li>`).join("");}
+showHead();
 
 const tabs=document.getElementById("tabs");
 const cur=()=>{const h=location.hash.slice(1);return h==="archive"||h==="posts"?h:CATS.some(c=>c.id===h)?h:"all"};
@@ -3378,6 +3379,23 @@ window.addEventListener("hashchange",()=>{closeShare();if(location.hash==="#priv
 const qi=document.getElementById("q");
 qi.addEventListener("input",()=>{q=qi.value.trim();render()});
 document.getElementById("sf").addEventListener("submit",e=>e.preventDefault());
+/* ニュースの自動更新：10分ごとに data.js を取得し直して画面を差し替える */
+let NEWS_AT=Date.now();
+async function refreshNews(){
+ try{
+  const r=await fetch("data.js?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;
+  const t=await r.text(),j=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));
+  NEWS_AT=Date.now();if(!j||!Array.isArray(j.articles)||!j.updated||j.updated===D.updated)return;
+  D=j;window.NEWS=j;
+  arts=(D.articles||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  BR=(D.breaking&&D.breaking.length?D.breaking.slice().sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date).localeCompare(String(a.date))):arts.slice(0,8).map(a=>({date:a.date,text:a.title,url:a.url})));
+  showHead();rebuildTicker();if(AST===2)rebuildAR();
+  const el=document.activeElement,typing=el&&/INPUT|TEXTAREA|SELECT/.test(el.tagName),y=window.scrollY;
+  if(!typing&&document.body.style.overflow!=="hidden"){render();window.scrollTo(0,y)}
+ }catch(e){}
+}
+setInterval(()=>{if(!document.hidden)refreshNews()},10*60*1000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-NEWS_AT>10*60*1000)refreshNews()});
 render();
 if(location.hash==="#privacy")openM("privacy");
 if(location.hash==="#notify")openNotify();
