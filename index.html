@@ -649,6 +649,7 @@ footer p{margin:0 0 6px;max-width:70em}
       <button type="button" role="tab" data-tab="places" aria-selected="false">登録地点</button>
       <button type="button" role="tab" data-tab="world" aria-selected="false">世界</button>
       <button type="button" role="tab" data-tab="warning" aria-selected="false">警報・注意報</button>
+      <button type="button" role="tab" data-tab="atmosphere" aria-selected="false">大気の状態</button>
       <button type="button" role="tab" data-tab="earthquake" aria-selected="false">地震</button>
     </div>
     <div id="wx-panel-region" class="wx-panel" role="tabpanel">
@@ -701,6 +702,10 @@ footer p{margin:0 0 6px;max-width:70em}
       <button type="button" class="wx-ref" id="wx-warn-refresh">更新する</button>
       <div id="wx-warnings"></div>
       <p class="wx-src">出典：<a href="https://www.jma.go.jp/bosai/map.html" target="_blank" rel="noopener noreferrer">気象庁</a>（気象庁の警報・注意報データを表示しています）</p>
+    </div>
+    <div id="wx-panel-atmosphere" class="wx-panel" role="tabpanel" hidden>
+      <h3 class="wx-sub">大気の状態・竜巻注意情報</h3>
+      <p class="wx-desc">大気の状態が不安定な地域と、全国の気温・上空との気温差を表示します。竜巻注意情報は発表中、画面上部に赤いバーで表示します。</p>
     </div>
     <div id="wx-panel-earthquake" class="wx-panel" role="tabpanel" hidden>
       <h3 class="wx-sub">地震情報</h3>
@@ -1267,7 +1272,7 @@ footer p{margin:0 0 6px;max-width:70em}
 
 
   /* ---------- タブ（地域の天気／全国／登録地点／世界／警報・注意報／地震） ---------- */
-  var TABS = ["region", "national", "places", "world", "warning", "earthquake"];
+  var TABS = ["region", "national", "places", "world", "warning", "atmosphere", "earthquake"];
   var currentTab = "region";
   var tabLoadedAt = {};
   var TAB_STALE_MS = 10 * 60 * 1000; /* タブ再表示時は10分以上経っていたら再取得 */
@@ -3519,19 +3524,19 @@ function draw(){
   [t,u.h5,u.h15,d(u.h5),u.h5==null||u.h15==null?null:u.h5-u.h15,d(u.h15),u.top,d(u.top)].map(v=>'<td>'+f(v)+'</td>').join('')+'</tr>'}).join('');
 }
 
-const visible=()=>!document.hidden&&$('wx-panel-warning')?.offsetParent!==null;
+const visible=()=>!document.hidden&&$('wx-panel-atmosphere')?.offsetParent!==null;
 const run=(k,fn)=>{if(busy[k])return;busy[k]=1;fn().catch(()=>{$('atm-err').textContent='一部の気温データを取得できませんでした。1分後に再確認します。'}).finally(()=>busy[k]=0)};
 function tick(){
  if(!document.hidden)run('tor',tornado);
  if(visible()){$('atm-err').textContent='';run('ov',overview);run('sf',surface);run('up',upper)}else draw();
 }
 const box=document.createElement('div');box.id='atm';
-box.innerHTML='<h3 class="wx-sub">大気の状態</h3><div id="atm-tor"></div><div id="atm-card" aria-live="polite"></div>'+
+box.innerHTML='<div id="atm-tor"></div><div id="atm-card" aria-live="polite"></div>'+
 '<h3 class="wx-sub">都道府県別の気温と気温差（℃）</h3><p class="wx-desc" id="atm-time"></p><p class="wx-note" id="atm-err"></p>'+
 '<p class="atm-key"><span class="atm-l3">危険：竜巻注意情報、非常に不安定</span><span class="atm-l2">警戒：不安定、上空5500m付近との差40℃以上</span><span class="atm-l1">注意：差35℃以上、下層の気温差が大きい</span><span class="atm-l0">目立つ兆候なし</span></p>'+
 '<div class="atm-wrap"><table class="atm-tbl"><thead><tr>'+['都道府県','状態','地上','500m','1500m','地上−500m','500m−1500m','地上−1500m','上空約5500m','地上−5500m'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead><tbody></tbody></table></div>'+
 '<p class="wx-src">地上：気象庁アメダス（県庁所在地付近）。竜巻注意情報・天気概況：気象庁。上空：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>の数値予報（高度は海抜）。色分けは本サイト独自の目安で、気象庁の発表ではありません。表示がなくても安全とは限りません。</p>';
-$('wx-warnings').after(box);table=box.querySelector('tbody');
+$('wx-panel-atmosphere').appendChild(box);table=box.querySelector('tbody');
 const bar=document.createElement('div');bar.id='tornado-bar';bar.setAttribute('role','alert');bar.hidden=true;
 $('warn-status').before(bar);
 tick();setInterval(tick,60000);
