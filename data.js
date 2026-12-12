@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T01:15+09:00",
+ "updated": "2026-12-13T05:43+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,6 +39,26 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-13T04:47",
+   "text": "【速報】愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
+  },
+  {
+   "date": "2026-12-13T05:07",
+   "text": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+  },
+  {
+   "date": "2026-12-13T05:02",
+   "text": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
+  },
+  {
+   "date": "2026-12-13T04:54",
+   "text": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
+  },
+  {
    "date": "2026-12-12T22:55",
    "text": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
@@ -55,7 +75,7 @@ window.NEWS = {
   },
   {
    "date": "2026-12-12T19:18",
-   "text": "【速報】セルビアで工場爆発　7人死亡、約1300人けが",
+   "text": "セルビアで工場爆発　7人死亡、約1300人けが",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
   },
   {
@@ -82,29 +102,42 @@ window.NEWS = {
    "date": "2026-12-12T20:38",
    "text": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
-  },
-  {
-   "date": "2026-12-12T20:01",
-   "text": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
-  },
-  {
-   "date": "2026-12-12T17:39",
-   "text": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
-  },
-  {
-   "date": "2026-12-12T18:01",
-   "text": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642"
-  },
-  {
-   "date": "2026-12-12T16:46",
-   "text": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
   }
  ],
  "articles": [
+  {
+   "cat": "intl",
+   "date": "2026-12-13T05:07",
+   "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
+   "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-13T05:02",
+   "title": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
+   "summary": "高市首相は、EUの委員長と会談する方向で、EV（電気自動車）の優遇措置を念頭に協議を始める方向で調整している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-13T04:54",
+   "title": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
+   "summary": "賃上げ促進税制は、要件を厳格化したうえで継続する方向となった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T04:47",
+   "title": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
+   "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、13日も搭乗していた3人の捜索が続けられている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
+   "top": true
+  },
   {
    "cat": "sports",
    "date": "2026-12-12T22:55",
@@ -112,6 +145,14 @@ window.NEWS = {
    "summary": "フィギュアスケートのグランプリファイナルで、島田麻央が優勝した。日本勢が表彰台を独占した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-12T22:10",
+   "title": "セルビアで工場爆発　7人死亡、約1300人けが　ロイター通信",
+   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、ロイター通信は7人が死亡し、約1300人がけがをしたと伝えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
   },
   {
    "cat": "sports",
@@ -160,15 +201,6 @@ window.NEWS = {
    "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-12T22:10",
-   "title": "セルビアで工場爆発　7人死亡、約1300人けが　ロイター通信",
-   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、ロイター通信は7人が死亡し、約1300人がけがをしたと伝えた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
-   "top": true
   },
   {
    "cat": "politics",
@@ -553,38 +585,6 @@ window.NEWS = {
    "summary": "アメリカのトランプ大統領は、中国との貿易摩擦の休戦を延長する意向を示した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb#1211-5"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-11T01:43",
-   "title": "全国銀行協会、約8000人分の借入額情報が漏えいのおそれ",
-   "summary": "全国銀行協会は、約8000人分の借入額の情報が漏えいしたおそれがあると明らかにした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-6"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T01:35",
-   "title": "硤合憲三さんにノーベル化学賞のメダル授与",
-   "summary": "不斉自己触媒反応を発見した硤合憲三さんに、ノーベル化学賞のメダルが授与された。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-7"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-11T01:21",
-   "title": "楽天証券、156万件余の情報漏えいの可能性",
-   "summary": "楽天証券は、不正アクセスにより156万件余りの情報が漏えいした可能性があると明らかにした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-8"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-10T19:48",
-   "title": "北朝鮮が2日連続で弾道ミサイル発射　少なくとも2発、EEZ外に落下と推定",
-   "summary": "防衛省によると、10日午後4時4分ごろと4時16分ごろに発射され、飛距離は約560kmと約590km。日本のEEZ外の日本海に落下したと推定され、航空機や船舶の被害は確認されていない。政府は北朝鮮に厳重に抗議した。",
-   "source": "テレビ朝日系（ANN）",
-   "url": "https://news.yahoo.co.jp/articles/a951947cf16d434d8662dfb3bd208adcaef872e1"
   }
  ]
 };

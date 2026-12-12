@@ -1,6 +1,42 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "disaster",
+  "date": "2026-12-13T04:47",
+  "title": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
+  "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、13日も搭乗していた3人の捜索が続けられている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-13T05:07",
+  "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
+  "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-13T05:02",
+  "title": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
+  "summary": "高市首相は、EUの委員長と会談する方向で、EV（電気自動車）の優遇措置を念頭に協議を始める方向で調整している。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-13T04:54",
+  "title": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
+  "summary": "賃上げ促進税制は、要件を厳格化したうえで継続する方向となった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+  "archived": "2026-12-13"
+ },
+ {
   "cat": "sports",
   "date": "2026-12-12T22:55",
   "title": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
