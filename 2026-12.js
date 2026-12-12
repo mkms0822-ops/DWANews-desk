@@ -1,6 +1,132 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "disaster",
+  "date": "2026-12-12T17:39",
+  "title": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
+  "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T18:01",
+  "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
+  "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-12T16:46",
+  "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
+  "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T16:20",
+  "title": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
+  "summary": "木原官房長官は、拉致問題の解決に向けてあらゆる手段を尽くす考えを示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T15:14",
+  "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
+  "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T03:37",
+  "title": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
+  "summary": "食料品の消費税減税法案は参議院の特別委員会で否決された。与党側は本会議での成立を目指すとしている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-12T04:02",
+  "title": "キーウで車爆発、4人死亡　軍幹部か　ロシア関与のテロとみて捜査",
+  "summary": "ウクライナの首都キーウで車が爆発し4人が死亡した。軍の幹部とみられ、ロシアが関与したテロとみて捜査が行われている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-12T12:09",
+  "title": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
+  "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、特殊救難隊が潜水などで乗っていた3人を捜している。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-12T14:02",
+  "title": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
+  "summary": "アメリカのイスラム教関連の施設で銃撃があり、1人が死亡した。ヘイトクライムの可能性も含めて捜査が進められている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T14:42",
+  "title": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
+  "summary": "世田谷一家殺害事件から、まもなく26年となるのを前に、警視庁が情報提供を呼びかけた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T11:57",
+  "title": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
+  "summary": "宮城県の山中で見つかった2人の遺体のうち、静岡県の大学生のスマートフォンが見つかっていないことが分かった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-12T11:46",
+  "title": "サイバー攻撃で出荷停止のサントリー、代替システムで出荷再開",
+  "summary": "サイバー攻撃で出荷を停止していたサントリーが、代替のシステムで出荷を再開した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-12T11:26",
+  "title": "FIFA会長選に立候補の田嶋氏、本田圭佑氏の仲介で選手団体と会談へ",
+  "summary": "FIFA会長選挙に立候補している田嶋幸三氏が、本田圭佑氏の仲介で選手団体と会談することになった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90528",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T14:59",
+  "title": "子ザル「パンチ」の突然の死に別れ惜しむ声　海外でも相次ぎ報道",
+  "summary": "子ザル「パンチ」の突然の死を悼む声が広がり、海外でも相次いで報じられている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90532",
+  "archived": "2026-12-12"
+ },
+ {
   "cat": "intl",
   "date": "2026-12-12T07:14",
   "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",

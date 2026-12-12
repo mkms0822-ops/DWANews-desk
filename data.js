@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-12T11:07+09:00",
+ "updated": "2026-12-12T18:48+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,72 +39,169 @@ window.NEWS = {
    "pin": true
   },
   {
-   "date": "2026-12-12T07:14",
-   "text": "【速報】米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
+   "date": "2026-12-12T17:39",
+   "text": "【速報】愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1"
   },
   {
-   "date": "2026-12-12T09:17",
-   "text": "漫才コンビ「宮川大助・花子」の宮川花子さん死去　72歳",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517"
+   "date": "2026-12-12T18:01",
+   "text": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2"
   },
   {
-   "date": "2026-12-12T08:21",
-   "text": "WTI原油先物、1バレル75ドル台に下落　約4か月ぶりの水準",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513"
+   "date": "2026-12-12T16:46",
+   "text": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3"
   },
   {
-   "date": "2026-12-12T05:30",
-   "text": "防衛費5年間で66.3兆円　3文書改定に向け検討急ぐ　政府与党",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
+   "date": "2026-12-12T16:20",
+   "text": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4"
   },
   {
-   "date": "2026-12-12T05:29",
-   "text": "国会の会期延長、消費税減税法案の本会議採決の行方が焦点に",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+   "date": "2026-12-12T15:14",
+   "text": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5"
   },
   {
-   "date": "2026-12-12T05:47",
-   "text": "楽天証券の情報漏えい、管理体制の不備で経営陣の責任も焦点に",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90483"
+   "date": "2026-12-12T03:37",
+   "text": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6"
   },
   {
-   "date": "2026-12-12T05:32",
-   "text": "宮城の山中で2人の遺体　女子大学生は行方不明後まもなく死亡か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90492"
+   "date": "2026-12-12T04:02",
+   "text": "キーウで車爆発、4人死亡　軍幹部か　ロシア関与のテロとみて捜査",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7"
   },
   {
-   "date": "2026-12-12T08:00",
-   "text": "サッカー女子W杯、日本はメキシコ・オランダ・アルジェリアと対戦",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90388"
+   "date": "2026-12-12T12:09",
+   "text": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
   },
   {
-   "date": "2026-12-11T22:23",
-   "text": "【地震】北海道と青森県で震度4　津波の心配なし",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458"
+   "date": "2026-12-12T14:02",
+   "text": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560"
   },
   {
-   "date": "2026-12-11T19:17",
-   "text": "中国の習近平主席がG20に出席へ　米中首脳会談の見通し",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395"
+   "date": "2026-12-12T14:42",
+   "text": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551"
   },
   {
-   "date": "2026-12-11T17:30",
-   "text": "東京大学を「国際卓越研究大学」に認定せず　文科省",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236"
+   "date": "2026-12-12T11:57",
+   "text": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
   },
   {
-   "date": "2026-12-11T14:45",
-   "text": "ウィシュマさん死亡、国に約2600万円の賠償命令　名古屋地裁",
-   "url": "https://www.chunichi.co.jp/article/1352089"
+   "date": "2026-12-12T11:46",
+   "text": "サイバー攻撃で出荷停止のサントリー、代替システムで出荷再開",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540"
   },
   {
-   "date": "2026-12-11T15:36",
-   "text": "日経平均2249円安の5万7564円で大引け　TOPIXも3%近く下落",
-   "url": "https://www.zaikei.co.jp/article/20261211/881886.html"
+   "date": "2026-12-12T11:26",
+   "text": "FIFA会長選に立候補の田嶋氏、本田圭佑氏の仲介で選手団体と会談へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90528"
   }
  ],
  "articles": [
+  {
+   "cat": "crime",
+   "date": "2026-12-12T18:01",
+   "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
+   "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-12T17:39",
+   "title": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
+   "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1",
+   "top": true
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-12T16:46",
+   "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
+   "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T16:20",
+   "title": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
+   "summary": "木原官房長官は、拉致問題の解決に向けてあらゆる手段を尽くす考えを示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T15:14",
+   "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
+   "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T14:59",
+   "title": "子ザル「パンチ」の突然の死に別れ惜しむ声　海外でも相次ぎ報道",
+   "summary": "子ザル「パンチ」の突然の死を悼む声が広がり、海外でも相次いで報じられている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90532"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12T14:42",
+   "title": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
+   "summary": "世田谷一家殺害事件から、まもなく26年となるのを前に、警視庁が情報提供を呼びかけた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-12T14:02",
+   "title": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
+   "summary": "アメリカのイスラム教関連の施設で銃撃があり、1人が死亡した。ヘイトクライムの可能性も含めて捜査が進められている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-12T12:09",
+   "title": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
+   "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、特殊救難隊が潜水などで乗っていた3人を捜している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-12T11:57",
+   "title": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
+   "summary": "宮城県の山中で見つかった2人の遺体のうち、静岡県の大学生のスマートフォンが見つかっていないことが分かった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-12T11:46",
+   "title": "サイバー攻撃で出荷停止のサントリー、代替システムで出荷再開",
+   "summary": "サイバー攻撃で出荷を停止していたサントリーが、代替のシステムで出荷を再開した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-12T11:26",
+   "title": "FIFA会長選に立候補の田嶋氏、本田圭佑氏の仲介で選手団体と会談へ",
+   "summary": "FIFA会長選挙に立候補している田嶋幸三氏が、本田圭佑氏の仲介で選手団体と会談することになった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90528"
+  },
   {
    "cat": "politics",
    "date": "2026-12-12T09:17",
@@ -135,8 +232,7 @@ window.NEWS = {
    "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
    "summary": "アメリカとロシアの首脳が、ウクライナでの一時停戦で合意した。年末年始などが対象とされる。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
   },
   {
    "cat": "crime",
@@ -169,6 +265,22 @@ window.NEWS = {
    "summary": "国会の会期延長をめぐり、食料品の消費税減税法案の本会議での採決の行方が焦点となっている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-12T04:02",
+   "title": "キーウで車爆発、4人死亡　軍幹部か　ロシア関与のテロとみて捜査",
+   "summary": "ウクライナの首都キーウで車が爆発し4人が死亡した。軍の幹部とみられ、ロシアが関与したテロとみて捜査が行われている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T03:37",
+   "title": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
+   "summary": "食料品の消費税減税法案は参議院の特別委員会で否決された。与党側は本会議での成立を目指すとしている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6"
   },
   {
    "cat": "disaster",
@@ -473,118 +585,6 @@ window.NEWS = {
    "summary": "食料品の消費税減税で影響を受ける外食産業向けに、政府は7%分の割引クーポンの支援策を打ち出した。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#coupon"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T13:41",
-   "title": "民改、立民と再結集に向けた協議に入る方針を確認",
-   "summary": "民改は、立憲民主党との再結集に向けた協議に入る方針を確認した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#minkai"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-10T12:50",
-   "title": "ホンダ新社長に49歳の四竈氏",
-   "summary": "ホンダの新社長に49歳の四竈氏が就くことになった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#honda"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-10T12:48",
-   "title": "「スクイーズ」加熱によるやけどに注意　消費者庁",
-   "summary": "玩具の「スクイーズ」を加熱してやけどをする事故について、消費者庁が注意を呼びかけた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#squeeze"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-10T12:09",
-   "title": "広島の歯科医院で院長と患者死亡　銃創はそれぞれ1か所",
-   "summary": "広島の歯科医院で院長と患者が死亡した事件で、銃で撃たれた傷はそれぞれ1か所だったことが分かった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#hiroshima"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-10T12:05",
-   "title": "足利事件で再審無罪の菅家利和さん死去　80歳",
-   "summary": "足利事件の再審で無罪が確定した菅家利和さんが、肺炎のため亡くなった。80歳だった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89448"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T09:27",
-   "title": "日本の探査機「みお」分離に成功　水星観測へ",
-   "summary": "水星を目指してきた日本の探査機「みお」が、10日午前、ヨーロッパの探査機から無事に分離された。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89362"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-10T08:39",
-   "title": "米下院がつなぎ予算案を可決　政府閉鎖回避へ調整続く",
-   "summary": "アメリカ議会下院がつなぎ予算案を可決した。政府閉鎖を避けるための調整は続いている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#usbudget"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-10T07:00",
-   "title": "欧州CL：レアルがアーセナルに4-2、バルサはマンCに2-1",
-   "summary": "欧州チャンピオンズリーグ1次リーグ第6節で、レアル・マドリードがアーセナルに4-2で勝って6連勝。バルセロナはマンチェスター・シティを2-1で下した。",
-   "source": "新浪体育",
-   "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wx6n.html"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-10T06:35",
-   "title": "米FRBが0.25%利上げ　ダウは3ドル安の5万735ドル",
-   "summary": "FRBは政策金利を0.25%引き上げ、4.00〜4.25%とすることを全会一致で決めた。2027年の追加利上げも示唆した。ダウ平均は3.63ドル安で取引を終えた。",
-   "source": "日本経済新聞",
-   "url": "https://www.nikkei.com/article/DGXZQOFL1004O0Q6A211C2000000/"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T05:41",
-   "title": "安保3文書改定、非核三原則の考え方の明記を調整　政府",
-   "summary": "政府は安全保障関連3文書の改定で、非核三原則についての考え方を明記する方向で調整している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#anpo"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-10T05:28",
-   "title": "イスラエル、ネタニヤフ首相退任の可能性高まる",
-   "summary": "イスラエルでは新政権の信任投票が行われる見通しで、ネタニヤフ首相が退任する可能性が高まっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#israel"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-04T19:28",
-   "title": "ロシア西部サロフの核関連施設で火災、5人死亡　周辺の放射線量に異常なし",
-   "summary": "ロシア西部ニジニーノブゴロド州の閉鎖都市サロフにあるロシア連邦核センターで、3日の通常作業中に火災が起き、職員5人が死亡した。同センターは、現場は核分裂性物質を扱う施設ではなく、外部の住民や環境への脅威はないとしている。非常事態省によると周辺の放射線量も正常範囲。原因は分かっていない。",
-   "source": "NHK（共同通信・ロイター）",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86536"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-04T19:25",
-   "title": "ゼレンスキー大統領「ロシアの軍産複合体施設を長距離攻撃」　核施設火災との関連は不明",
-   "summary": "ウクライナのゼレンスキー大統領は4日、ニジニーノブゴロド州とクラスノダール地方の重要施設を攻撃したとSNSに投稿した。ミサイルや誘導爆弾を製造するロシア最大級の施設も含まれるという。同日報じられたサロフの核施設火災との関連は分かっていない。",
-   "source": "NHK／テレビ朝日系（ANN）",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86564"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-04T18:36",
-   "title": "大阪・藤井寺市の住宅火災、長屋から燃え広がる　消防「病院搬送者なし」",
-   "summary": "4日夕方、大阪府藤井寺市で「住宅が燃えている」との通報が相次いだ。長屋から燃え広がったとみられ、消防によると、これまでに病院へ搬送された人はいない。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261204de86419"
   }
  ]
 };
