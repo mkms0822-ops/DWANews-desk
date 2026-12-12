@@ -1,6 +1,105 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "intl",
+  "date": "2026-12-12T07:14",
+  "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
+  "summary": "アメリカとロシアの首脳が、ウクライナでの一時停戦で合意した。年末年始などが対象とされる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T09:17",
+  "title": "漫才コンビ「宮川大助・花子」の宮川花子さん死去　72歳",
+  "summary": "めおと漫才コンビ「宮川大助・花子」の宮川花子さんが亡くなった。72歳だった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "economy",
+  "date": "2026-12-12T08:21",
+  "title": "WTI原油先物、1バレル75ドル台に下落　約4か月ぶりの水準",
+  "summary": "ニューヨーク市場のWTI原油先物が1バレル75ドル台に下落し、約4か月ぶりの水準となった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T05:30",
+  "title": "防衛費5年間で66.3兆円　3文書改定に向け検討急ぐ　政府与党",
+  "summary": "政府与党は、安全保障関連3文書の改定に向けて、防衛費を5年間で66.3兆円とする案の検討を急いでいる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T05:29",
+  "title": "国会の会期延長、消費税減税法案の本会議採決の行方が焦点に",
+  "summary": "国会の会期延長をめぐり、食料品の消費税減税法案の本会議での採決の行方が焦点となっている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T05:47",
+  "title": "楽天証券の情報漏えい、管理体制の不備で経営陣の責任も焦点に",
+  "summary": "楽天証券の情報漏えい問題で、管理体制の不備をめぐり、経営陣の責任も焦点になっている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90483",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T05:32",
+  "title": "宮城の山中で2人の遺体　女子大学生は行方不明後まもなく死亡か",
+  "summary": "宮城県の山中で見つかった2人の遺体のうち、女子大学生は行方不明になった後まもなく死亡したとみられることが分かった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90492",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-12T08:00",
+  "title": "サッカー女子W杯、日本はメキシコ・オランダ・アルジェリアと対戦",
+  "summary": "サッカー女子ワールドカップの組み合わせが決まり、日本はメキシコ、オランダ、アルジェリアと同じ組になった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90388",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-11T22:23",
+  "title": "【地震】北海道と青森県で震度4　津波の心配なし",
+  "summary": "11日午後10時23分ごろ、北海道と青森県で震度4の揺れを観測した。津波の心配はない。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "intl",
+  "date": "2026-12-11T19:17",
+  "title": "中国の習近平主席がG20に出席へ　米中首脳会談の見通し",
+  "summary": "中国の習近平国家主席がG20サミットに出席する見通しとなり、米中首脳会談が行われる見通し。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T17:30",
+  "title": "東京大学を「国際卓越研究大学」に認定せず　文科省",
+  "summary": "文部科学省は、東京大学を「国際卓越研究大学」に認定しないと公表した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236",
+  "archived": "2026-12-12"
+ },
+ {
   "cat": "politics",
   "date": "2026-12-11T14:45",
   "title": "ウィシュマさん死亡、国に約2600万円の賠償命令　名古屋地裁",
