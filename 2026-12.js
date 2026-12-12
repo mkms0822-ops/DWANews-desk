@@ -1,12 +1,75 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
+  "cat": "intl",
+  "date": "2026-12-12T19:18",
+  "title": "セルビア　防衛産業の工場で大規模な爆発　死傷者多数か",
+  "summary": "セルビアの防衛産業の工場で大規模な爆発があり、多数の死傷者が出ているとみられる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T20:26",
+  "title": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
+  "summary": "国民民主党の榛葉幹事長は、食料品の消費税減税法案が委員会で否決されたことを受け止めて判断すべきだと述べた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T20:05",
+  "title": "細野復興相「特定帰還居住区域、さらなる避難指示解除へ努力」",
+  "summary": "細野復興大臣は、特定帰還居住区域について、さらなる避難指示の解除に向けて努力する考えを示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T18:25",
+  "title": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
+  "summary": "拉致被害者の家族が、解決が進まない異常な状態に怒りの気持ちを持ってほしいと訴えた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-12T17:00",
+  "title": "熊本　過去の地震の痕跡発見か　海と陸の断層が連動の可能性も",
+  "summary": "熊本で過去の地震の痕跡とみられるものが見つかり、海と陸の断層が連動した可能性も指摘されている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-12T20:38",
+  "title": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
+  "summary": "ラグビーのリーグワンが開幕し、連覇を狙う神戸が黒星スタートとなった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-12T20:01",
+  "title": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
+  "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681",
+  "archived": "2026-12-12"
+ },
+ {
   "cat": "disaster",
   "date": "2026-12-12T17:39",
   "title": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
   "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
   "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639",
   "archived": "2026-12-12"
  },
  {
@@ -15,7 +78,7 @@
   "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
   "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
   "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
   "archived": "2026-12-12"
  },
  {
@@ -24,7 +87,7 @@
   "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
   "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
   "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612",
   "archived": "2026-12-12"
  },
  {
@@ -42,7 +105,7 @@
   "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
   "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
   "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
   "archived": "2026-12-12"
  },
  {

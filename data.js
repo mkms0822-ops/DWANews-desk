@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-12T18:48+09:00",
+ "updated": "2026-12-12T21:17+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,19 +39,54 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-12T19:18",
+   "text": "【速報】セルビア　防衛産業の工場で大規模な爆発　死傷者多数か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
+  },
+  {
+   "date": "2026-12-12T20:26",
+   "text": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
+  },
+  {
+   "date": "2026-12-12T20:05",
+   "text": "細野復興相「特定帰還居住区域、さらなる避難指示解除へ努力」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678"
+  },
+  {
+   "date": "2026-12-12T18:25",
+   "text": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
+  },
+  {
+   "date": "2026-12-12T17:00",
+   "text": "熊本　過去の地震の痕跡発見か　海と陸の断層が連動の可能性も",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
+  },
+  {
+   "date": "2026-12-12T20:38",
+   "text": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
+  },
+  {
+   "date": "2026-12-12T20:01",
+   "text": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
+  },
+  {
    "date": "2026-12-12T17:39",
-   "text": "【速報】愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1"
+   "text": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
   },
   {
    "date": "2026-12-12T18:01",
    "text": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642"
   },
   {
    "date": "2026-12-12T16:46",
    "text": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
   },
   {
    "date": "2026-12-12T16:20",
@@ -61,57 +96,71 @@ window.NEWS = {
   {
    "date": "2026-12-12T15:14",
    "text": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581"
   },
   {
    "date": "2026-12-12T03:37",
    "text": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6"
-  },
-  {
-   "date": "2026-12-12T04:02",
-   "text": "キーウで車爆発、4人死亡　軍幹部か　ロシア関与のテロとみて捜査",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7"
-  },
-  {
-   "date": "2026-12-12T12:09",
-   "text": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
-  },
-  {
-   "date": "2026-12-12T14:02",
-   "text": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560"
-  },
-  {
-   "date": "2026-12-12T14:42",
-   "text": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551"
-  },
-  {
-   "date": "2026-12-12T11:57",
-   "text": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
-  },
-  {
-   "date": "2026-12-12T11:46",
-   "text": "サイバー攻撃で出荷停止のサントリー、代替システムで出荷再開",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540"
-  },
-  {
-   "date": "2026-12-12T11:26",
-   "text": "FIFA会長選に立候補の田嶋氏、本田圭佑氏の仲介で選手団体と会談へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90528"
   }
  ],
  "articles": [
+  {
+   "cat": "sports",
+   "date": "2026-12-12T20:38",
+   "title": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
+   "summary": "ラグビーのリーグワンが開幕し、連覇を狙う神戸が黒星スタートとなった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T20:26",
+   "title": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
+   "summary": "国民民主党の榛葉幹事長は、食料品の消費税減税法案が委員会で否決されたことを受け止めて判断すべきだと述べた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T20:05",
+   "title": "細野復興相「特定帰還居住区域、さらなる避難指示解除へ努力」",
+   "summary": "細野復興大臣は、特定帰還居住区域について、さらなる避難指示の解除に向けて努力する考えを示した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-12T20:01",
+   "title": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
+   "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
+  },
+  {
+   "cat": "intl",
+   "date": "2026-12-12T19:18",
+   "title": "セルビア　防衛産業の工場で大規模な爆発　死傷者多数か",
+   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、多数の死傷者が出ているとみられる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-12T18:25",
+   "title": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
+   "summary": "拉致被害者の家族が、解決が進まない異常な状態に怒りの気持ちを持ってほしいと訴えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
+  },
   {
    "cat": "crime",
    "date": "2026-12-12T18:01",
    "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
    "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-2"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642"
   },
   {
    "cat": "disaster",
@@ -119,8 +168,15 @@ window.NEWS = {
    "title": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
    "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-1",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-12T17:00",
+   "title": "熊本　過去の地震の痕跡発見か　海と陸の断層が連動の可能性も",
+   "summary": "熊本で過去の地震の痕跡とみられるものが見つかり、海と陸の断層が連動した可能性も指摘されている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
   },
   {
    "cat": "intl",
@@ -128,7 +184,7 @@ window.NEWS = {
    "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
    "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-3"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
   },
   {
    "cat": "politics",
@@ -144,7 +200,7 @@ window.NEWS = {
    "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
    "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-5"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581"
   },
   {
    "cat": "politics",
@@ -529,62 +585,6 @@ window.NEWS = {
    "summary": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりの後に死亡した事件で、参加者が、隊員から家族の反対を理由に病院に行きたくないと言われたと話していることが分かった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261210de89599"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-10T16:11",
-   "title": "北朝鮮が弾道ミサイルの可能性があるもの発射　防衛省",
-   "summary": "防衛省は、北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表した。海上保安庁は船舶に対し、落下物を見つけても近づかないよう呼びかけている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T15:40",
-   "title": "食料品の消費税減税法案、あす首相に質疑　自民・立民が合意",
-   "summary": "食料品の消費税減税法案をめぐり、あす高市首相に質疑を行うことで自民党と立憲民主党が合意した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#taxbill"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T15:30",
-   "title": "自民青年局、総裁選の党員投票年齢を18歳以上に引き下げ提言",
-   "summary": "自民党青年局は、総裁選挙の党員投票の年齢を18歳以上に引き下げるよう提言した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#youth"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-10T15:30",
-   "title": "日経平均459円高の5万9814円で反発　TOPIXも上昇",
-   "summary": "10日の日経平均株価は前日比459円05銭高の5万9814円04銭で取引を終えた。TOPIXは23.72ポイント高の3894.61。",
-   "source": "株探",
-   "url": "https://kabutan.jp/news/marketnews/?b=n202612100892"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-10T15:28",
-   "title": "自民作業チーム、首相の国会出席のあり方で意見交換",
-   "summary": "自民党の国会改革の作業チームで、外交に専念できる環境を整えるべきだといった指摘が出た。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261210de89583"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-10T15:10",
-   "title": "出光興産のカーシェアに不正アクセス　個人情報が漏えい",
-   "summary": "出光興産のカーシェアサービスが不正アクセスを受け、氏名などの個人情報が漏えいした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#idemitsu"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-10T14:14",
-   "title": "消費税減税の影響受ける外食に、政府が7%分の割引クーポン支援策",
-   "summary": "食料品の消費税減税で影響を受ける外食産業向けに、政府は7%分の割引クーポンの支援策を打ち出した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#coupon"
   }
  ]
 };
