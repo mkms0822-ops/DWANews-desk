@@ -2,6 +2,33 @@
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
   "cat": "disaster",
+  "date": "2026-12-13T18:05",
+  "title": "佐田岬沖の小型機墜落、水中カメラ調査で「機内に人影らしきもの」",
+  "summary": "愛媛県の佐田岬沖で墜落した小型機について、水中カメラによる調査で機内に人影のようなものが確認されたということです。搭乗していた3人の行方は分かっておらず、捜索と機体の調査が続いています。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901",
+  "archived": "2026-12-14"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-13T16:14",
+  "title": "米中間選挙、下院は民主党の大勝で確定　1990年以来の議席差",
+  "summary": "アメリカの中間選挙で、下院は民主党が大きく議席を伸ばして勝利することが確定しました。NHKによると1990年以来の大勝で、トランプ政権の議会運営に影響しそうです。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90845",
+  "archived": "2026-12-14"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-13T15:01",
+  "title": "南京事件の追悼式典、中国副首相「軍国主義の再燃は決して許さない」",
+  "summary": "日中関係の冷え込みが続くなか、中国・南京で南京事件の犠牲者を追悼する式典が開かれた。出席した劉国中副首相は、軍国主義の再燃を決して許さないと述べ、日本をけん制した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90815",
+  "archived": "2026-12-14"
+ },
+ {
+  "cat": "disaster",
   "date": "2026-12-13T12:17",
   "title": "九州南部・奄美で14日未明にかけ激しい雨のおそれ　関東も14日は荒天に",
   "summary": "前線と低気圧の影響で、九州南部と奄美地方では13日昼すぎから14日未明にかけて、雷を伴った激しい雨が降るおそれがある。気象台は土砂災害や低い土地の浸水、川の増水に注意するよう呼びかけている。",
@@ -17,6 +44,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
   "archived": "2026-12-13"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-13T05:42",
+  "title": "セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
+  "summary": "セルビアの防衛産業の工場で爆発があり、11人が死亡、1700人以上がけがをした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+  "archived": "2026-12-14"
  },
  {
   "cat": "politics",
@@ -107,6 +143,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
   "archived": "2026-12-13"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-12T17:39",
+  "title": "愛媛・佐田岬沖で行方不明の小型機とみられる機体見つかる",
+  "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639",
+  "archived": "2026-12-14"
  },
  {
   "cat": "disaster",
@@ -224,6 +269,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494",
   "archived": "2026-12-12"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-12T04:02",
+  "title": "キーウで車爆発、4人死亡　軍幹部か　ロシア関与のテロとみて捜査",
+  "summary": "ウクライナの首都キーウで車が爆発し4人が死亡した。軍の幹部とみられ、ロシアが関与したテロとみて捜査が行われている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7",
+  "archived": "2026-12-14"
  },
  {
   "cat": "politics",
@@ -350,6 +404,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
   "archived": "2026-12-11"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-11T11:58",
+  "title": "サントリーのシステム障害はサイバー攻撃　きょうは出荷できず",
+  "summary": "サントリーはシステム障害がサイバー攻撃によるもので、11日は出荷できないと明らかにした。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
+  "archived": "2026-12-14"
  },
  {
   "cat": "crime",
