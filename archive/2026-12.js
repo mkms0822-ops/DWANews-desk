@@ -2,6 +2,15 @@
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
   "cat": "disaster",
+  "date": "2026-12-13T09:14",
+  "title": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
+  "summary": "旅客船「飛鳥2」が相模湾沖で一時航行できなくなった。電気系統の不具合の可能性がある。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "disaster",
   "title": "九州南部から東へ低気圧、13日夕方から14日朝に激しい雨のおそれ",
   "summary": "前線を伴う低気圧が九州南部付近を通って東へ進み、13日夕方から14日午前中にかけて激しい雨が降る見込み。気象庁などは土砂災害や低い土地の浸水、河川の増水に十分注意するよう呼びかけている。",
   "source": "NHK",
@@ -19,12 +28,48 @@
   "archived": "2026-12-13"
  },
  {
+  "cat": "politics",
+  "date": "2026-12-12T16:20",
+  "title": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
+  "summary": "木原官房長官は、拉致問題の解決に向けてあらゆる手段を尽くす考えを示した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T15:14",
+  "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
+  "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T14:42",
+  "title": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
+  "summary": "世田谷一家殺害事件から、まもなく26年となるのを前に、警視庁が情報提供を呼びかけた。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551",
+  "archived": "2026-12-13"
+ },
+ {
   "cat": "disaster",
   "date": "2026-12-12T12:09",
   "title": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
   "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、特殊救難隊が潜水などで乗っていた3人を捜している。",
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482",
+  "archived": "2026-12-13"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-12T05:47",
+  "title": "楽天証券の情報漏えい、管理体制の不備で経営陣の責任も焦点に",
+  "summary": "楽天証券の情報漏えい問題で、管理体制の不備をめぐり、経営陣の責任も焦点になっている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90483",
   "archived": "2026-12-13"
  },
  {

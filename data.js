@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T16:20:24+09:00",
+ "updated": "2026-12-13T17:47:29+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,15 +33,35 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-13T17:22",
+   "text": "阪神JF、ジーティーマイカが優勝　前川恭子師が女性調教師初のJRA・G1制覇",
+   "url": "https://www.oita-press.co.jp/1004000000/2026/12/13/NP2026121301000550"
+  },
+  {
+   "date": "2026-12-13T17:01",
+   "text": "高市首相、G20サミット出席のため米国へ出発　トランプ氏との接触探る",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90781"
+  },
+  {
+   "date": "2026-12-13T17:00",
+   "text": "東京・足立で乗用車とトラック衝突、6人けが　ひき逃げの疑いで捜査",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90861"
+  },
+  {
    "date": "2026-12-13T15:37",
    "text": "【速報】イオンモールKYOTO（京都駅南）の敷地内で不審物　警察が避難誘導・交通規制",
    "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b",
    "pin": true
   },
   {
-   "date": "2026-12-13",
-   "text": "北朝鮮、日本の長射程ミサイル配備地を「重要な標的」に指定と表明　北海道への配備に反発",
-   "url": "https://news.yahoo.co.jp/articles/d81969690080de617cac01e2d22a11c9e83c436e"
+   "date": "2026-12-13T15:01",
+   "text": "南京事件追悼式典で中国副首相「軍国主義の再燃許さない」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90815"
+  },
+  {
+   "date": "2026-12-13T15:00",
+   "text": "「飛鳥2」横浜港に到着、乗客・乗員1300人余りにけが人なし",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90833"
   },
   {
    "date": "2026-12-13T14:06",
@@ -69,11 +89,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90773"
   },
   {
-   "date": "2026-12-13T09:14",
-   "text": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
-  },
-  {
    "date": "2026-12-13T09:10",
    "text": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
@@ -87,34 +102,42 @@ window.NEWS = {
    "date": "2026-12-13T06:35",
    "text": "ANA、不正アクセスの試み確認　会員ページ停止、国内貨物も受付停止",
    "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
-  },
-  {
-   "date": "2026-12-13T05:47",
-   "text": "ウクライナ、停電深刻化　国連機関「子どもに最も危険な冬に」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90731"
-  },
-  {
-   "date": "2026-12-13T05:42",
-   "text": "【速報】セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735"
-  },
-  {
-   "date": "2026-12-13T05:35",
-   "text": "硫黄島の噴火で溶岩流を確認　気象庁が船舶に警戒呼びかけ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
-  },
-  {
-   "date": "2026-12-13T05:23",
-   "text": "EV購入補助、来月の登録車から再び対象に　最大78万円軸に最終調整",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
-  },
-  {
-   "date": "2026-12-13T05:07",
-   "text": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
   }
  ],
  "articles": [
+  {
+   "cat": "sports",
+   "date": "2026-12-13T17:22",
+   "title": "阪神JF、1番人気ジーティーマイカが2歳女王に　前川恭子師が女性調教師初のJRA・G1制覇",
+   "summary": "阪神競馬場で行われた2歳牝馬のG1・阪神ジュベナイルフィリーズは、松山弘平騎手騎乗の1番人気ジーティーマイカが優勝した。管理する前川恭子調教師はJRAの女性調教師として初めてG1を制し、松山騎手はJRA通算1500勝に到達した。",
+   "source": "大分合同新聞（共同）",
+   "url": "https://www.oita-press.co.jp/1004000000/2026/12/13/NP2026121301000550"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-13T17:14",
+   "title": "成層圏へ機器運ぶ気球の飛行実験、浮上せず中止　岩手・宮古",
+   "summary": "福島県南相馬市の宇宙開発企業AstroXが13日、岩手県宮古市で機器を載せた気球を成層圏へ飛ばす実験を試みたが、気球が浮かばず中止となった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90865"
+  },
+  {
+   "cat": "politics",
+   "top": true,
+   "date": "2026-12-13T17:01",
+   "title": "高市首相、G20サミット出席のため米国へ　政府専用機で羽田を出発",
+   "summary": "高市首相は13日夕方、米国で開かれるG20サミット（主要20か国・地域首脳会議）に出席するため、政府専用機で羽田空港を出発する。現地ではトランプ大統領ら各国首脳との接触の機会を探るとみられる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90781"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-13T17:00",
+   "title": "東京・足立で乗用車とトラックが衝突、6人けが　ひき逃げなどの疑いで捜査",
+   "summary": "13日未明、東京・足立区の交差点で乗用車がトラックと衝突し、乗用車に乗っていた6人がけがをして病院に運ばれた。乗用車から逃げた人たちが後に警察署に出向いており、警察がひき逃げなどの疑いで調べている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90861"
+  },
   {
    "cat": "crime",
    "top": true,
@@ -123,6 +146,30 @@ window.NEWS = {
    "summary": "13日午後、京都市南区西九条鳥居口町の「イオンモールKYOTO」の敷地内で不審物が見つかった。警察と消防が出動して買い物客を避難させ、周辺の交通を規制して中身などの確認を進めている。現場はJR京都駅の南側で、日曜日の午後とあって多くの人が行き交い、一時騒然となった。不審物が何かは、午後4時の時点では明らかになっていない。",
    "source": "関西テレビ（Yahoo!ニュース）・京都新聞・ABCニュース",
    "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-13T15:01",
+   "title": "南京事件の追悼式典、中国副首相「軍国主義の再燃は決して許さない」",
+   "summary": "日中関係の冷え込みが続くなか、中国・南京で南京事件の犠牲者を追悼する式典が開かれた。出席した劉国中副首相は、軍国主義の再燃を決して許さないと述べ、日本をけん制した。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90815"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T15:00",
+   "title": "旅客船「飛鳥2」、修理を終えて横浜港に到着　乗客・乗員にけが人なし",
+   "summary": "12日夜に電気系統の不具合で自力航行ができなくなった旅客船「飛鳥2」は、修理を終えて13日午後に横浜港に到着した。乗客・乗員あわせて1300人余りにけが人はいなかった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90833"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-13T14:42",
+   "title": "サンタ姿で高齢者に薪を無料配達　岩手・久慈の「サンタのまき配り」",
+   "summary": "岩手県久慈市で、地域の団体がサンタクロースの格好で高齢者の家を回り、冬の暖房用の薪を無料で届けた。毎年この時期に行われている恒例の取り組み。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90826"
   },
   {
    "cat": "disaster",
@@ -197,14 +244,6 @@ window.NEWS = {
    "date": "2026-12-13T09:24"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-13T09:14",
-   "title": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
-   "summary": "旅客船「飛鳥2」が相模湾沖で一時航行できなくなった。電気系統の不具合の可能性がある。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
-  },
-  {
    "cat": "medical",
    "date": "2026-12-13T09:10",
    "title": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
@@ -269,8 +308,7 @@ window.NEWS = {
    "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
    "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
   },
   {
    "cat": "politics",
@@ -402,36 +440,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-12T16:20",
-   "title": "木原官房長官「拉致問題の解決へあらゆる手段を尽くす」",
-   "summary": "木原官房長官は、拉致問題の解決に向けてあらゆる手段を尽くす考えを示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-4"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-12T15:14",
-   "title": "米国防総省当局者「日本は安全保障環境を現実的に」　防衛費めぐり",
-   "summary": "アメリカ国防総省の当局者は、防衛費をめぐり、日本が安全保障環境を現実的にとらえるべきだと述べた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581"
-  },
-  {
    "cat": "local",
    "date": "2026-12-12T14:59",
    "title": "子ザル「パンチ」の突然の死に別れ惜しむ声　海外でも相次ぎ報道",
    "summary": "子ザル「パンチ」の突然の死を悼む声が広がり、海外でも相次いで報じられている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-202612112de90532"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-12T14:42",
-   "title": "世田谷一家殺害事件からまもなく26年　警視庁が情報提供呼びかけ",
-   "summary": "世田谷一家殺害事件から、まもなく26年となるのを前に、警視庁が情報提供を呼びかけた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90551"
   },
   {
    "cat": "intl",
@@ -505,14 +519,6 @@ window.NEWS = {
    "summary": "アメリカとロシアの首脳が、ウクライナでの一時停戦で合意した。年末年始などが対象とされる。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-12T05:47",
-   "title": "楽天証券の情報漏えい、管理体制の不備で経営陣の責任も焦点に",
-   "summary": "楽天証券の情報漏えい問題で、管理体制の不備をめぐり、経営陣の責任も焦点になっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90483"
   },
   {
    "cat": "crime",
