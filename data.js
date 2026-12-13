@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T11:52+09:00",
+ "updated": "2026-12-13T14:47+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,31 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-13T14:06",
+   "text": "東海北陸道、事故で五箇山IC～福光IC間が上下線通行止め",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90819"
+  },
+  {
+   "date": "2026-12-13T13:14",
+   "text": "北陸3県の倒産、1～11月で247件　2014年以降で最多",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90805"
+  },
+  {
+   "date": "2026-12-13T12:17",
+   "text": "九州南部・奄美、14日未明にかけ激しい雨のおそれ　土砂災害に注意",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90788"
+  },
+  {
+   "date": "2026-12-13T11:43",
+   "text": "足立区の女性殺害、傷は11か所　知人男性の死亡との関連捜査",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
+  },
+  {
+   "date": "2026-12-13T10:48",
+   "text": "富山・砺波で3人が車にはねられ、2人が意識不明の重体",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90773"
+  },
+  {
    "date": "2026-12-13T09:14",
    "text": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
@@ -46,6 +71,16 @@ window.NEWS = {
    "date": "2026-12-13T07:44",
    "text": "米大統領、ゼレンスキー大統領にロシア訪問を促す　英メディア報道",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
+  },
+  {
+   "date": "2026-12-13T06:35",
+   "text": "ANA、不正アクセスの試み確認　会員ページ停止、国内貨物も受付停止",
+   "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
+  },
+  {
+   "date": "2026-12-13T05:47",
+   "text": "ウクライナ、停電深刻化　国連機関「子どもに最も危険な冬に」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90731"
   },
   {
    "date": "2026-12-13T05:42",
@@ -67,44 +102,73 @@ window.NEWS = {
    "date": "2026-12-13T05:07",
    "text": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
-  },
-  {
-   "date": "2026-12-13T05:02",
-   "text": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
-  },
-  {
-   "date": "2026-12-13T04:54",
-   "text": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
-  },
-  {
-   "date": "2026-12-13T04:47",
-   "text": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
-  },
-  {
-   "date": "2026-12-12T22:55",
-   "text": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
-  },
-  {
-   "date": "2026-12-12T22:02",
-   "text": "ラグビー　花園近鉄ライナーズの選手、路上トラブルで活動参加停止",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90702"
-  },
-  {
-   "date": "2026-12-12T21:49",
-   "text": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
-  },
-  {
-   "date": "2026-12-12T18:52",
-   "text": "九州南部から東日本、13日夕方〜14日朝に激しい雨のおそれ　土砂災害に注意",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90627"
   }
  ],
  "articles": [
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T14:06",
+   "title": "東海北陸道、事故で五箇山IC～福光IC間の上下線が通行止め",
+   "summary": "富山県警高速隊などによると、東海北陸自動車道は事故のため、13日午後0時20分から富山県南砺市の五箇山インターチェンジと福光インターチェンジの間の上下線で通行止めとなっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90819"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-13T13:14",
+   "title": "北陸3県の倒産、1～11月で247件　2014年以降で最多",
+   "summary": "民間の信用調査会社のまとめで、富山・石川・福井の北陸3県のことし1月から11月までの企業倒産は累計247件となった。2014年以降で最も多い水準となっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90805"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-13T12:46",
+   "title": "三重・鈴鹿で「ことしを表す漢字」の展示会",
+   "summary": "三重県鈴鹿市の考古博物館で、市民などから募集した「ことし1年を表す漢字1字」を紹介する展示会が開かれている。年の瀬に1年を振り返る企画として行われている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90800"
+  },
+  {
+   "cat": "medical",
+   "date": "2026-12-13T12:24",
+   "title": "ノーベル化学賞・北川進さんの開発材料、ハンカチのデザインに",
+   "summary": "2025年のノーベル化学賞を受賞した京都大学の北川進さんが開発した材料の特徴を、デザインに取り入れたハンカチが販売されている。研究成果を身近に感じてもらう取り組みとなっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90776"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T12:17",
+   "title": "九州南部・奄美で14日未明にかけ激しい雨のおそれ　関東も14日は荒天に",
+   "summary": "前線と低気圧の影響で、九州南部と奄美地方では13日昼すぎから14日未明にかけて、雷を伴った激しい雨が降るおそれがある。気象台は土砂災害や低い土地の浸水、川の増水に注意するよう呼びかけている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90788"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-13T12:05",
+   "title": "奈良マラソン、約1万8000人が古都を駆け抜ける",
+   "summary": "17回目となる「奈良マラソン」が13日に行われ、およそ1万8000人のランナーが奈良市の中心部などのコースを走った。世界遺産の周辺を巡る冬の恒例行事となっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90795"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-13T11:43",
+   "title": "足立区のアパート女性殺害、刺し傷など11か所　知人男性の死亡との関連捜査",
+   "summary": "東京・足立区のアパートで20代の女性が死亡しているのが見つかった事件で、女性の体に刃物による傷など11か所があったことが警視庁への取材でわかった。警視庁は、女性の知人とみられる男性の死亡との関連を調べている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-13T10:48",
+   "title": "富山・砺波で横断中の3人が車にはねられる　2人が意識不明の重体",
+   "summary": "12日夜、富山県砺波市の市道で道路を横断していた3人が乗用車にはねられた。30代の男性会社員2人が意識不明の重体で、警察が事故の状況を調べている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90773"
+  },
   {
    "cat": "medical",
    "title": "ニワトリの飼い方で卵の味に違い　東京農工大などが分析",
@@ -139,6 +203,14 @@ window.NEWS = {
   },
   {
    "cat": "conflict",
+   "date": "2026-12-13T05:47",
+   "title": "ウクライナ、エネルギー施設への攻撃続き停電深刻　国連機関「最も命が脅かされる冬に」",
+   "summary": "ロシア軍によるウクライナのエネルギー関連施設への攻撃がほぼ連日続き、停電が深刻になっている。国連機関は、子どもたちにとって侵攻開始以降で最も危険な冬になるおそれがあると警告している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90731"
+  },
+  {
+   "cat": "conflict",
    "date": "2026-12-13T05:42",
    "title": "セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
    "summary": "セルビアの防衛産業の工場で爆発があり、11人が死亡、1700人以上がけがをした。",
@@ -154,6 +226,14 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
    "top": true
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-13T05:29",
+   "title": "岩手・奥州で80代夫婦が横断中にはねられ、妻が死亡",
+   "summary": "12日午後5時ごろ、岩手県奥州市前沢の市道で道路を横断していた80代の夫婦が車にはねられた。妻が死亡し、夫も大けがをした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90734"
   },
   {
    "cat": "economy",
@@ -196,6 +276,14 @@ window.NEWS = {
    "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、13日も搭乗していた3人の捜索が続けられている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-13",
+   "title": "ANA、不正アクセスの試みを確認　会員ページ停止は予防措置、国内貨物の受付も停止",
+   "summary": "全日空は一部システムで不正アクセスの試みを確認したと公表し、当初「システムの不具合」としていた会員向けページの停止を、会員情報を守るための予防措置と説明し直した。ANA Cargoは国内貨物の予約・受付を全空港で停止していると案内している。",
+   "source": "ANA",
+   "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
   },
   {
    "cat": "sports",
@@ -255,29 +343,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
   },
   {
-   "cat": "disaster",
-   "title": "九州南部から東へ低気圧、13日夕方から14日朝に激しい雨のおそれ",
-   "summary": "前線を伴う低気圧が九州南部付近を通って東へ進み、13日夕方から14日午前中にかけて激しい雨が降る見込み。気象庁などは土砂災害や低い土地の浸水、河川の増水に十分注意するよう呼びかけている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90627",
-   "date": "2026-12-12T18:52"
-  },
-  {
    "cat": "politics",
    "date": "2026-12-12T18:25",
    "title": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
    "summary": "拉致被害者の家族が、解決が進まない異常な状態に怒りの気持ちを持ってほしいと訴えた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-12T18:01",
-   "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
-   "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
-   "top": true
   },
   {
    "cat": "disaster",
@@ -345,20 +416,13 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-12T12:09",
-   "title": "愛媛・佐田岬沖の小型機墜落　特殊救難隊が潜水などで3人を捜索",
-   "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、特殊救難隊が潜水などで乗っていた3人を捜している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-12T11:57",
    "title": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
    "summary": "宮城県の山中で見つかった2人の遺体のうち、静岡県の大学生のスマートフォンが見つかっていないことが分かった。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543",
+   "top": true
   },
   {
    "cat": "economy",
@@ -459,6 +523,14 @@ window.NEWS = {
    "top": true
   },
   {
+   "cat": "ai",
+   "date": "2026-12-12",
+   "title": "VRChat、生成AIで作ったアバターの販売を停止　ワールドにはAI使用ラベル",
+   "summary": "ソーシャルVRサービスのVRChatが、公式のアバター売り場で生成AIを使って作られたアバターの取り扱いを停止した。あわせてワールドにAIの使用を示すラベルを導入する。",
+   "source": "電ファミニコゲーマー",
+   "url": "https://news.denfaminicogamer.jp/news/261212a"
+  },
+  {
    "cat": "disaster",
    "date": "2026-12-11T22:23",
    "title": "【地震】北海道と青森県で震度4　津波の心配なし",
@@ -493,28 +565,12 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "economy",
-   "date": "2026-12-11T13:50",
-   "title": "日経平均が急落　前場は1925円安の5万7888円、一時2000円超安",
-   "summary": "11日の東京株式市場で日経平均株価は大幅に反落し、前場を1925円92銭安の5万7888円12銭で終えた。米株急落の流れを受け、AI関連などが売られた。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261211/881834.html"
-  },
-  {
    "cat": "crime",
    "date": "2026-12-11T11:58",
    "title": "サントリーのシステム障害はサイバー攻撃　きょうは出荷できず",
    "summary": "サントリーはシステム障害がサイバー攻撃によるもので、11日は出荷できないと明らかにした。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-11T11:54",
-   "title": "宮城の山中で女性2人の遺体　1人は静岡県の大学生と判明",
-   "summary": "宮城県の山中で女性2人の遺体が見つかり、身元不明だった1人は静岡県の大学生と判明した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89960"
   },
   {
    "cat": "conflict",
@@ -547,6 +603,14 @@ window.NEWS = {
    "summary": "10日のニューヨーク市場でダウ平均は1586ドル58セント安の4万9148ドル59セントで取引を終えた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89924"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-11",
+   "title": "OpenAI、初のハードウェア端末の発表を年内は見送り　アルトマンCEOが説明",
+   "summary": "OpenAIのアルトマンCEOは、当初2026年中に披露するとしていた初のハードウェア端末について、年内の発表は行わない考えを示した。米経済誌フォーチュンが報じた。",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
   }
  ]
 };
