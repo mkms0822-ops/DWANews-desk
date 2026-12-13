@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T05:43+09:00",
+ "updated": "2026-12-13T11:16+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -39,8 +39,33 @@ window.NEWS = {
    "pin": true
   },
   {
+   "date": "2026-12-13T07:44",
+   "text": "米大統領、ゼレンスキー大統領にロシア訪問を促す　英メディア報道",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
+  },
+  {
+   "date": "2026-12-13T09:14",
+   "text": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
+  },
+  {
+   "date": "2026-12-13T05:35",
+   "text": "硫黄島の噴火で溶岩流を確認　気象庁が船舶に警戒呼びかけ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
+  },
+  {
+   "date": "2026-12-13T05:23",
+   "text": "EV購入補助、来月の登録車から再び対象に　最大78万円軸に最終調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
+  },
+  {
+   "date": "2026-12-13T09:10",
+   "text": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
+  },
+  {
    "date": "2026-12-13T04:47",
-   "text": "【速報】愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
+   "text": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
   },
   {
@@ -74,39 +99,54 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
   },
   {
-   "date": "2026-12-12T19:18",
-   "text": "セルビアで工場爆発　7人死亡、約1300人けが",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
-  },
-  {
-   "date": "2026-12-12T20:26",
-   "text": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
-  },
-  {
-   "date": "2026-12-12T20:05",
-   "text": "細野復興相「特定帰還居住区域、さらなる避難指示解除へ努力」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678"
-  },
-  {
-   "date": "2026-12-12T18:25",
-   "text": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
-  },
-  {
-   "date": "2026-12-12T17:00",
-   "text": "熊本　過去の地震の痕跡発見か　海と陸の断層が連動の可能性も",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
-  },
-  {
-   "date": "2026-12-12T20:38",
-   "text": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
+   "date": "2026-12-13T05:42",
+   "text": "【速報】セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735"
   }
  ],
  "articles": [
   {
-   "cat": "intl",
+   "cat": "disaster",
+   "date": "2026-12-13T09:14",
+   "title": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
+   "summary": "旅客船「飛鳥2」が相模湾沖で一時航行できなくなった。電気系統の不具合の可能性がある。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-13T09:10",
+   "title": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
+   "summary": "山形大学は、脳腫瘍のマウスの生存期間を延ばす実験に成功したと発表した。鍵になるのは「がん幹細胞」とされる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-13T07:44",
+   "title": "米大統領、ゼレンスキー大統領にロシア訪問を促す　英メディア報道",
+   "summary": "英メディアは、アメリカの大統領がウクライナのゼレンスキー大統領にロシアを訪問するよう促したと報じた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T05:35",
+   "title": "硫黄島の噴火で溶岩流を確認　気象庁が船舶に警戒呼びかけ",
+   "summary": "硫黄島の噴火で溶岩流が確認され、気象庁は船舶に警戒を呼びかけている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-13T05:23",
+   "title": "EV購入補助、来月の登録車から再び対象に　最大78万円軸に最終調整",
+   "summary": "EV（電気自動車）の購入補助について、来月登録する車から再び対象とする方向で、最大78万円を軸に最終調整が行われている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
+  },
+  {
+   "cat": "politics",
    "date": "2026-12-13T05:07",
    "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
    "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
@@ -135,8 +175,7 @@ window.NEWS = {
    "title": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
    "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、13日も搭乗していた3人の捜索が続けられている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
   },
   {
    "cat": "sports",
@@ -147,12 +186,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
   },
   {
-   "cat": "intl",
-   "date": "2026-12-12T22:10",
-   "title": "セルビアで工場爆発　7人死亡、約1300人けが　ロイター通信",
-   "summary": "セルビアの防衛産業の工場で大規模な爆発があり、ロイター通信は7人が死亡し、約1300人がけがをしたと伝えた。",
+   "cat": "conflict",
+   "date": "2026-12-13T05:42",
+   "title": "セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
+   "summary": "セルビアの防衛産業の工場で爆発があり、11人が死亡、1700人以上がけがをした。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90673"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+   "top": true
   },
   {
    "cat": "sports",
@@ -235,7 +275,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
   },
   {
-   "cat": "intl",
+   "cat": "politics",
    "date": "2026-12-12T16:46",
    "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
    "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
@@ -339,7 +379,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90388"
   },
   {
-   "cat": "intl",
+   "cat": "conflict",
    "date": "2026-12-12T07:14",
    "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
    "summary": "アメリカとロシアの首脳が、ウクライナでの一時停戦で合意した。年末年始などが対象とされる。",
@@ -403,7 +443,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458"
   },
   {
-   "cat": "intl",
+   "cat": "politics",
    "date": "2026-12-11T19:17",
    "title": "中国の習近平主席がG20に出席へ　米中首脳会談の見通し",
    "summary": "中国の習近平国家主席がG20サミットに出席する見通しとなり、米中首脳会談が行われる見通し。",
@@ -467,7 +507,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90102"
   },
   {
-   "cat": "intl",
+   "cat": "politics",
    "date": "2026-12-11T13:20",
    "title": "高市首相、来週のG20サミットで経済成長などの取り組み訴えへ",
    "summary": "高市首相は来週のG20サミットに出席し、経済成長などの取り組みを訴える考えを示した。",
@@ -491,7 +531,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911"
   },
   {
-   "cat": "intl",
+   "cat": "politics",
    "date": "2026-12-11T12:18",
    "title": "イスラエル新首相「ガザ和平計画を尊重し完全に実施」",
    "summary": "イスラエルのアイゼンコット新首相は、ガザの和平計画を尊重し完全に実施すると述べた。",
@@ -523,7 +563,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964"
   },
   {
-   "cat": "intl",
+   "cat": "politics",
    "date": "2026-12-11T07:57",
    "title": "米タイム誌「今年の人」にアンソロピックのアモデイCEO",
    "summary": "アメリカのタイム誌は今年の人に、AI企業アンソロピックのアモデイCEOを選んだ。",
@@ -545,46 +585,6 @@ window.NEWS = {
    "summary": "10日のニューヨーク市場でダウ平均は1586ドル58セント安の4万9148ドル59セントで取引を終えた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89924"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-11T05:32",
-   "title": "イスラエル議会が新政権を信任　ネタニヤフ首相退任",
-   "summary": "イスラエル議会は10日、アイゼンコット氏を首相とする新政権を賛成多数で信任した。ネタニヤフ首相は退任した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T05:22",
-   "title": "芥川賞の候補作5作品発表　3人が初の候補",
-   "summary": "芥川賞の候補作5作品が発表され、3人が初めて候補となった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-2"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-11T05:19",
-   "title": "プーチン大統領、ウクライナ東部州の掌握に自信示す",
-   "summary": "ロシアのプーチン大統領は、侵攻5年を前にウクライナ東部の州の掌握に自信を示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-3"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-11T05:01",
-   "title": "ノーベル平和賞授賞式　ピレイ氏「正義こそが平和に不可欠」",
-   "summary": "ノーベル平和賞の授賞式で、ピレイ氏は平和には正義が欠かせないと訴えた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-4"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-11T04:43",
-   "title": "トランプ大統領、中国との貿易摩擦の「休戦」延長の意向",
-   "summary": "アメリカのトランプ大統領は、中国との貿易摩擦の休戦を延長する意向を示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb#1211-5"
   }
  ]
 };
