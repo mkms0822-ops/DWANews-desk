@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T17:47:29+09:00",
+ "updated": "2026-12-13T20:51:09+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,31 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-13T19:23",
+   "text": "南岸低気圧、九州南部と伊豆諸島で非常に激しい雨のおそれ　土砂災害警戒",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
+  },
+  {
+   "date": "2026-12-13T18:46",
+   "text": "イスラエルで新政権への抗議集会、一部で混乱",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90909"
+  },
+  {
+   "date": "2026-12-13T18:33",
+   "text": "ANA系の航空貨物も受付停止　会員サービスへの不正アクセスの影響",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90915"
+  },
+  {
+   "date": "2026-12-13T18:05",
+   "text": "佐田岬沖の小型機墜落、水中カメラで「機内に人影らしきもの」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901"
+  },
+  {
+   "date": "2026-12-13T17:53",
+   "text": "自民・鈴木幹事長、消費税と定数削減の法案「延長国会で成立図る」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90870"
+  },
+  {
    "date": "2026-12-13T17:22",
    "text": "阪神JF、ジーティーマイカが優勝　前川恭子師が女性調教師初のJRA・G1制覇",
    "url": "https://www.oita-press.co.jp/1004000000/2026/12/13/NP2026121301000550"
@@ -49,9 +74,8 @@ window.NEWS = {
   },
   {
    "date": "2026-12-13T15:37",
-   "text": "【速報】イオンモールKYOTO（京都駅南）の敷地内で不審物　警察が避難誘導・交通規制",
-   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b",
-   "pin": true
+   "text": "京都・イオンモールKYOTOで不審物騒ぎ　警察が一時避難誘導・交通規制",
+   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
   },
   {
    "date": "2026-12-13T15:01",
@@ -74,37 +98,76 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90805"
   },
   {
-   "date": "2026-12-13T12:17",
-   "text": "九州南部・奄美、14日未明にかけ激しい雨のおそれ　土砂災害に注意",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90788"
-  },
-  {
    "date": "2026-12-13T11:43",
    "text": "足立区の女性殺害、傷は11か所　知人男性の死亡との関連捜査",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
-  },
-  {
-   "date": "2026-12-13T10:48",
-   "text": "富山・砺波で3人が車にはねられ、2人が意識不明の重体",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90773"
-  },
-  {
-   "date": "2026-12-13T09:10",
-   "text": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
-  },
-  {
-   "date": "2026-12-13T07:44",
-   "text": "米大統領、ゼレンスキー大統領にロシア訪問を促す　英メディア報道",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
-  },
-  {
-   "date": "2026-12-13T06:35",
-   "text": "ANA、不正アクセスの試み確認　会員ページ停止、国内貨物も受付停止",
-   "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "date": "2026-12-13T19:29",
+   "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
+   "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T19:23",
+   "title": "南岸低気圧で九州南部と伊豆諸島に非常に激しい雨のおそれ　土砂災害などに警戒を",
+   "summary": "南岸低気圧が近づく影響で、九州南部や伊豆諸島では14日にかけて非常に激しい雨が降るおそれがあります。気象庁は土砂災害や低い土地の浸水、落雷や突風に注意・警戒するよう呼びかけています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-13T18:46",
+   "title": "イスラエルで新政権への抗議集会、一部で混乱",
+   "summary": "イスラエルで発足した新政権に反対する人たちが抗議集会を開き、一部で混乱が起きました。新政権の方針をめぐり国内の対立が続いています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90909"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-13T18:33",
+   "title": "ANA、不正アクセスの影響で会員サービス停止　系列の航空貨物も受付停止",
+   "summary": "全日空で会員向けサービスへの不正アクセスが確認され、ANAは会員ページを停止しました。影響は系列の航空貨物にも及び、受付を停止しています。情報流出の有無は調査中としています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90915"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-13T18:25",
+   "title": "来年のえと「ひつじ」の巨大パネルお目見え　富山市の動物園",
+   "summary": "富山市の動物園に、来年のえとの「ひつじ」を描いた大きなパネルが設置されました。年末年始の来園者を迎える恒例の飾りです。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90905"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T18:05",
+   "title": "佐田岬沖の小型機墜落、水中カメラ調査で「機内に人影らしきもの」",
+   "summary": "愛媛県の佐田岬沖で墜落した小型機について、水中カメラによる調査で機内に人影のようなものが確認されたということです。搭乗していた3人の行方は分かっておらず、捜索と機体の調査が続いています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-13T17:53",
+   "title": "自民・鈴木幹事長、消費税と議員定数削減の法案「延長国会で成立図る」",
+   "summary": "自民党の鈴木幹事長は、消費税をめぐる法案と衆議院の定数削減について、延長された国会の会期中に成立を目指す考えを示しました。与野党の攻防が続く見通しです。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90870"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-13T17:49",
+   "title": "相続人のいない財産の国庫帰属、1285億円　2年連続で1200億円超",
+   "summary": "相続する人がいないまま国のものになった財産が1285億円に上り、2年連続で1200億円を超えました。高齢化や単身世帯の増加が背景にあるとみられます。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787"
+  },
   {
    "cat": "sports",
    "date": "2026-12-13T17:22",
@@ -139,10 +202,18 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90861"
   },
   {
+   "cat": "politics",
+   "date": "2026-12-13T16:14",
+   "title": "米中間選挙、下院は民主党の大勝で確定　1990年以来の議席差",
+   "summary": "アメリカの中間選挙で、下院は民主党が大きく議席を伸ばして勝利することが確定しました。NHKによると1990年以来の大勝で、トランプ政権の議会運営に影響しそうです。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90845"
+  },
+  {
    "cat": "crime",
    "top": true,
    "date": "2026-12-13T15:37",
-   "title": "【速報】京都駅南の「イオンモールKYOTO」敷地内で不審物　警察が客を避難誘導、周辺の通行を規制",
+   "title": "京都駅南の「イオンモールKYOTO」で不審物騒ぎ　警察が一時避難誘導・周辺を規制",
    "summary": "13日午後、京都市南区西九条鳥居口町の「イオンモールKYOTO」の敷地内で不審物が見つかった。警察と消防が出動して買い物客を避難させ、周辺の交通を規制して中身などの確認を進めている。現場はJR京都駅の南側で、日曜日の午後とあって多くの人が行き交い、一時騒然となった。不審物が何かは、午後4時の時点では明らかになっていない。",
    "source": "関西テレビ（Yahoo!ニュース）・京都新聞・ABCニュース",
    "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
@@ -204,14 +275,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90776"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-13T12:17",
-   "title": "九州南部・奄美で14日未明にかけ激しい雨のおそれ　関東も14日は荒天に",
-   "summary": "前線と低気圧の影響で、九州南部と奄美地方では13日昼すぎから14日未明にかけて、雷を伴った激しい雨が降るおそれがある。気象台は土砂災害や低い土地の浸水、川の増水に注意するよう呼びかけている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90788"
-  },
-  {
    "cat": "local",
    "date": "2026-12-13T12:05",
    "title": "奈良マラソン、約1万8000人が古都を駆け抜ける",
@@ -234,6 +297,14 @@ window.NEWS = {
    "summary": "12日夜、富山県砺波市の市道で道路を横断していた3人が乗用車にはねられた。30代の男性会社員2人が意識不明の重体で、警察が事故の状況を調べている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90773"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-13T10:15",
+   "title": "兵庫・佐用町の養鶏場で火事、ひな約2万羽が焼ける",
+   "summary": "兵庫県佐用町の養鶏場で火事があり、飼育されていたひなおよそ2万羽が焼けました。警察と消防が出火の原因を調べています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90761"
   },
   {
    "cat": "medical",
@@ -304,14 +375,6 @@ window.NEWS = {
   },
   {
    "cat": "politics",
-   "date": "2026-12-13T05:07",
-   "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
-   "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
-  },
-  {
-   "cat": "politics",
    "date": "2026-12-13T05:02",
    "title": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
    "summary": "高市首相は、EUの委員長と会談する方向で、EV（電気自動車）の優遇措置を念頭に協議を始める方向で調整している。",
@@ -327,20 +390,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-13T04:47",
-   "title": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
-   "summary": "愛媛県の佐田岬沖に小型機が墜落した事故で、13日も搭乗していた3人の捜索が続けられている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
-  },
-  {
-   "cat": "tech",
+   "cat": "ai",
    "date": "2026-12-13",
-   "title": "ANA、不正アクセスの試みを確認　会員ページ停止は予防措置、国内貨物の受付も停止",
-   "summary": "全日空は一部システムで不正アクセスの試みを確認したと公表し、当初「システムの不具合」としていた会員向けページの停止を、会員情報を守るための予防措置と説明し直した。ANA Cargoは国内貨物の予約・受付を全空港で停止していると案内している。",
-   "source": "ANA",
-   "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
+   "title": "AIで再現した藤堂高虎が伊賀上野城に登場　三重・伊賀",
+   "summary": "三重県伊賀市の伊賀上野城に、AIを使って築城の名手・藤堂高虎を再現した展示が登場しました。来場者が歴史に親しめるよう活用されています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90855"
   },
   {
    "cat": "conflict",
@@ -360,14 +415,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "sports",
-   "date": "2026-12-12T22:02",
-   "title": "ラグビー　花園近鉄ライナーズの選手、路上トラブルで活動参加停止",
-   "summary": "ラグビーの花園近鉄ライナーズは、路上でのトラブルがあった選手を活動参加停止とした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90702"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-12T21:49",
    "title": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
@@ -384,36 +431,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-12T20:26",
-   "title": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
-   "summary": "国民民主党の榛葉幹事長は、食料品の消費税減税法案が委員会で否決されたことを受け止めて判断すべきだと述べた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90680"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-12T20:05",
-   "title": "細野復興相「特定帰還居住区域、さらなる避難指示解除へ努力」",
-   "summary": "細野復興大臣は、特定帰還居住区域について、さらなる避難指示の解除に向けて努力する考えを示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90678"
-  },
-  {
    "cat": "sports",
    "date": "2026-12-12T20:01",
    "title": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
    "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-12T18:25",
-   "title": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
-   "summary": "拉致被害者の家族が、解決が進まない異常な状態に怒りの気持ちを持ってほしいと訴えた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90646"
   },
   {
    "cat": "disaster",
@@ -424,28 +447,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-12T17:00",
-   "title": "熊本　過去の地震の痕跡発見か　海と陸の断層が連動の可能性も",
-   "summary": "熊本で過去の地震の痕跡とみられるものが見つかり、海と陸の断層が連動した可能性も指摘されている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90654"
-  },
-  {
    "cat": "politics",
    "date": "2026-12-12T16:46",
    "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
    "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-12T14:59",
-   "title": "子ザル「パンチ」の突然の死に別れ惜しむ声　海外でも相次ぎ報道",
-   "summary": "子ザル「パンチ」の突然の死を悼む声が広がり、海外でも相次いで報じられている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90532"
   },
   {
    "cat": "intl",
@@ -495,14 +502,6 @@ window.NEWS = {
    "summary": "めおと漫才コンビ「宮川大助・花子」の宮川花子さんが亡くなった。72歳だった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-12T08:21",
-   "title": "WTI原油先物、1バレル75ドル台に下落　約4か月ぶりの水準",
-   "summary": "ニューヨーク市場のWTI原油先物が1バレル75ドル台に下落し、約4か月ぶりの水準となった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90513"
   },
   {
    "cat": "sports",
