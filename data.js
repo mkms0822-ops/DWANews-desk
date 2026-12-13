@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-14T02:51:51+09:00",
+ "updated": "2026-12-14T05:46:19+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,21 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-14T04:43",
+   "text": "卓球世界ツアー、戸上隼輔は準優勝　年間王者ならず",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91012"
+  },
+  {
+   "date": "2026-12-14T04:40",
+   "text": "バンコクでフェリーが桟橋に衝突　日本人5人含む24人けが",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000"
+  },
+  {
+   "date": "2026-12-14T03:16",
+   "text": "G20首脳会議、米マイアミで14日開幕へ　AI・エネルギーなど議論",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90971"
+  },
+  {
    "date": "2026-12-14T00:05",
    "text": "スマホの「消せない広告」への苦情が急増　JAROまとめ",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949"
@@ -41,6 +56,11 @@ window.NEWS = {
    "date": "2026-12-13T23:15",
    "text": "宮川花子さんの通夜営まれる　夫の大助さん「いとおしい」",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90955"
+  },
+  {
+   "date": "2026-12-13T20:29",
+   "text": "民改・小川代表、立民との結集「一致点探る」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90941"
   },
   {
    "date": "2026-12-13T19:23",
@@ -81,29 +101,34 @@ window.NEWS = {
    "date": "2026-12-13T17:00",
    "text": "東京・足立で乗用車とトラック衝突、6人けが　ひき逃げの疑いで捜査",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90861"
-  },
-  {
-   "date": "2026-12-13T15:37",
-   "text": "京都・イオンモールKYOTOで不審物騒ぎ　警察が一時避難誘導・交通規制",
-   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
-  },
-  {
-   "date": "2026-12-13T15:01",
-   "text": "南京事件追悼式典で中国副首相「軍国主義の再燃許さない」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90815"
-  },
-  {
-   "date": "2026-12-13T15:00",
-   "text": "「飛鳥2」横浜港に到着、乗客・乗員1300人余りにけが人なし",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90833"
-  },
-  {
-   "date": "2026-12-13T14:06",
-   "text": "東海北陸道、事故で五箇山IC～福光IC間が上下線通行止め",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90819"
   }
  ],
  "articles": [
+  {
+   "cat": "sports",
+   "title": "卓球世界ツアー・ファイナルズ、戸上隼輔は準優勝　年間王者に届かず",
+   "summary": "卓球の世界ツアーの年間王者を決める大会で、男子シングルスの戸上隼輔が決勝に進んだが敗れ、準優勝となった。日本選手初の年間王者はならなかった。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91012",
+   "date": "2026-12-14T04:43"
+  },
+  {
+   "cat": "disaster",
+   "title": "バンコクのチャオプラヤ川でフェリーが桟橋に衝突　日本人5人を含む24人けが",
+   "summary": "タイの首都バンコクを流れるチャオプラヤ川で、外国人観光客らを乗せたフェリーが桟橋に衝突した。警察によると24人がけがをし、このうち5人は日本人だという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
+   "date": "2026-12-14T03:37"
+  },
+  {
+   "cat": "politics",
+   "top": true,
+   "title": "G20首脳会議が米マイアミで開幕へ　AI・エネルギー・ウクライナ情勢が焦点",
+   "summary": "主要20か国・地域（G20）の首脳会議が14日、米フロリダ州マイアミで始まる。AIやエネルギーをめぐる議論に加え、ウクライナ情勢も外交上の焦点となる見通し。高市首相も出席する。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+   "date": "2026-12-14T03:16"
+  },
   {
    "cat": "sports",
    "title": "J1第19節、FC東京が逆転勝ち　首位でシーズンを折り返す",
@@ -135,6 +160,22 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90955",
    "date": "2026-12-13T23:15"
+  },
+  {
+   "cat": "local",
+   "title": "冬休み前、大学生ボランティアが歌舞伎町で少年らに注意呼びかけ",
+   "summary": "冬休みを前に、東京・新宿の歌舞伎町で大学生のボランティアが繁華街に集まる少年らに声をかけ、犯罪やトラブルに巻き込まれないよう注意を呼びかけた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90954",
+   "date": "2026-12-13T21:14"
+  },
+  {
+   "cat": "politics",
+   "title": "民改・小川代表、立憲民主党との結集へ「まとまって行動する一致点を探る」",
+   "summary": "民改の小川代表は13日、立憲民主党との結集について、まとまって行動できる一致点を探っていく考えを示した。野党再編の行方が注目される。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90941",
+   "date": "2026-12-13T20:29"
   },
   {
    "cat": "politics",
@@ -226,7 +267,6 @@ window.NEWS = {
   },
   {
    "cat": "politics",
-   "top": true,
    "date": "2026-12-13T17:01",
    "title": "高市首相、G20サミット出席のため米国へ　政府専用機で羽田を出発",
    "summary": "高市首相は13日夕方、米国で開かれるG20サミット（主要20か国・地域首脳会議）に出席するため、政府専用機で羽田空港を出発する。現地ではトランプ大統領ら各国首脳との接触の機会を探るとみられる。",
@@ -320,7 +360,8 @@ window.NEWS = {
    "title": "奈良マラソン、約1万8000人が古都を駆け抜ける",
    "summary": "17回目となる「奈良マラソン」が13日に行われ、およそ1万8000人のランナーが奈良市の中心部などのコースを走った。世界遺産の周辺を巡る冬の恒例行事となっている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90795"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90795",
+   "top": true
   },
   {
    "cat": "crime",
@@ -414,14 +455,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "politics",
-   "date": "2026-12-13T05:02",
-   "title": "高市首相、EU委員長と会談へ　EV優遇措置念頭に協議開始を調整",
-   "summary": "高市首相は、EUの委員長と会談する方向で、EV（電気自動車）の優遇措置を念頭に協議を始める方向で調整している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
-  },
-  {
    "cat": "economy",
    "date": "2026-12-13T04:54",
    "title": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
@@ -430,12 +463,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
   },
   {
-   "cat": "ai",
+   "cat": "ent",
+   "sub": "drama",
    "date": "2026-12-13",
-   "title": "AIで再現した藤堂高虎が伊賀上野城に登場　三重・伊賀",
-   "summary": "三重県伊賀市の伊賀上野城に、AIを使って築城の名手・藤堂高虎を再現した展示が登場しました。来場者が歴史に親しめるよう活用されています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90855"
+   "title": "韓国ドラマ「グッド・パートナー2」が自己最高16.0％で首位　12日の視聴率TOP10",
+   "summary": "ニールセン・コリアが13日に発表した12日（土）の視聴率で、SBS金土ドラマ「グッド・パートナー2」が自己最高の16.0％を記録し、KBS2週末ドラマ「愛が来る」（15.5％）を抜いて全番組1位となった。",
+   "source": "ナビコン・ニュース",
+   "url": "https://navicon.jp/news/99493/"
   },
   {
    "cat": "conflict",
@@ -446,13 +480,12 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/d81969690080de617cac01e2d22a11c9e83c436e"
   },
   {
-   "cat": "ent",
-   "sub": "drama",
+   "cat": "ai",
    "date": "2026-12-13",
-   "title": "韓国ドラマ「グッド・パートナー2」が自己最高16.0％で首位　12日の視聴率TOP10",
-   "summary": "ニールセン・コリアが13日に発表した12日（土）の視聴率で、SBS金土ドラマ「グッド・パートナー2」が自己最高の16.0％を記録し、KBS2週末ドラマ「愛が来る」（15.5％）を抜いて全番組1位となった。",
-   "source": "ナビコン・ニュース",
-   "url": "https://navicon.jp/news/99493/"
+   "title": "AIで再現した藤堂高虎が伊賀上野城に登場　三重・伊賀",
+   "summary": "三重県伊賀市の伊賀上野城に、AIを使って築城の名手・藤堂高虎を再現した展示が登場しました。来場者が歴史に親しめるよう活用されています。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90855"
   },
   {
    "cat": "sports",
@@ -486,14 +519,6 @@ window.NEWS = {
    "summary": "愛媛県の佐田岬沖で行方不明になっている小型機とみられる機体が見つかった。3人の捜索が続けられている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90639"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-12T16:46",
-   "title": "米議会上院が新たなつなぎ予算を可決　政府閉鎖回避へ",
-   "summary": "アメリカ議会上院は、新たなつなぎ予算案を可決した。政府機関の閉鎖を避けるための措置。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90612"
   },
   {
    "cat": "intl",
@@ -537,14 +562,6 @@ window.NEWS = {
    "date": "2026-12-12T09:39"
   },
   {
-   "cat": "sports",
-   "date": "2026-12-12T08:00",
-   "title": "サッカー女子W杯、日本はメキシコ・オランダ・アルジェリアと対戦",
-   "summary": "サッカー女子ワールドカップの組み合わせが決まり、日本はメキシコ、オランダ、アルジェリアと同じ組になった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90388"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-12T07:14",
    "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
@@ -578,23 +595,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7"
   },
   {
-   "cat": "local",
-   "title": "伊勢・おかげ横丁で「歳の市」始まる　28日まで正月用品並ぶ",
-   "summary": "三重県伊勢市のおかげ横丁で、年の瀬恒例の「歳の市」が12日から28日まで開かれている。しめ縄や縁起物など正月を迎える品々が並び、参拝客でにぎわう。",
-   "source": "ウォーカープラス",
-   "url": "https://www.walkerplus.com/event/ar0624e625788/",
-   "date": "2026-12-12",
-   "top": true
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-12",
-   "title": "VRChat、生成AIで作ったアバターの販売を停止　ワールドにはAI使用ラベル",
-   "summary": "ソーシャルVRサービスのVRChatが、公式のアバター売り場で生成AIを使って作られたアバターの取り扱いを停止した。あわせてワールドにAIの使用を示すラベルを導入する。",
-   "source": "電ファミニコゲーマー",
-   "url": "https://news.denfaminicogamer.jp/news/261212a"
-  },
-  {
    "cat": "music",
    "sub": "western",
    "date": "2026-12-12",
@@ -604,12 +604,12 @@ window.NEWS = {
    "url": "https://www.officialcharts.com/charts/singles-chart/"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-11T22:23",
-   "title": "【地震】北海道と青森県で震度4　津波の心配なし",
-   "summary": "11日午後10時23分ごろ、北海道と青森県で震度4の揺れを観測した。津波の心配はない。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458"
+   "cat": "ai",
+   "date": "2026-12-12",
+   "title": "VRChat、生成AIで作ったアバターの販売を停止　ワールドにはAI使用ラベル",
+   "summary": "ソーシャルVRサービスのVRChatが、公式のアバター売り場で生成AIを使って作られたアバターの取り扱いを停止した。あわせてワールドにAIの使用を示すラベルを導入する。",
+   "source": "電ファミニコゲーマー",
+   "url": "https://news.denfaminicogamer.jp/news/261212a"
   },
   {
    "cat": "ai",
@@ -670,14 +670,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89924"
   },
   {
-   "cat": "ai",
-   "date": "2026-12-11",
-   "title": "OpenAI、初のハードウェア端末の発表を年内は見送り　アルトマンCEOが説明",
-   "summary": "OpenAIのアルトマンCEOは、当初2026年中に披露するとしていた初のハードウェア端末について、年内の発表は行わない考えを示した。米経済誌フォーチュンが報じた。",
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
-  },
-  {
    "cat": "music",
    "sub": "scene",
    "date": "2026-12-11",
@@ -687,13 +679,12 @@ window.NEWS = {
    "url": "https://www.jprime.jp/articles/-/45178"
   },
   {
-   "cat": "ent",
-   "sub": "gossip",
-   "date": "2026-12-10",
-   "title": "「VIVANT」の歴代1位記録に「公平ではない」の声　動員は鬼滅に届かず、興収だけが上回ったカラクリ",
-   "summary": "公開3日間の興収で「鬼滅の刃」無限城編を上回った映画「VIVANT」について、観客動員は約25万6000人少ないにもかかわらず興収で首位に立ったことから、ネット上では「公平ではない」との指摘が出ていると週刊女性PRIMEが伝えた。上映形式や料金の違いが背景にあるとみられる。",
-   "source": "週刊女性PRIME",
-   "url": "https://www.jprime.jp/articles/-/45116"
+   "cat": "ai",
+   "date": "2026-12-11",
+   "title": "OpenAI、初のハードウェア端末の発表を年内は見送り　アルトマンCEOが説明",
+   "summary": "OpenAIのアルトマンCEOは、当初2026年中に披露するとしていた初のハードウェア端末について、年内の発表は行わない考えを示した。米経済誌フォーチュンが報じた。",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
   },
   {
    "cat": "music",
@@ -706,12 +697,21 @@ window.NEWS = {
   },
   {
    "cat": "ent",
-   "sub": "drama",
+   "sub": "gossip",
+   "date": "2026-12-10",
+   "title": "「VIVANT」の歴代1位記録に「公平ではない」の声　動員は鬼滅に届かず、興収だけが上回ったカラクリ",
+   "summary": "公開3日間の興収で「鬼滅の刃」無限城編を上回った映画「VIVANT」について、観客動員は約25万6000人少ないにもかかわらず興収で首位に立ったことから、ネット上では「公平ではない」との指摘が出ていると週刊女性PRIMEが伝えた。上映形式や料金の違いが背景にあるとみられる。",
+   "source": "週刊女性PRIME",
+   "url": "https://www.jprime.jp/articles/-/45116"
+  },
+  {
+   "cat": "music",
+   "sub": "enka",
    "date": "2026-12-09",
-   "title": "今週のドラマ視聴率：「相棒25」7.4％、「俺たちの箱根駅伝」7.7％　朝ドラ「ブラッサム」は13％台",
-   "summary": "ビデオリサーチ調べ（関東地区）で、9日放送の「相棒25」（テレビ朝日）は7.4％と前回の9.1％から下がった。5日放送の大泉洋主演「俺たちの箱根駅伝」（日本テレビ）は7.7％、NHK連続テレビ小説「ブラッサム」は13％台を保っている。",
-   "source": "ドラマン（ドラマ視聴率速報）",
-   "url": "https://doraman.net/sp/index_latest/latest"
+   "title": "演歌・歌謡ランキング、MATSURI「恋の中央線」が首位に返り咲き　2位は山内惠介",
+   "summary": "オリコン週間演歌・歌謡曲シングルランキング（12月14日付、集計11月30日〜12月6日）で、秋元康プロデュースの昭和歌謡グループMATSURIの「恋の中央線」が前週2位から首位に返り咲いた。2位は山内惠介「この世は祭り」、3位は新浜レオン「New Beginning」。",
+   "source": "演歌の小部屋（enka.work）",
+   "url": "https://enka.work/oriconranking_20261214/"
   },
   {
    "cat": "music",
@@ -724,13 +724,13 @@ window.NEWS = {
    "url": "https://www.billboard-japan.com/charts/detail?a=hot100"
   },
   {
-   "cat": "music",
-   "sub": "enka",
+   "cat": "ent",
+   "sub": "drama",
    "date": "2026-12-09",
-   "title": "演歌・歌謡ランキング、MATSURI「恋の中央線」が首位に返り咲き　2位は山内惠介",
-   "summary": "オリコン週間演歌・歌謡曲シングルランキング（12月14日付、集計11月30日〜12月6日）で、秋元康プロデュースの昭和歌謡グループMATSURIの「恋の中央線」が前週2位から首位に返り咲いた。2位は山内惠介「この世は祭り」、3位は新浜レオン「New Beginning」。",
-   "source": "演歌の小部屋（enka.work）",
-   "url": "https://enka.work/oriconranking_20261214/"
+   "title": "今週のドラマ視聴率：「相棒25」7.4％、「俺たちの箱根駅伝」7.7％　朝ドラ「ブラッサム」は13％台",
+   "summary": "ビデオリサーチ調べ（関東地区）で、9日放送の「相棒25」（テレビ朝日）は7.4％と前回の9.1％から下がった。5日放送の大泉洋主演「俺たちの箱根駅伝」（日本テレビ）は7.7％、NHK連続テレビ小説「ブラッサム」は13％台を保っている。",
+   "source": "ドラマン（ドラマ視聴率速報）",
+   "url": "https://doraman.net/sp/index_latest/latest"
   },
   {
    "cat": "ent",
