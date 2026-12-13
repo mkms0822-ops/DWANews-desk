@@ -511,6 +511,19 @@ footer p{margin:0 0 6px;max-width:70em}
 .chart li .ct{font-weight:700}.chart li .ca{font-size:13px;color:var(--mut)}
 .chart .csrc{font-size:12.5px;color:var(--mut);margin:8px 0 0}.chart .csrc a{color:var(--focus);font-weight:700}
 </style>
+<style>
+/* 天気図 */
+.wxm-btns{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.wxm-btns button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.wxm-btns button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.wxm-fig{margin:6px 0;text-align:center}.wxm-fig img{width:100%;max-width:860px;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.wxm-fig figcaption{font-size:15px;font-weight:700;margin:6px 0}
+.wxm-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0}.wxm-nav button{font:inherit;font-size:15px;min-height:44px;min-width:44px;padding:0 12px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.wxm-nav button:disabled{opacity:.35;cursor:default}
+.wxm-nav input{flex:1;max-width:520px}
+.wxmini{display:block;text-decoration:none;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:10px;margin:0 0 16px;background:var(--bg)}
+.wxmini-h{display:block;font-weight:700;font-size:16px;margin-bottom:6px}.wxmini-h small{font-weight:400;color:var(--mut);margin-left:6px;font-size:13px}
+.wxmini img{width:100%;height:auto;border-radius:6px;background:#fff;display:block}.wxmini-n{display:block;font-size:13px;color:var(--focus);margin-top:4px;font-weight:700}
+</style>
 </head>
 <body>
 <header class="mast">
@@ -696,6 +709,7 @@ footer p{margin:0 0 6px;max-width:70em}
     <div class="wx-tabs" id="wx-tabs" role="tablist" aria-label="天気の表示">
       <button type="button" role="tab" data-tab="region" aria-selected="true">地域の天気</button>
       <button type="button" role="tab" data-tab="national" aria-selected="false">全国</button>
+      <button type="button" role="tab" data-tab="chart" aria-selected="false">天気図</button>
       <button type="button" role="tab" data-tab="places" aria-selected="false">登録地点</button>
       <button type="button" role="tab" data-tab="world" aria-selected="false">世界</button>
       <button type="button" role="tab" data-tab="warning" aria-selected="false">警報・注意報</button>
@@ -752,6 +766,12 @@ footer p{margin:0 0 6px;max-width:70em}
       <button type="button" class="wx-ref" id="wx-warn-refresh">更新する</button>
       <div id="wx-warnings"></div>
       <p class="wx-src">出典：<a href="https://www.jma.go.jp/bosai/map.html" target="_blank" rel="noopener noreferrer">気象庁</a>（気象庁の警報・注意報データを表示しています）</p>
+    </div>
+    <div id="wx-panel-chart" class="wx-panel" role="tabpanel" hidden>
+      <h3 class="wx-sub">天気図</h3>
+      <p class="wx-desc">気象庁の最新の天気図です。実況天気図は3時間ごと、24時間・48時間後の予想天気図は1日2回（9時・21時ごろの資料）更新されます。ページを開くたびに最新の図を読み込みます。</p>
+      <div id="wxmap-box"><p class="empty">天気図を読み込んでいます…</p></div>
+      <p class="wx-src">出典：<a href="https://www.jma.go.jp/bosai/weather_map/" target="_blank" rel="noopener noreferrer">気象庁 天気図</a>（気象庁が公開している画像をそのまま表示しています）</p>
     </div>
     <div id="wx-panel-atmosphere" class="wx-panel" role="tabpanel" hidden>
       <h3 class="wx-sub">大気の状態・竜巻注意情報</h3>
@@ -1322,7 +1342,7 @@ footer p{margin:0 0 6px;max-width:70em}
 
 
   /* ---------- タブ（地域の天気／全国／登録地点／世界／警報・注意報／地震） ---------- */
-  var TABS = ["region", "national", "places", "world", "warning", "atmosphere", "earthquake"];
+  var TABS = ["region", "national", "chart", "places", "world", "warning", "atmosphere", "earthquake"];
   var currentTab = "region";
   var tabLoadedAt = {};
   var TAB_STALE_MS = 10 * 60 * 1000; /* タブ再表示時は10分以上経っていたら再取得 */
@@ -1341,6 +1361,7 @@ footer p{margin:0 0 6px;max-width:70em}
     if (force || !tabLoadedAt[name] || Date.now() - tabLoadedAt[name] > TAB_STALE_MS) {
       tabLoadedAt[name] = Date.now();
       if (name === "national") renderNational();
+      else if (name === "chart") { if (window.DWA_WXMAP) window.DWA_WXMAP.render(); }
       else if (name === "places") renderPlaces();
       else if (name === "world") renderWorld();
       else if (name === "warning") renderWarnings();
@@ -1354,6 +1375,7 @@ footer p{margin:0 0 6px;max-width:70em}
     if (currentTab === "region") { fetchRegion(current); return; }
     tabLoadedAt[currentTab] = Date.now();
     if (currentTab === "national") renderNational();
+    else if (currentTab === "chart") { if (window.DWA_WXMAP) window.DWA_WXMAP.render(true); }
     else if (currentTab === "places") renderPlaces();
     else if (currentTab === "world") renderWorld();
     else if (currentTab === "warning") renderWarnings();
@@ -3252,7 +3274,7 @@ function render(){
    <div class="meta" style="margin-top:14px"><span class="tag" style="${cvar(lead.cat)}">${esc(NAME[lead.cat])}</span><time>${fmt(lead.date)}</time></div>
    <h2>${esc(lead.title)}</h2><p>${esc(lead.summary)}</p>
    <div class="acts"><a class="more" style="font-weight:700;color:var(--focus)" href="${esc(safeUrl(lead.url))}" target="_blank" rel="noopener noreferrer">元記事を読む（${esc(lead.source)}）</a>${shareBtn(lead)}</div></article>
-   <aside class="heads"><h3>各分野の主なニュース</h3><ol>${heads.map(a=>`<li><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat])}</span> <time style="color:var(--mut);font-size:14px">${fmt(a.date)}</time><a href="#${esc(a.cat)}">${esc(a.title)}</a></li>`).join("")}</ol><div class="dwal"><h3>DWA防災情報センター 公式リンク</h3><ul><li><a href="https://www.youtube.com/@DWAbousai0111" target="_blank" rel="noopener noreferrer"><small>YouTube</small>DWA防災情報センター公式YouTubeチャンネル ↗</a></li><li><a href="https://lin.ee/w7P7hzG" target="_blank" rel="noopener noreferrer"><small>LINE</small>DWA防災情報センター公式LINE ↗</a></li><li><a href="https://www.instagram.com/bousai0111.info/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>DWA防災情報センター Instagram ↗</a></li><li><a href="https://note.com/disaster_warning" target="_blank" rel="noopener noreferrer"><small>note</small>DWA防災情報センター note ↗</a></li><li><a href="https://bousai0111.info/quiz.html#goods" target="_blank" rel="noopener noreferrer"><small>防災グッズ</small>防災グッズリンク集（Amazon） ↗</a></li><li><a href="https://mkms0822-ops.github.io/bouhan-goods-amazon-link/" target="_blank" rel="noopener noreferrer"><small>防犯グッズ</small>防犯グッズリンク集（Amazon） ↗</a></li></ul></div><a class="pjl" href="project.html"><small>特設ページ</small><b>DWA 犯罪抑止プロジェクト</b><span>闇バイト・詐欺・住まい・ネットの防犯と相談先</span></a><div data-dwa-sub></div></aside></section>`;
+   <aside class="heads"><a class="wxmini" href="#weather" data-wxmap-mini><span class="wxmini-h">🗾 最新の天気図<small data-wxmap-time></small></span><img alt="気象庁の最新の実況天気図" data-wxmap-img hidden><span class="wxmini-n">気象庁　タップで大きく表示 →</span></a><h3>各分野の主なニュース</h3><ol>${heads.map(a=>`<li><span class="tag" style="${cvar(a.cat)}">${esc(NAME[a.cat])}</span> <time style="color:var(--mut);font-size:14px">${fmt(a.date)}</time><a href="#${esc(a.cat)}">${esc(a.title)}</a></li>`).join("")}</ol><div class="dwal"><h3>DWA防災情報センター 公式リンク</h3><ul><li><a href="https://www.youtube.com/@DWAbousai0111" target="_blank" rel="noopener noreferrer"><small>YouTube</small>DWA防災情報センター公式YouTubeチャンネル ↗</a></li><li><a href="https://lin.ee/w7P7hzG" target="_blank" rel="noopener noreferrer"><small>LINE</small>DWA防災情報センター公式LINE ↗</a></li><li><a href="https://www.instagram.com/bousai0111.info/" target="_blank" rel="noopener noreferrer"><small>Instagram</small>DWA防災情報センター Instagram ↗</a></li><li><a href="https://note.com/disaster_warning" target="_blank" rel="noopener noreferrer"><small>note</small>DWA防災情報センター note ↗</a></li><li><a href="https://bousai0111.info/quiz.html#goods" target="_blank" rel="noopener noreferrer"><small>防災グッズ</small>防災グッズリンク集（Amazon） ↗</a></li><li><a href="https://mkms0822-ops.github.io/bouhan-goods-amazon-link/" target="_blank" rel="noopener noreferrer"><small>防犯グッズ</small>防犯グッズリンク集（Amazon） ↗</a></li></ul></div><a class="pjl" href="project.html"><small>特設ページ</small><b>DWA 犯罪抑止プロジェクト</b><span>闇バイト・詐欺・住まい・ネットの防犯と相談先</span></a><div data-dwa-sub></div></aside></section>`;
   html+=CATS.slice(1).map(x=>{const l=arts.filter(a=>a.cat===x.id&&a!==lead);return l.length?`<section class="sec" id="s-${x.id}" style="${cvar(x.id)}"><h2>${x.name}<span>${l.length}件</span></h2>${x.id==="disaster"?linksBox():""}<div class="grid">${l.map(card).join("")}</div></section>`:""}).join("");
  }else{
   const t=c==="all"?"検索結果":NAME[c];
@@ -3260,6 +3282,7 @@ function render(){
  }
  main.innerHTML=html;
  if(window.DWA)main.querySelectorAll("[data-dwa-sub]").forEach(DWA.mountSub);
+ if(window.DWA_WXMAP)main.querySelectorAll("[data-wxmap-mini]").forEach(DWA_WXMAP.mountMini);
 }
 /* 読者投稿（スプレッドシートで「公開」にしたもの） */
 let PS=null,PE="",PL=0;
@@ -3633,6 +3656,43 @@ tick();setInterval(tick,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 document.addEventListener('click',()=>setTimeout(()=>{if(visible())tick()},100));
 addEventListener('hashchange',()=>setTimeout(tick,100));
+})();
+</script>
+<script>
+/* 天気図（気象庁 bosai/weather_map） */
+(function(){
+ var B="https://www.jma.go.jp/bosai/weather_map/data/",L=null,LAt=0,mode="now",idx=-1;
+ function vt(f){var m=String(f).split("_")[6];if(!m)return null;return new Date(Date.UTC(+m.slice(0,4),+m.slice(4,6)-1,+m.slice(6,8),+m.slice(8,10),+m.slice(10,12)))}
+ function jst(d,add){if(!d)return"";var t=new Date(d.getTime()+(add||0)*36e5);return t.toLocaleString("ja-JP",{timeZone:"Asia/Tokyo",month:"numeric",day:"numeric",weekday:"short",hour:"numeric"})}
+ function load(force){if(!force&&L&&Date.now()-LAt<10*6e4)return Promise.resolve(L);
+  return fetch(B+"list.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){L=j;LAt=Date.now();return j})}
+ function info(j,m){var n=j.near||{};
+  if(m==="now"){var a=n.now||[],f=a[idx<0?a.length-1:idx];return{f:f,cap:"実況天気図　"+jst(vt(f))+"の状況"}}
+  var h=m==="ft24"?24:48,f2=(n[m]||[])[0];return{f:f2,cap:h+"時間後の予想天気図　"+jst(vt(f2),h)+"の予想（"+jst(vt(f2))+"の資料から）"}}
+ function render(force){
+  var box=document.getElementById("wxmap-box");if(!box)return;
+  load(force).then(function(j){
+   var a=(j.near||{}).now||[];if(idx>=a.length)idx=-1;
+   var x=info(j,mode);
+   var nav=mode==="now"&&a.length>1?'<div class="wxm-nav"><button type="button" data-wxm-step="-1" aria-label="ひとつ前の天気図"'+((idx<0?a.length-1:idx)<=0?" disabled":"")+'>◀ 前</button><input type="range" min="0" max="'+(a.length-1)+'" value="'+(idx<0?a.length-1:idx)+'" aria-label="天気図の時刻" data-wxm-range><button type="button" data-wxm-step="1" aria-label="ひとつ後の天気図"'+(idx<0?" disabled":"")+'>次 ▶</button></div>':"";
+   box.innerHTML='<div class="wxm-btns" role="group" aria-label="天気図の種類">'+[["now","いま（実況）"],["ft24","明日（24時間後）"],["ft48","あさって（48時間後）"]].map(function(b){return'<button type="button" data-wxm="'+b[0]+'" aria-pressed="'+(mode===b[0])+'">'+b[1]+'</button>'}).join("")+'</div>'+
+    (x.f?'<figure class="wxm-fig"><figcaption>'+x.cap+'</figcaption><a href="'+B+'png/'+x.f+'" target="_blank" rel="noopener noreferrer"><img src="'+B+'png/'+x.f+'" alt="'+x.cap+'" loading="lazy"></a></figure>':'<p class="empty">天気図が見つかりませんでした。</p>')+nav+
+    '<p class="wx-desc" style="font-size:14px">画像をタップすると原寸で開きます。'+(mode==="now"?"「前」「次」やスライダーで直近数日分の実況天気図をさかのぼれます。":"")+'</p>';
+   box.querySelectorAll("[data-wxm]").forEach(function(b){b.onclick=function(){mode=b.dataset.wxm;idx=-1;render()}});
+   box.querySelectorAll("[data-wxm-step]").forEach(function(b){b.onclick=function(){var c=idx<0?a.length-1:idx;c+= +b.dataset.wxmStep;idx=c>=a.length-1?-1:Math.max(0,c);render()}});
+   var r=box.querySelector("[data-wxm-range]");if(r)r.oninput=function(){var c=+r.value;idx=c>=a.length-1?-1:c;render()};
+  }).catch(function(){box.innerHTML='<p class="empty">天気図を読み込めませんでした。<a href="https://www.jma.go.jp/bosai/weather_map/" target="_blank" rel="noopener noreferrer">気象庁の天気図</a>でご覧ください。</p>'});
+ }
+ function mountMini(el){
+  load().then(function(j){var a=(j.near||{}).now||[],f=a[a.length-1];if(!f)return;
+   var img=el.querySelector("[data-wxmap-img]"),t=el.querySelector("[data-wxmap-time]");
+   img.src=B+"png/"+f;img.hidden=false;if(t)t.textContent=jst(vt(f))+"の実況";}).catch(function(){el.hidden=true});
+  el.onclick=function(e){e.preventDefault();mode="now";idx=-1;location.hash="#weather";
+   setTimeout(function(){var b=document.querySelector('#wx-tabs [data-tab="chart"]');if(b)b.click();},150)};
+ }
+ window.DWA_WXMAP={render:render,mountMini:mountMini};
+ document.querySelectorAll("[data-wxmap-mini]").forEach(mountMini);
+ setInterval(function(){if(document.hidden)return;L=null;var p=document.getElementById("wx-panel-chart");if(p&&!p.hidden)render(true);document.querySelectorAll("[data-wxmap-mini]").forEach(mountMini)},15*6e4);
 })();
 </script>
 </body>
