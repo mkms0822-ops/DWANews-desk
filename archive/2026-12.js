@@ -1,13 +1,49 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
-  "cat": "economy",
-  "date": "2026-12-11T15:36",
-  "title": "日経平均2249円安の5万7564円で大引け　TOPIXも3%近く下落",
-  "summary": "11日の日経平均株価は前日比2249円43銭安の5万7564円61銭で取引を終えた。TOPIXは115.37ポイント安の3779.24。",
-  "source": "財経新聞",
-  "url": "https://www.zaikei.co.jp/article/20261211/881886.html",
-  "archived": "2026-12-11"
+  "cat": "politics",
+  "date": "2026-12-12T05:30",
+  "title": "防衛費5年間で66.3兆円　3文書改定に向け検討急ぐ　政府与党",
+  "summary": "政府与党は、安全保障関連3文書の改定に向けて、防衛費を5年間で66.3兆円とする案の検討を急いでいる。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T05:29",
+  "title": "国会の会期延長、消費税減税法案の本会議採決の行方が焦点に",
+  "summary": "国会の会期延長をめぐり、食料品の消費税減税法案の本会議での採決の行方が焦点となっている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-12T03:37",
+  "title": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
+  "summary": "食料品の消費税減税法案は参議院の特別委員会で否決された。与党側は本会議での成立を目指すとしている。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T19:17",
+  "title": "中国の習近平主席がG20に出席へ　米中首脳会談の見通し",
+  "summary": "中国の習近平国家主席がG20サミットに出席する見通しとなり、米中首脳会談が行われる見通し。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395",
+  "archived": "2026-12-12"
+ },
+ {
+  "cat": "politics",
+  "date": "2026-12-11T17:30",
+  "title": "東京大学を「国際卓越研究大学」に認定せず　文科省",
+  "summary": "文部科学省は、東京大学を「国際卓越研究大学」に認定しないと公表した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236",
+  "archived": "2026-12-12"
  },
  {
   "cat": "politics",
@@ -25,15 +61,6 @@
   "summary": "小泉防衛大臣は、陸上自衛隊員の死亡事件を受けて、陸上幕僚長に実態の把握を指示した。",
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90086",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "economy",
-  "date": "2026-12-11T13:50",
-  "title": "日経平均が急落　前場は1925円安の5万7888円、一時2000円超安",
-  "summary": "11日の東京株式市場で日経平均株価は大幅に反落し、前場を1925円92銭安の5万7888円12銭で終えた。米株急落の流れを受け、AI関連などが売られた。",
-  "source": "財経新聞",
-  "url": "https://www.zaikei.co.jp/article/20261211/881834.html",
   "archived": "2026-12-11"
  },
  {
@@ -88,60 +115,6 @@
   "summary": "イスラエルのアイゼンコット新首相は、ガザの和平計画を尊重し完全に実施すると述べた。",
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "crime",
-  "date": "2026-12-11T11:58",
-  "title": "サントリーのシステム障害はサイバー攻撃　きょうは出荷できず",
-  "summary": "サントリーはシステム障害がサイバー攻撃によるもので、11日は出荷できないと明らかにした。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "crime",
-  "date": "2026-12-11T11:54",
-  "title": "宮城の山中で女性2人の遺体　1人は静岡県の大学生と判明",
-  "summary": "宮城県の山中で女性2人の遺体が見つかり、身元不明だった1人は静岡県の大学生と判明した。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89960",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "conflict",
-  "date": "2026-12-11T11:33",
-  "title": "北朝鮮の金与正氏「核保有の意志は不変」　米韓に反発",
-  "summary": "北朝鮮の金与正氏は、核保有の意志は変わらないとして、アメリカと韓国に反発した。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "intl",
-  "date": "2026-12-11T07:57",
-  "title": "米タイム誌「今年の人」にアンソロピックのアモデイCEO",
-  "summary": "アメリカのタイム誌は今年の人に、AI企業アンソロピックのアモデイCEOを選んだ。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89930",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "economy",
-  "date": "2026-12-11T07:21",
-  "title": "円相場、一時1ドル161円台後半　約4か月半ぶりの円安水準",
-  "summary": "円相場は一時1ドル161円台後半まで下落した。片山財務相は必要があれば果断な措置をとるとしてけん制した。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925",
-  "archived": "2026-12-11"
- },
- {
-  "cat": "economy",
-  "date": "2026-12-11T07:17",
-  "title": "NYダウ1586ドル安、約2週間ぶりに5万ドル割れ",
-  "summary": "10日のニューヨーク市場でダウ平均は1586ドル58セント安の4万9148ドル59セントで取引を終えた。",
-  "source": "NHK",
-  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89924",
   "archived": "2026-12-11"
  },
  {

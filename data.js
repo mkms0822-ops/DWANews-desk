@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T11:16+09:00",
+ "updated": "2026-12-13T11:52+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,10 +33,14 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-03T10:14",
-   "text": "【速報】失効免許証の個人情報を警察が不正流用、神奈川含め11府県警に　神奈川は53署で",
-   "url": "https://news.yahoo.co.jp/articles/9431ffd038ce4d059ffc3a585ad2ca1beee41d7f",
-   "pin": true
+   "date": "2026-12-13T09:14",
+   "text": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
+  },
+  {
+   "date": "2026-12-13T09:10",
+   "text": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
   },
   {
    "date": "2026-12-13T07:44",
@@ -44,9 +48,10 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
   },
   {
-   "date": "2026-12-13T09:14",
-   "text": "旅客船「飛鳥2」、相模湾沖で一時航行できず　電気系統の不具合か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
+   "date": "2026-12-13T05:42",
+   "text": "【速報】セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+   "pin": true
   },
   {
    "date": "2026-12-13T05:35",
@@ -57,16 +62,6 @@ window.NEWS = {
    "date": "2026-12-13T05:23",
    "text": "EV購入補助、来月の登録車から再び対象に　最大78万円軸に最終調整",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
-  },
-  {
-   "date": "2026-12-13T09:10",
-   "text": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
-  },
-  {
-   "date": "2026-12-13T04:47",
-   "text": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
   },
   {
    "date": "2026-12-13T05:07",
@@ -84,6 +79,11 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
   },
   {
+   "date": "2026-12-13T04:47",
+   "text": "愛媛・佐田岬沖の小型機墜落事故、13日も搭乗3人の捜索続く",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90714"
+  },
+  {
    "date": "2026-12-12T22:55",
    "text": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
@@ -99,12 +99,20 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
   },
   {
-   "date": "2026-12-13T05:42",
-   "text": "【速報】セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735"
+   "date": "2026-12-12T18:52",
+   "text": "九州南部から東日本、13日夕方〜14日朝に激しい雨のおそれ　土砂災害に注意",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90627"
   }
  ],
  "articles": [
+  {
+   "cat": "medical",
+   "title": "ニワトリの飼い方で卵の味に違い　東京農工大などが分析",
+   "summary": "東京農工大学などの研究グループが、ニワトリの飼育方法によって卵の味の特徴に違いが出ることを調べた。飼育環境と食品の品質の関係を示す成果として注目される。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751",
+   "date": "2026-12-13T09:24"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-13T09:14",
@@ -114,7 +122,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
   },
   {
-   "cat": "sports",
+   "cat": "medical",
    "date": "2026-12-13T09:10",
    "title": "脳腫瘍のマウスの生存を延ばす実験に成功　鍵は「がん幹細胞」　山形大",
    "summary": "山形大学は、脳腫瘍のマウスの生存期間を延ばす実験に成功したと発表した。鍵になるのは「がん幹細胞」とされる。",
@@ -130,12 +138,22 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
   },
   {
+   "cat": "conflict",
+   "date": "2026-12-13T05:42",
+   "title": "セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
+   "summary": "セルビアの防衛産業の工場で爆発があり、11人が死亡、1700人以上がけがをした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+   "top": true
+  },
+  {
    "cat": "disaster",
    "date": "2026-12-13T05:35",
    "title": "硫黄島の噴火で溶岩流を確認　気象庁が船舶に警戒呼びかけ",
    "summary": "硫黄島の噴火で溶岩流が確認され、気象庁は船舶に警戒を呼びかけている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689",
+   "top": true
   },
   {
    "cat": "economy",
@@ -143,7 +161,8 @@ window.NEWS = {
    "title": "EV購入補助、来月の登録車から再び対象に　最大78万円軸に最終調整",
    "summary": "EV（電気自動車）の購入補助について、来月登録する車から再び対象とする方向で、最大78万円を軸に最終調整が行われている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717",
+   "top": true
   },
   {
    "cat": "politics",
@@ -151,7 +170,8 @@ window.NEWS = {
    "title": "米中首脳会談、15日に夕食を交えて開催へ　ことし4回目",
    "summary": "米中首脳会談が15日に夕食を交えて開かれる見通しとなった。ことしに入って4回目となる。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90733",
+   "top": true
   },
   {
    "cat": "politics",
@@ -183,15 +203,7 @@ window.NEWS = {
    "title": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
    "summary": "フィギュアスケートのグランプリファイナルで、島田麻央が優勝した。日本勢が表彰台を独占した。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-13T05:42",
-   "title": "セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
-   "summary": "セルビアの防衛産業の工場で爆発があり、11人が死亡、1700人以上がけがをした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
    "top": true
   },
   {
@@ -243,6 +255,14 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
   },
   {
+   "cat": "disaster",
+   "title": "九州南部から東へ低気圧、13日夕方から14日朝に激しい雨のおそれ",
+   "summary": "前線を伴う低気圧が九州南部付近を通って東へ進み、13日夕方から14日午前中にかけて激しい雨が降る見込み。気象庁などは土砂災害や低い土地の浸水、河川の増水に十分注意するよう呼びかけている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90627",
+   "date": "2026-12-12T18:52"
+  },
+  {
    "cat": "politics",
    "date": "2026-12-12T18:25",
    "title": "拉致被害者の家族が訴え「異常な状態、怒りの気持ちを持って」",
@@ -256,7 +276,8 @@ window.NEWS = {
    "title": "東京・足立区のアパートで女性が刺され死亡　殺人事件として捜査",
    "summary": "東京都足立区のアパートで女性が刺されて死亡しているのが見つかり、警視庁は殺人事件として捜査している。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642"
+   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90642",
+   "top": true
   },
   {
    "cat": "disaster",
@@ -299,7 +320,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90581"
   },
   {
-   "cat": "politics",
+   "cat": "local",
    "date": "2026-12-12T14:59",
    "title": "子ザル「パンチ」の突然の死に別れ惜しむ声　海外でも相次ぎ報道",
    "summary": "子ザル「パンチ」の突然の死を悼む声が広がり、海外でも相次いで報じられている。",
@@ -320,7 +341,8 @@ window.NEWS = {
    "title": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
    "summary": "アメリカのイスラム教関連の施設で銃撃があり、1人が死亡した。ヘイトクライムの可能性も含めて捜査が進められている。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560"
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560",
+   "top": true
   },
   {
    "cat": "disaster",
@@ -355,7 +377,15 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-202612112de90528"
   },
   {
-   "cat": "politics",
+   "cat": "tech",
+   "title": "ソースネクスト、約2252万件の会員情報流出で最終報告　内部APIが外部に露出",
+   "summary": "ソースネクストは不正アクセスによる会員情報流出の最終報告を公表した。社内専用のAPIが認証なしで外部から利用できる状態になっていたことが原因で、利用者には同じパスワードを使い回している他サービスでの変更を呼びかけている。",
+   "source": "アップルジン",
+   "url": "https://applech2.com/archives/20261212-sourcenext-unsecured-api-data-breach-security-fixes.html",
+   "date": "2026-12-12T09:39"
+  },
+  {
+   "cat": "sports",
    "date": "2026-12-12T09:17",
    "title": "漫才コンビ「宮川大助・花子」の宮川花子さん死去　72歳",
    "summary": "めおと漫才コンビ「宮川大助・花子」の宮川花子さんが亡くなった。72歳だった。",
@@ -403,20 +433,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90492"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-12T05:30",
-   "title": "防衛費5年間で66.3兆円　3文書改定に向け検討急ぐ　政府与党",
-   "summary": "政府与党は、安全保障関連3文書の改定に向けて、防衛費を5年間で66.3兆円とする案の検討を急いでいる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90493"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-12T05:29",
-   "title": "国会の会期延長、消費税減税法案の本会議採決の行方が焦点に",
-   "summary": "国会の会期延長をめぐり、食料品の消費税減税法案の本会議での採決の行方が焦点となっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90494"
+   "cat": "tech",
+   "title": "セコムの電子証明書に発行不備、有効な約14万件を失効へ　NIIが再発行要請",
+   "summary": "セコムトラストシステムズが発行した証明書のシリアル番号が推測可能な方式で生成されていたことが判明し、有効な約14万3000件が失効対象となった。国立情報学研究所は大学などに早急な再発行と差し替えを求めており、失効は19日までに行われる予定。",
+   "source": "セキュリティ対策Lab",
+   "url": "https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/",
+   "date": "2026-12-12T05:26",
+   "top": true
   },
   {
    "cat": "conflict",
@@ -427,12 +450,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-7"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-12T03:37",
-   "title": "消費税減税法案、参院特別委で否決　与党側「本会議で成立を」",
-   "summary": "食料品の消費税減税法案は参議院の特別委員会で否決された。与党側は本会議での成立を目指すとしている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide#1212-6"
+   "cat": "local",
+   "title": "伊勢・おかげ横丁で「歳の市」始まる　28日まで正月用品並ぶ",
+   "summary": "三重県伊勢市のおかげ横丁で、年の瀬恒例の「歳の市」が12日から28日まで開かれている。しめ縄や縁起物など正月を迎える品々が並び、参拝客でにぎわう。",
+   "source": "ウォーカープラス",
+   "url": "https://www.walkerplus.com/event/ar0624e625788/",
+   "date": "2026-12-12",
+   "top": true
   },
   {
    "cat": "disaster",
@@ -443,20 +467,13 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90458"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-11T19:17",
-   "title": "中国の習近平主席がG20に出席へ　米中首脳会談の見通し",
-   "summary": "中国の習近平国家主席がG20サミットに出席する見通しとなり、米中首脳会談が行われる見通し。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90395"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T17:30",
-   "title": "東京大学を「国際卓越研究大学」に認定せず　文科省",
-   "summary": "文部科学省は、東京大学を「国際卓越研究大学」に認定しないと公表した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90236"
+   "cat": "ai",
+   "title": "アンソロピック、AIによる自動研究のリスク評価を「不確実」に引き上げ",
+   "summary": "米アンソロピックは、AIがAI研究を自動で進めることに伴う重大リスクの評価を、8月時点の「低い」から「不確実」に改めたと発表した。モデルの能力向上を受けた見直しとされる。",
+   "source": "AIまとめ便",
+   "url": "https://aimatome.hatenablog.com/entry/2026/12/11/171756",
+   "date": "2026-12-11T17:17",
+   "top": true
   },
   {
    "cat": "economy",
@@ -467,20 +484,13 @@ window.NEWS = {
    "url": "https://www.zaikei.co.jp/article/20261211/881886.html"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-11T14:45",
-   "title": "ウィシュマさん死亡、国に約2600万円の賠償命令　名古屋地裁",
-   "summary": "名古屋出入国在留管理局で2021年に収容中のスリランカ人女性ウィシュマ・サンダマリさん（当時33）が死亡し、遺族が国に損害賠償を求めた訴訟で、名古屋地裁（大竹敬人裁判長）は11日、請求の一部を認め、国に計2635万円の支払いを命じた。判決は、生命の危険があり救急搬送する義務があったのに搬送しなかったなどと指摘し、死亡との因果関係も認めた。遺族側は来週、法務大臣らに申し入れを行う方針。",
-   "source": "中日新聞・メ〜テレ",
-   "url": "https://www.chunichi.co.jp/article/1352089"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T13:52",
-   "title": "陸自隊員死亡事件、小泉防衛相が実態把握を指示",
-   "summary": "小泉防衛大臣は、陸上自衛隊員の死亡事件を受けて、陸上幕僚長に実態の把握を指示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90086"
+   "cat": "medical",
+   "title": "インフルエンザ患者、7週連続で増加　全国の定点当たり22.63人",
+   "summary": "厚生労働省によると、11月30日〜12月6日の1週間の定点当たり患者数は22.63人で、前週の15.74人から増え今季最多となった。長野県が50.98人で最も多く、学級閉鎖などの施設は2750に急増した。",
+   "source": "ウェザーニュース",
+   "url": "https://weathernews.jp/news/202612/110181/",
+   "date": "2026-12-11T15:30",
+   "top": true
   },
   {
    "cat": "economy",
@@ -489,54 +499,6 @@ window.NEWS = {
    "summary": "11日の東京株式市場で日経平均株価は大幅に反落し、前場を1925円92銭安の5万7888円12銭で終えた。米株急落の流れを受け、AI関連などが売られた。",
    "source": "財経新聞",
    "url": "https://www.zaikei.co.jp/article/20261211/881834.html"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-11T13:49",
-   "title": "大分発の3人乗り小型機、九州四国の沖合で連絡取れず",
-   "summary": "大分空港を離陸した3人乗りの小型機が、九州と四国の沖合で連絡が取れなくなっている。訓練で飛行していたとみられる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90024"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T13:26",
-   "title": "福岡県の海外活動、知事ら執行部でも不適正な経理処理4件",
-   "summary": "福岡県で、知事ら執行部の海外活動でも不適正な経理処理が4件判明した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90102"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T13:20",
-   "title": "高市首相、来週のG20サミットで経済成長などの取り組み訴えへ",
-   "summary": "高市首相は来週のG20サミットに出席し、経済成長などの取り組みを訴える考えを示した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90100"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T13:20",
-   "title": "首相「防衛費の財源の議論進める」　関文科相は続投の考え",
-   "summary": "高市首相は防衛費の財源の議論を進める考えを示し、関大臣には引き続き職務にあたってもらうとした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89962"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T12:47",
-   "title": "食料品の消費税減税法案、午後の採決へぎりぎりの調整",
-   "summary": "食料品の消費税減税法案は、午後の採決をめぐって与野党の調整が続いた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89911"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-11T12:18",
-   "title": "イスラエル新首相「ガザ和平計画を尊重し完全に実施」",
-   "summary": "イスラエルのアイゼンコット新首相は、ガザの和平計画を尊重し完全に実施すると述べた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90076"
   },
   {
    "cat": "crime",
@@ -563,7 +525,7 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964"
   },
   {
-   "cat": "politics",
+   "cat": "ai",
    "date": "2026-12-11T07:57",
    "title": "米タイム誌「今年の人」にアンソロピックのアモデイCEO",
    "summary": "アメリカのタイム誌は今年の人に、AI企業アンソロピックのアモデイCEOを選んだ。",
