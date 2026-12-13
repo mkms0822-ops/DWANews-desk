@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T15:59:08+09:00",
+ "updated": "2026-12-13T16:20:24+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,12 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-13T15:37",
+   "text": "【速報】イオンモールKYOTO（京都駅南）の敷地内で不審物　警察が避難誘導・交通規制",
+   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b",
+   "pin": true
+  },
   {
    "date": "2026-12-13",
    "text": "北朝鮮、日本の長射程ミサイル配備地を「重要な標的」に指定と表明　北海道への配備に反発",
@@ -90,8 +96,7 @@ window.NEWS = {
   {
    "date": "2026-12-13T05:42",
    "text": "【速報】セルビアの防衛産業工場で爆発　11人死亡、1700人以上けが",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735",
-   "pin": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90735"
   },
   {
    "date": "2026-12-13T05:35",
@@ -110,6 +115,15 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "crime",
+   "top": true,
+   "date": "2026-12-13T15:37",
+   "title": "【速報】京都駅南の「イオンモールKYOTO」敷地内で不審物　警察が客を避難誘導、周辺の通行を規制",
+   "summary": "13日午後、京都市南区西九条鳥居口町の「イオンモールKYOTO」の敷地内で不審物が見つかった。警察と消防が出動して買い物客を避難させ、周辺の交通を規制して中身などの確認を進めている。現場はJR京都駅の南側で、日曜日の午後とあって多くの人が行き交い、一時騒然となった。不審物が何かは、午後4時の時点では明らかになっていない。",
+   "source": "関西テレビ（Yahoo!ニュース）・京都新聞・ABCニュース",
+   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-13T14:06",
@@ -434,8 +448,7 @@ window.NEWS = {
    "title": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
    "summary": "宮城県の山中で見つかった2人の遺体のうち、静岡県の大学生のスマートフォンが見つかっていないことが分かった。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
   },
   {
    "cat": "economy",
