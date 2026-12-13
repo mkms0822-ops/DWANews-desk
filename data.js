@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T20:51:09+09:00",
+ "updated": "2026-12-13T23:16:14+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -406,6 +406,15 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/d81969690080de617cac01e2d22a11c9e83c436e"
   },
   {
+   "cat": "ent",
+   "sub": "drama",
+   "date": "2026-12-13",
+   "title": "韓国ドラマ「グッド・パートナー2」が自己最高16.0％で首位　12日の視聴率TOP10",
+   "summary": "ニールセン・コリアが13日に発表した12日（土）の視聴率で、SBS金土ドラマ「グッド・パートナー2」が自己最高の16.0％を記録し、KBS2週末ドラマ「愛が来る」（15.5％）を抜いて全番組1位となった。",
+   "source": "ナビコン・ニュース",
+   "url": "https://navicon.jp/news/99493/"
+  },
+  {
    "cat": "sports",
    "date": "2026-12-12T22:55",
    "title": "フィギュアGPファイナル　島田麻央が優勝、日本勢が表彰台独占",
@@ -562,6 +571,15 @@ window.NEWS = {
    "url": "https://news.denfaminicogamer.jp/news/261212a"
   },
   {
+   "cat": "music",
+   "sub": "western",
+   "date": "2026-12-12",
+   "title": "英シングルチャート、ワム!「ラスト・クリスマス」が1位　トップ10の大半がクリスマス曲",
+   "summary": "英Official Chartsの12月11〜17日付シングルチャートで、ワム!の「ラスト・クリスマス」が1位となった。2位はアッシュの「Stop The Wedding」、3位はマライア・キャリー。エルトン・ジョンとCMATの「Step Into Christmas」も4位に入っている。",
+   "source": "Official Charts",
+   "url": "https://www.officialcharts.com/charts/singles-chart/"
+  },
+  {
    "cat": "disaster",
    "date": "2026-12-11T22:23",
    "title": "【地震】北海道と青森県で震度4　津波の心配なし",
@@ -642,6 +660,467 @@ window.NEWS = {
    "summary": "OpenAIのアルトマンCEOは、当初2026年中に披露するとしていた初のハードウェア端末について、年内の発表は行わない考えを示した。米経済誌フォーチュンが報じた。",
    "source": "Fortune",
    "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+  },
+  {
+   "cat": "music",
+   "sub": "scene",
+   "date": "2026-12-11",
+   "title": "レミオロメン、Mステ観覧の「当選メール」を誤送信し謝罪　宿を手配したファンから困惑の声",
+   "summary": "レミオロメンの公式ファンクラブで10日夜、12月25日放送「ミュージックステーション SUPER LIVE 2026」の番組観覧について、当選のお知らせメールが誤って配信された。公式は誤送信を認めて謝罪し、正しい抽選結果を改めて知らせるとしたが、宿泊を手配したファンなどから困惑の声が上がっている。",
+   "source": "週刊女性PRIME",
+   "url": "https://www.jprime.jp/articles/-/45178"
+  },
+  {
+   "cat": "ent",
+   "sub": "gossip",
+   "date": "2026-12-10",
+   "title": "「VIVANT」の歴代1位記録に「公平ではない」の声　動員は鬼滅に届かず、興収だけが上回ったカラクリ",
+   "summary": "公開3日間の興収で「鬼滅の刃」無限城編を上回った映画「VIVANT」について、観客動員は約25万6000人少ないにもかかわらず興収で首位に立ったことから、ネット上では「公平ではない」との指摘が出ていると週刊女性PRIMEが伝えた。上映形式や料金の違いが背景にあるとみられる。",
+   "source": "週刊女性PRIME",
+   "url": "https://www.jprime.jp/articles/-/45116"
+  },
+  {
+   "cat": "music",
+   "sub": "western",
+   "date": "2026-12-10",
+   "title": "米Hot 100、マライア・キャリー「恋人たちのクリスマス」が首位に返り咲き　通算23週目",
+   "summary": "米ビルボードの12月12日付Hot 100で、マライア・キャリーの「All I Want for Christmas Is You」が1位に返り咲き、通算23週目の首位となった。今年30週首位という記録を作ったエラ・ラングレー「Choosin' Texas」は7位に後退し、上位はクリスマスソングが占めている。",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070692/mariah-carey-is-back-at-no-1-on-the-charts-for-christmas-season"
+  },
+  {
+   "cat": "ent",
+   "sub": "drama",
+   "date": "2026-12-09",
+   "title": "今週のドラマ視聴率：「相棒25」7.4％、「俺たちの箱根駅伝」7.7％　朝ドラ「ブラッサム」は13％台",
+   "summary": "ビデオリサーチ調べ（関東地区）で、9日放送の「相棒25」（テレビ朝日）は7.4％と前回の9.1％から下がった。5日放送の大泉洋主演「俺たちの箱根駅伝」（日本テレビ）は7.7％、NHK連続テレビ小説「ブラッサム」は13％台を保っている。",
+   "source": "ドラマン（ドラマ視聴率速報）",
+   "url": "https://doraman.net/sp/index_latest/latest"
+  },
+  {
+   "cat": "music",
+   "sub": "jpop",
+   "top": true,
+   "date": "2026-12-09",
+   "title": "乃木坂46「君ロス」がBillboard JAPAN総合首位　シングル73.6万枚、38作連続セールス1位",
+   "summary": "12月9日公開のBillboard JAPAN総合ソング・チャート“JAPAN Hot 100”で、乃木坂46の新曲「君ロス」が首位を獲得した。初週のシングル売上は73.6万枚で、38作連続のシングル・セールス首位となった。2位はEBiDAN「Yes! 東京」、3位はME:Iの「Rock & Roll Pretty」。",
+   "source": "Billboard JAPAN",
+   "url": "https://www.billboard-japan.com/charts/detail?a=hot100"
+  },
+  {
+   "cat": "music",
+   "sub": "enka",
+   "date": "2026-12-09",
+   "title": "演歌・歌謡ランキング、MATSURI「恋の中央線」が首位に返り咲き　2位は山内惠介",
+   "summary": "オリコン週間演歌・歌謡曲シングルランキング（12月14日付、集計11月30日〜12月6日）で、秋元康プロデュースの昭和歌謡グループMATSURIの「恋の中央線」が前週2位から首位に返り咲いた。2位は山内惠介「この世は祭り」、3位は新浜レオン「New Beginning」。",
+   "source": "演歌の小部屋（enka.work）",
+   "url": "https://enka.work/oriconranking_20261214/"
+  },
+  {
+   "cat": "ent",
+   "sub": "movie",
+   "date": "2026-12-08",
+   "title": "週末映画ランキング：VIVANTが首位、ディズニー「ビリーと魔法のはじまり」2位　次週は「薬屋のひとりごと」劇場版など",
+   "summary": "12月4〜6日の全国映画動員ランキングで「VIVANT」が1位、ディズニー・アニメーション「ビリーと魔法のはじまり」が初登場2位、4週連続首位だった「ゴジラ－0.0」が3位となった。11日からは「劇場版 薬屋のひとりごと 亡妃の秘宝」、金城武主演の「風林火山」、丸山隆平と沢尻エリカのダブル主演「薔薇の鎖」などが公開される。",
+   "source": "MOVIE WALKER PRESS",
+   "url": "https://press.moviewalker.jp/news/article/1464907/p2/"
+  },
+  {
+   "cat": "ent",
+   "sub": "movie",
+   "top": true,
+   "date": "2026-12-07",
+   "title": "映画「VIVANT」公開3日間で興収58億円、国内歴代1位のスタート　初日も19億円",
+   "summary": "堺雅人主演の映画「VIVANT」が12月4日から6日の公開3日間で観客動員358万人、興行収入58億円を突破したと東宝が発表した。初日の興収19億円とあわせ、国内で公開された映画の歴代1位を記録した（興行通信社調べ）。ドラマ第2シーズンの最終話は世帯平均視聴率21.8％だった。",
+   "source": "デイリースポーツ",
+   "url": "https://www.daily.co.jp/gossip/2026/12/07/0021112006.shtml"
   }
- ]
+ ],
+ "charts": {
+  "music": [
+   {
+    "title": "Billboard JAPAN Hot 100（総合ソング）",
+    "period": "2026年12月9日公開",
+    "source": "Billboard JAPAN",
+    "url": "https://www.billboard-japan.com/charts/detail?a=hot100",
+    "items": [
+     [
+      1,
+      "君ロス",
+      "乃木坂46"
+     ],
+     [
+      2,
+      "Yes! 東京",
+      "EBiDAN"
+     ],
+     [
+      3,
+      "Rock & Roll Pretty",
+      "ME:I"
+     ],
+     [
+      4,
+      "Echoes",
+      "FANTASTICS from EXILE TRIBE"
+     ],
+     [
+      5,
+      "Dance on Christmas",
+      "BE:FIRST"
+     ],
+     [
+      6,
+      "結び",
+      "Ayumu Imazu"
+     ],
+     [
+      7,
+      "しわあわせ",
+      "Vaundy"
+     ],
+     [
+      8,
+      "It's Me",
+      "ILLIT"
+     ],
+     [
+      9,
+      "You're Under Arrest",
+      "ILLIT"
+     ],
+     [
+      10,
+      "SODA SODA",
+      "TWS"
+     ]
+    ]
+   },
+   {
+    "title": "Billboard JAPAN Hot Albums（総合アルバム）",
+    "period": "2026年12月9日公開",
+    "source": "Billboard JAPAN",
+    "url": "https://www.billboard-japan.com/charts/detail?a=hot_albums",
+    "items": [
+     [
+      1,
+      "MEGA GOLDEN",
+      "ONE N' ONLY"
+     ],
+     [
+      2,
+      "CUTIE LAND",
+      "CUTIE STREET"
+     ],
+     [
+      3,
+      "POPS",
+      "Mrs. GREEN APPLE"
+     ],
+     [
+      4,
+      "kettle",
+      "スピッツ"
+     ],
+     [
+      5,
+      "SUIATSU",
+      "Stray Kids"
+     ],
+     [
+      6,
+      "BE:4U",
+      "BE:FIRST"
+     ],
+     [
+      7,
+      "BREAK EVEN",
+      "ILLIT"
+     ],
+     [
+      8,
+      "Mark on Me",
+      "&TEAM"
+     ],
+     [
+      9,
+      "LOVE ENG!NE",
+      "M!LK"
+     ],
+     [
+      10,
+      "AMENITY",
+      "Snow Man"
+     ]
+    ]
+   },
+   {
+    "title": "米Billboard Hot 100（洋楽）",
+    "period": "2026年12月12日付",
+    "source": "Billboard（elpee.jp）",
+    "url": "https://elpee.jp/hot100/week/2026-12-12/",
+    "items": [
+     [
+      1,
+      "All I Want For Christmas Is You",
+      "Mariah Carey"
+     ],
+     [
+      2,
+      "Jingle Bell Rock",
+      "Bobby Helms"
+     ],
+     [
+      3,
+      "Last Christmas",
+      "Wham!"
+     ],
+     [
+      4,
+      "Rockin' Around The Christmas Tree",
+      "Brenda Lee"
+     ],
+     [
+      5,
+      "It's The Most Wonderful Time Of The Year",
+      "Andy Williams"
+     ],
+     [
+      6,
+      "Santa Tell Me",
+      "Ariana Grande"
+     ],
+     [
+      7,
+      "Choosin' Texas",
+      "Ella Langley"
+     ],
+     [
+      8,
+      "Underneath The Tree",
+      "Kelly Clarkson"
+     ],
+     [
+      9,
+      "Sleigh Ride",
+      "The Ronettes"
+     ],
+     [
+      10,
+      "Let It Snow! Let It Snow! Let It Snow!",
+      "Dean Martin"
+     ]
+    ]
+   },
+   {
+    "title": "英Official Singles Chart（洋楽）",
+    "period": "2026年12月11日〜17日",
+    "source": "Official Charts",
+    "url": "https://www.officialcharts.com/charts/singles-chart/",
+    "items": [
+     [
+      1,
+      "Last Christmas",
+      "Wham!"
+     ],
+     [
+      2,
+      "Stop The Wedding",
+      "Ashe"
+     ],
+     [
+      3,
+      "All I Want For Christmas Is You",
+      "Mariah Carey"
+     ],
+     [
+      4,
+      "Step Into Christmas",
+      "Elton John & CMAT"
+     ],
+     [
+      5,
+      "Rockin' Around The Christmas Tree",
+      "Brenda Lee"
+     ],
+     [
+      6,
+      "Babydoll",
+      "Jamie Miller"
+     ],
+     [
+      7,
+      "My Body Isn't Ready",
+      "Sombr"
+     ],
+     [
+      8,
+      "Flower In A Hurricane",
+      "Justice / Tame Impala / SZA"
+     ],
+     [
+      9,
+      "Underneath The Tree",
+      "Kelly Clarkson"
+     ],
+     [
+      10,
+      "Fairytale Of New York",
+      "The Pogues ft. Kirsty MacColl"
+     ]
+    ]
+   },
+   {
+    "title": "オリコン週間 演歌・歌謡シングル",
+    "period": "2026年12月14日付（集計 11月30日〜12月6日）",
+    "source": "オリコン（演歌の小部屋まとめ）",
+    "url": "https://enka.work/oriconranking_20261214/",
+    "items": [
+     [
+      1,
+      "恋の中央線",
+      "MATSURI"
+     ],
+     [
+      2,
+      "この世は祭り",
+      "山内惠介"
+     ],
+     [
+      3,
+      "New Beginning",
+      "新浜レオン"
+     ],
+     [
+      4,
+      "哀愁ロビー",
+      "キム・ヨンジャ"
+     ],
+     [
+      5,
+      "蜃気楼ホテル",
+      "羽山みずき"
+     ],
+     [
+      6,
+      "青い鳥",
+      "原田波人"
+     ],
+     [
+      7,
+      "ピジョッソ（日本語Ver.）",
+      "平松賢人"
+     ],
+     [
+      8,
+      "鳴門海流",
+      "三山ひろし"
+     ],
+     [
+      9,
+      "おいで",
+      "エレガント桐生"
+     ],
+     [
+      10,
+      "十三ヶ月",
+      "青山新"
+     ]
+    ]
+   }
+  ],
+  "ent": [
+   {
+    "title": "国内映画 週末動員ランキング",
+    "period": "2026年12月4日〜6日（興行通信社調べ）",
+    "source": "MOVIE WALKER PRESS",
+    "url": "https://press.moviewalker.jp/news/article/1464907/p2/",
+    "items": [
+     [
+      1,
+      "VIVANT",
+      ""
+     ],
+     [
+      2,
+      "ビリーと魔法のはじまり",
+      ""
+     ],
+     [
+      3,
+      "ゴジラ－0.0",
+      ""
+     ],
+     [
+      4,
+      "映画ちいかわ 人魚の島のひみつ",
+      ""
+     ],
+     [
+      5,
+      "お姉ちゃんの翠くん",
+      ""
+     ],
+     [
+      6,
+      "劇場アニメーション「魔法使いの夜」",
+      ""
+     ],
+     [
+      7,
+      "ママがもうこの世界にいなくても 私の命の日記",
+      ""
+     ],
+     [
+      8,
+      "君の話",
+      ""
+     ],
+     [
+      9,
+      "「装甲騎兵ボトムズ 灰色の魔女」第1作",
+      ""
+     ],
+     [
+      10,
+      "汝、星のごとく",
+      ""
+     ]
+    ]
+   },
+   {
+    "title": "全米映画 週末興収ランキング",
+    "period": "2026年12月4日〜6日",
+    "source": "映画.com",
+    "url": "https://eiga.com/ranking/us/",
+    "items": [
+     [
+      1,
+      "ハンガー・ゲーム サンライズ・オン・ザ・リーピング（原題）",
+      "2175万ドル"
+     ],
+     [
+      2,
+      "ミート・ザ・ペアレンツ フィアンセの襲来",
+      "910万ドル"
+     ],
+     [
+      3,
+      "バイオレント・ナイト2",
+      "750万ドル"
+     ],
+     [
+      4,
+      "ビリーと魔法のはじまり",
+      "720万ドル"
+     ],
+     [
+      5,
+      "スパイダーマン ブランド・ニュー・デイ（再上映）",
+      "500万ドル"
+     ]
+    ]
+   }
+  ]
+ }
 };
