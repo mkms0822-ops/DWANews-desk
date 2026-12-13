@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-13T23:50:04+09:00",
+ "updated": "2026-12-14T02:51:51+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,16 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-14T00:05",
+   "text": "スマホの「消せない広告」への苦情が急増　JAROまとめ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949"
+  },
+  {
+   "date": "2026-12-13T23:15",
+   "text": "宮川花子さんの通夜営まれる　夫の大助さん「いとおしい」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90955"
+  },
   {
    "date": "2026-12-13T19:23",
    "text": "南岸低気圧、九州南部と伊豆諸島で非常に激しい雨のおそれ　土砂災害警戒",
@@ -91,19 +101,41 @@ window.NEWS = {
    "date": "2026-12-13T14:06",
    "text": "東海北陸道、事故で五箇山IC～福光IC間が上下線通行止め",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90819"
-  },
-  {
-   "date": "2026-12-13T13:14",
-   "text": "北陸3県の倒産、1～11月で247件　2014年以降で最多",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90805"
-  },
-  {
-   "date": "2026-12-13T11:43",
-   "text": "足立区の女性殺害、傷は11か所　知人男性の死亡との関連捜査",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
   }
  ],
  "articles": [
+  {
+   "cat": "sports",
+   "title": "J1第19節、FC東京が逆転勝ち　首位でシーズンを折り返す",
+   "summary": "サッカーJ1の第19節が行われ、FC東京が逆転で勝利した。これでFC東京は首位のままシーズンの前半を終えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90964",
+   "date": "2026-12-14T00:51"
+  },
+  {
+   "cat": "sports",
+   "title": "リーグワン第1節、静岡が昨季準優勝の船橋・東京ベイに33-3で快勝",
+   "summary": "12日に開幕したラグビー・リーグワン1部の第1節で、昨季7位の静岡ブルーレヴズが、2季連続準優勝のクボタスピアーズ船橋・東京ベイを33対3で破った。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90965",
+   "date": "2026-12-14T00:33"
+  },
+  {
+   "cat": "tech",
+   "title": "スマホの「消せない広告」への苦情が急増　JAROまとめ、背景にネット広告の収益構造",
+   "summary": "閉じ方が分かりにくいスマートフォンの広告など、いわゆる「消せない広告」への苦情が近年急増していることが日本広告審査機構（JARO）のまとめで分かった。意図的に分かりにくくしている広告もあり、ネット広告の収益の仕組みが背景にあるとされる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+   "date": "2026-12-14T00:05"
+  },
+  {
+   "cat": "sports",
+   "title": "宮川花子さんの通夜営まれる　夫の大助さん「いとおしい」",
+   "summary": "血液のがんで闘病の末に亡くなった漫才コンビ「宮川大助・花子」の宮川花子さんの通夜が13日夜、大阪・寝屋川市内で営まれた。相方で夫の大助さんが、花子さんへの感謝の思いを語った。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90955",
+   "date": "2026-12-13T23:15"
+  },
   {
    "cat": "politics",
    "date": "2026-12-13T19:29",
@@ -151,6 +183,14 @@ window.NEWS = {
    "summary": "愛媛県の佐田岬沖で墜落した小型機について、水中カメラによる調査で機内に人影のようなものが確認されたということです。搭乗していた3人の行方は分かっておらず、捜索と機体の調査が続いています。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901"
+  },
+  {
+   "cat": "conflict",
+   "title": "トランプ氏「プーチン氏は攻撃をやめる」　ザポリージャのバス攻撃で27人死亡の直後",
+   "summary": "トランプ米大統領は12日、ロシアのプーチン大統領がウクライナでの攻撃のエスカレートをやめるとの見方を記者団に示した。直前にはザポリージャ州でバス2台が攻撃され少なくとも27人が死亡しており、米ロは年末年始と1月上旬の一時停戦や、双方1702人ずつの捕虜交換でも合意したとしている。",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+   "date": "2026-12-13T18:04"
   },
   {
    "cat": "politics",
@@ -433,14 +473,6 @@ window.NEWS = {
   },
   {
    "cat": "sports",
-   "date": "2026-12-12T20:38",
-   "title": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
-   "summary": "ラグビーのリーグワンが開幕し、連覇を狙う神戸が黒星スタートとなった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656"
-  },
-  {
-   "cat": "sports",
    "date": "2026-12-12T20:01",
    "title": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
    "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
@@ -503,14 +535,6 @@ window.NEWS = {
    "source": "アップルジン",
    "url": "https://applech2.com/archives/20261212-sourcenext-unsecured-api-data-breach-security-fixes.html",
    "date": "2026-12-12T09:39"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-12T09:17",
-   "title": "漫才コンビ「宮川大助・花子」の宮川花子さん死去　72歳",
-   "summary": "めおと漫才コンビ「宮川大助・花子」の宮川花子さんが亡くなった。72歳だった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517"
   },
   {
    "cat": "sports",
@@ -622,14 +646,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948"
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-11T11:33",
-   "title": "北朝鮮の金与正氏「核保有の意志は不変」　米韓に反発",
-   "summary": "北朝鮮の金与正氏は、核保有の意志は変わらないとして、アメリカと韓国に反発した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964"
-  },
-  {
    "cat": "ai",
    "date": "2026-12-11T07:57",
    "title": "米タイム誌「今年の人」にアンソロピックのアモデイCEO",
@@ -723,17 +739,8 @@ window.NEWS = {
    "title": "週末映画ランキング：VIVANTが首位、ディズニー「ビリーと魔法のはじまり」2位　次週は「薬屋のひとりごと」劇場版など",
    "summary": "12月4〜6日の全国映画動員ランキングで「VIVANT」が1位、ディズニー・アニメーション「ビリーと魔法のはじまり」が初登場2位、4週連続首位だった「ゴジラ－0.0」が3位となった。11日からは「劇場版 薬屋のひとりごと 亡妃の秘宝」、金城武主演の「風林火山」、丸山隆平と沢尻エリカのダブル主演「薔薇の鎖」などが公開される。",
    "source": "MOVIE WALKER PRESS",
-   "url": "https://press.moviewalker.jp/news/article/1464907/p2/"
-  },
-  {
-   "cat": "ent",
-   "sub": "movie",
-   "top": true,
-   "date": "2026-12-07",
-   "title": "映画「VIVANT」公開3日間で興収58億円、国内歴代1位のスタート　初日も19億円",
-   "summary": "堺雅人主演の映画「VIVANT」が12月4日から6日の公開3日間で観客動員358万人、興行収入58億円を突破したと東宝が発表した。初日の興収19億円とあわせ、国内で公開された映画の歴代1位を記録した（興行通信社調べ）。ドラマ第2シーズンの最終話は世帯平均視聴率21.8％だった。",
-   "source": "デイリースポーツ",
-   "url": "https://www.daily.co.jp/gossip/2026/12/07/0021112006.shtml"
+   "url": "https://press.moviewalker.jp/news/article/1464907/p2/",
+   "top": true
   }
  ],
  "charts": {

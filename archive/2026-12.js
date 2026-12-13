@@ -46,6 +46,15 @@
   "archived": "2026-12-13"
  },
  {
+  "cat": "sports",
+  "date": "2026-12-12T20:38",
+  "title": "ラグビーリーグワン開幕　連覇狙う神戸が黒星スタート",
+  "summary": "ラグビーのリーグワンが開幕し、連覇を狙う神戸が黒星スタートとなった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90656",
+  "archived": "2026-12-14"
+ },
+ {
   "cat": "politics",
   "date": "2026-12-12T20:26",
   "title": "国民・榛葉幹事長、消費税減税法案「委員会否決を受けとめ判断を」",
@@ -143,6 +152,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482",
   "archived": "2026-12-13"
+ },
+ {
+  "cat": "sports",
+  "date": "2026-12-12T09:17",
+  "title": "漫才コンビ「宮川大助・花子」の宮川花子さん死去　72歳",
+  "summary": "めおと漫才コンビ「宮川大助・花子」の宮川花子さんが亡くなった。72歳だった。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261212de90517",
+  "archived": "2026-12-14"
  },
  {
   "cat": "economy",
@@ -296,6 +314,15 @@
   "source": "NHK",
   "url": "https://news.web.nhk/newsweb/na/nd-20261211de89960",
   "archived": "2026-12-13"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-11T11:33",
+  "title": "北朝鮮の金与正氏「核保有の意志は不変」　米韓に反発",
+  "summary": "北朝鮮の金与正氏は、核保有の意志は変わらないとして、アメリカと韓国に反発した。",
+  "source": "NHK",
+  "url": "https://news.web.nhk/newsweb/na/nd-20261211de89964",
+  "archived": "2026-12-14"
  },
  {
   "cat": "intl",
@@ -2159,6 +2186,16 @@
   "source": "ブリュッセル・タイムズ",
   "url": "https://www.brusselstimes.com/belgium/2440300/oil-tankers-on-fire-after-striking-mines-in-the-strait-of-hormuz",
   "archived": "2026-12-08"
+ },
+ {
+  "cat": "ent",
+  "sub": "movie",
+  "date": "2026-12-07",
+  "title": "映画「VIVANT」公開3日間で興収58億円、国内歴代1位のスタート　初日も19億円",
+  "summary": "堺雅人主演の映画「VIVANT」が12月4日から6日の公開3日間で観客動員358万人、興行収入58億円を突破したと東宝が発表した。初日の興収19億円とあわせ、国内で公開された映画の歴代1位を記録した（興行通信社調べ）。ドラマ第2シーズンの最終話は世帯平均視聴率21.8％だった。",
+  "source": "デイリースポーツ",
+  "url": "https://www.daily.co.jp/gossip/2026/12/07/0021112006.shtml",
+  "archived": "2026-12-14"
  },
  {
   "cat": "conflict",
