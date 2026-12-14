@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-15T05:45",
+ "updated": "2026-12-15T08:50",
  "markets": [
   {
    "name": "日経平均",
@@ -39,6 +39,31 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/c24bad82718c3ed9a68043c63b57d41f32c6f070"
   },
   {
+   "date": "2026-12-15T08:04",
+   "text": "ロシア、年末年始の一時停戦を発表　ウクライナ違反なら対抗措置と警告",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91575"
+  },
+  {
+   "date": "2026-12-15T06:59",
+   "text": "安保3文書、非核三原則の当初案見直しを検討　自民党内の反発受け",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91544"
+  },
+  {
+   "date": "2026-12-15T06:15",
+   "text": "G20首脳会議が開幕、トランプ大統領「主に平和を話し合いたい」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91564"
+  },
+  {
+   "date": "2026-12-15T06:08",
+   "text": "イエメンのフーシ派「サウジ軍が病院空爆、7人死亡」と発表",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91552"
+  },
+  {
+   "date": "2026-12-15T05:16",
+   "text": "ハッカー集団「AKIRA」関連か、ルーマニアで重要人物の身柄確保",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91557"
+  },
+  {
    "date": "2026-12-15T04:59",
    "text": "食料品の消費税1％へ　値札切り替え需要、電子棚札に商機",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91502"
@@ -51,11 +76,6 @@ window.NEWS = {
   {
    "date": "2026-12-15T02:39",
    "text": "トランプ氏、プーチン氏とクリスマスの24〜26日の停戦を協議と説明　G20で",
-   "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
-  },
-  {
-   "date": "2026-12-15T02:39",
-   "text": "G20首脳会議が米マイアミで開幕　高市首相、過剰生産への協調対応を訴え",
    "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
   },
   {
@@ -79,27 +99,93 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91512"
   },
   {
-   "date": "2026-12-14T22:18",
-   "text": "安保3文書改定、非核三原則「堅持」を記載へ　政府が自民会議で方針",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
-  },
-  {
    "date": "2026-12-14T22:04",
    "text": "磐越道の部活バス事故、運転手の鑑定留置終了　検察が処分判断へ",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91513"
-  },
-  {
-   "date": "2026-12-14T21:33",
-   "text": "酒類通販「ひとまいる」、129万余アカウントの個人情報漏えい",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511"
-  },
-  {
-   "date": "2026-12-14T20:23",
-   "text": "GMO「お名前.com」、不正アクセスの可能性でサービス停止",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91493"
   }
  ],
  "articles": [
+  {
+   "cat": "crime",
+   "title": "新潟市の神社全焼は放火の疑い　警察が防犯カメラの映像を公開",
+   "summary": "新潟市中央区で今年5月に神社が全焼した火事について、警察は放火の疑いがあるとみて捜査している。関与したとみられる人物が映った防犯カメラ映像を公開し、情報提供を呼びかけている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91578",
+   "date": "2026-12-15T08:18"
+  },
+  {
+   "cat": "conflict",
+   "title": "ロシア、年末年始などの一時停戦を発表　ウクライナが違反すれば対抗措置と警告",
+   "summary": "ロシア国防省は年末年始などにウクライナとの一時的な停戦を行うと発表した。一方で、ウクライナ側が違反した場合は対抗措置をとると強調し、けん制している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91575",
+   "date": "2026-12-15T08:04"
+  },
+  {
+   "cat": "local",
+   "title": "人口が増えたのは全国186市区町村　半数は外国人住民の増加が支え",
+   "summary": "住民基本台帳をもとにした集計で、人口が増加した市区町村は全国で186にとどまった。その半数ほどは外国人住民の増加によるもので、都市部でも同様の傾向がみられる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91527",
+   "date": "2026-12-15T07:35"
+  },
+  {
+   "cat": "medical",
+   "title": "診療報酬「本体」、来年度の臨時改定は見送りで最終調整　厚労省",
+   "summary": "厚生労働省は、医師の人件費などにあたる診療報酬の「本体」について、来年度に臨時の改定を行うことを見送る方向で最終調整している。医療機関の経営や患者負担への影響が今後の焦点となる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91550",
+   "date": "2026-12-15T07:01"
+  },
+  {
+   "cat": "security",
+   "title": "安保3文書の非核三原則、政府が当初案の見直しを検討　自民党内の反発受け",
+   "summary": "安全保障関連3文書の改定で、政府は非核三原則の扱いに関する案を見直す検討に入った。自民党内から異論が出たためで、記載は「堅持」にとどめる方向とされ、「持ち込ませず」の扱いが焦点となっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91544",
+   "date": "2026-12-15T06:59"
+  },
+  {
+   "cat": "politics",
+   "title": "議員定数削減か献金規制か　与野党の主張が平行線のまま会期末へ",
+   "summary": "与党は議員定数削減法案の今国会での成立を求め、野党側は企業・団体献金の規制を先に審議すべきだと主張している。国会の終盤に向けて、審議の順番をめぐる駆け引きが続いている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91539",
+   "date": "2026-12-15T06:58"
+  },
+  {
+   "cat": "politics",
+   "title": "G20首脳会議がマイアミで開幕　議長のトランプ大統領「主に平和を話し合いたい」",
+   "summary": "主要20か国の首脳会議が米フロリダ州マイアミで始まった。議長を務めるトランプ大統領は冒頭で平和を主なテーマに掲げ、ウクライナ情勢などへの取り組みに意欲を示した。高市首相も出席している。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91564",
+   "date": "2026-12-15T06:15",
+   "top": true
+  },
+  {
+   "cat": "conflict",
+   "title": "イエメンのフーシ派「サウジ軍が病院を空爆、7人死亡」と発表",
+   "summary": "イエメンの反政府勢力フーシ派は、暫定政権を支えるサウジアラビア軍が西部ホデイダの病院を空爆し、7人が死亡したと発表した。フーシ派側もサウジへの攻撃を続けており、双方の応酬が激しくなっている。死者数はフーシ派の発表による。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91552",
+   "date": "2026-12-15T06:08"
+  },
+  {
+   "cat": "intl",
+   "title": "国際ハッカー集団「AKIRA」関連か　国際共同捜査でルーマニアで重要人物の身柄確保",
+   "summary": "世界の企業に身代金要求型のサイバー攻撃を仕掛けてきた国際ハッカー集団をめぐり、警察庁などが資金の流れを解析した。国際共同捜査の結果、犯行に使うサーバーを提供していたとみられる人物の身柄がルーマニアで確保された。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91557",
+   "date": "2026-12-15T05:16"
+  },
+  {
+   "cat": "edu",
+   "title": "子どものSNS利用「年齢で規制すべき」66％　NHK世論調査",
+   "summary": "NHKの世論調査で、子どものSNS利用を年齢で規制すべきだと答えた人が66％に上った。海外で進む年齢規制の動きを背景に、国内でも子どもとSNSの関わり方をめぐる議論が広がっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91078",
+   "date": "2026-12-15T05:14"
+  },
   {
    "cat": "economy",
    "date": "2026-12-15T04:59",
@@ -115,15 +201,6 @@ window.NEWS = {
    "summary": "高市首相は、中国・甘粛省で起きた大きな被害を伴う地震を受けて、習近平国家主席と李強首相に書簡を送った。G20首脳会議に出席中の首相が、被災者へのお見舞いを表明した形となる。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91553"
-  },
-  {
-   "cat": "politics",
-   "top": true,
-   "title": "G20首脳会議が米マイアミで開幕　高市首相、過剰生産への「協調対応」を各国に呼びかけ",
-   "summary": "トランプ大統領が議長を務めるG20首脳会議が14日（日本時間15日未明）、フロリダ州ドラルにあるトランプ氏所有のリゾートで始まった。高市首相は国名を挙げずに、不透明な補助金などによる過剰生産への協調した対応を求め、力による一方的な現状変更にも反対を表明。ロシアのプーチン大統領はビデオで参加し、トランプ氏はクリスマスの12月24〜26日の停戦をプーチン氏と話し合ったと述べた。",
-   "source": "AP（News4JAX）",
-   "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
-   "date": "2026-12-15T02:39"
   },
   {
    "cat": "crime",
@@ -165,14 +242,6 @@ window.NEWS = {
    "summary": "イランの革命防衛隊は14日、国営テレビを通じた声明で、クウェートにあるアメリカ軍の通信施設を攻撃したと明らかにした。米軍による領空侵犯への報復だと主張している。被害の有無など詳しい状況はまだ明らかになっていない。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91512"
-  },
-  {
-   "cat": "security",
-   "date": "2026-12-14T22:18",
-   "title": "安保3文書改定で政府案、非核三原則は「堅持」と記載へ　「持ち込ませず」の考え方も明記",
-   "summary": "安全保障関連3文書の改定に向け、自民党が国防部会などの合同会議を開いた。政府側は非核三原則を「堅持する」と書き込む方針を示し、検討を続けてきた「持ち込ませず」をめぐる考え方も明記するとした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
   },
   {
    "cat": "crime",
@@ -277,14 +346,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91293",
    "date": "2026-12-14T16:29"
-  },
-  {
-   "cat": "politics",
-   "title": "野党6党、議員定数削減法案より「献金規制法案の審議を優先」と与党に要求",
-   "summary": "参議院の野党6党は、特別委員会で衆議院の定数削減法案より先に企業・団体献金の規制法案を審議するよう与党側に求めた。会期末に向けて与野党の駆け引きが続いている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91307",
-   "date": "2026-12-14T16:12"
   },
   {
    "cat": "economy",
