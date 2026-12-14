@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-15T02:46",
+ "updated": "2026-12-15T05:45",
  "markets": [
   {
    "name": "日経平均",
@@ -34,9 +34,19 @@ window.NEWS = {
  "breaking": [
   {
    "date": "2026-12-14T14:40",
+   "pin": true,
    "text": "【速報】中国・甘粛省でM5.8の地震、死者61人・負傷116人　家屋6300戸超損壊",
-   "url": "https://news.yahoo.co.jp/articles/c24bad82718c3ed9a68043c63b57d41f32c6f070",
-   "pin": true
+   "url": "https://news.yahoo.co.jp/articles/c24bad82718c3ed9a68043c63b57d41f32c6f070"
+  },
+  {
+   "date": "2026-12-15T04:59",
+   "text": "食料品の消費税1％へ　値札切り替え需要、電子棚札に商機",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91502"
+  },
+  {
+   "date": "2026-12-15T02:54",
+   "text": "高市首相、甘粛省の地震で習主席・李首相に見舞いの書簡",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91553"
   },
   {
    "date": "2026-12-15T02:39",
@@ -74,37 +84,38 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
   },
   {
-   "date": "2026-12-14T19:00",
-   "text": "高市内閣支持率51％、前月比2ポイント低下　不支持34％　NHK世論調査",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071"
+   "date": "2026-12-14T22:04",
+   "text": "磐越道の部活バス事故、運転手の鑑定留置終了　検察が処分判断へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91513"
   },
   {
-   "date": "2026-12-14T18:53",
-   "text": "旅行予約サイト「じゃらん」、不審なアクセスで再びサービス停止",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91356"
+   "date": "2026-12-14T21:33",
+   "text": "酒類通販「ひとまいる」、129万余アカウントの個人情報漏えい",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511"
   },
   {
-   "date": "2026-12-14T18:07",
-   "text": "円相場が値下がり　日米金利差拡大の見方で円売り広がる",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91433"
-  },
-  {
-   "date": "2026-12-14T18:06",
-   "text": "防衛費の追加財源、再来年度の税制改正で議論へ　自民税調",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91415"
-  },
-  {
-   "date": "2026-12-14T18:00",
-   "text": "JR馬喰町駅の突き落とし事件、容疑者の鑑定留置始まる",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91394"
-  },
-  {
-   "date": "2026-12-14T17:27",
-   "text": "メタのインスタ・フェイスブックで障害　一部で画像投稿できず",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91364"
+   "date": "2026-12-14T20:23",
+   "text": "GMO「お名前.com」、不正アクセスの可能性でサービス停止",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91493"
   }
  ],
  "articles": [
+  {
+   "cat": "economy",
+   "date": "2026-12-15T04:59",
+   "title": "食料品の消費税1％へ、値札の切り替え需要に商機　オフィス家具大手が電子棚札に注力",
+   "summary": "来年4月から食料品の消費税率が1％に下がるのを前に、店頭の価格表示を一斉に変える必要が出ている。オフィス家具大手が電子棚札の販売を伸ばそうと動いており、小売り各社の対応が焦点となっている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91502"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-15T02:54",
+   "title": "中国・甘粛省の地震で高市首相が習主席と李強首相に書簡　お見舞いの意を伝える",
+   "summary": "高市首相は、中国・甘粛省で起きた大きな被害を伴う地震を受けて、習近平国家主席と李強首相に書簡を送った。G20首脳会議に出席中の首相が、被災者へのお見舞いを表明した形となる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91553"
+  },
   {
    "cat": "politics",
    "top": true,
@@ -164,6 +175,30 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
   },
   {
+   "cat": "crime",
+   "date": "2026-12-14T22:04",
+   "title": "福島・磐越道の部活動バス事故、運転手の鑑定留置が終了　検察が処分を判断へ",
+   "summary": "福島県の磐越自動車道で部活動の生徒らを乗せたバスが事故を起こした事件で、運転手の鑑定留置が終わった。検察は鑑定結果を踏まえて、起訴するかどうかを判断する。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91513"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14T21:33",
+   "title": "酒類通販「ひとまいる」、129万余りのアカウントの個人情報が漏えい",
+   "summary": "酒類のネット販売サービス「ひとまいる」で、129万件を超える利用者アカウントの個人情報が漏えいしたことが明らかになった。運営会社が経緯の調査と利用者への注意喚起を進めている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14T20:37",
+   "title": "「じゃらん」、不審なアクセス検知後にサービスを再開",
+   "summary": "旅行予約サイト「じゃらん」は、不審なアクセスを検知して停止していたサービスを再開した。運営側は引き続き影響範囲を調べている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91356"
+  },
+  {
    "cat": "local",
    "date": "2026-12-14T20:34",
    "title": "クマ対策の「ガバメントハンター」、環境省が求める人材像を初めて提示",
@@ -180,20 +215,28 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91497"
   },
   {
+   "cat": "local",
+   "date": "2026-12-14T20:24",
+   "title": "有明海の養殖のりに漂着ごみの被害、佐賀の漁業者が網を張り替えへ",
+   "summary": "佐賀県の有明海で、流れ着いたごみが養殖のりの網に絡むなどの被害が出ている。漁業者は網を張り替えて対応する方針で、のりシーズン本番の生産への影響が心配されている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91491"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-14T20:23",
+   "title": "GMO「お名前.com」、不正アクセスを受けた可能性でサービスを停止",
+   "summary": "ドメイン登録サービス「お名前.com」が、不正アクセスを受けた可能性があるとして一部サービスを停止した。じゃらんやヨドバシなど、国内のネットサービスで不正アクセス被害の公表が相次いでいる。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91493"
+  },
+  {
    "cat": "politics",
    "title": "高市内閣の支持率51％、前月から2ポイント低下　不支持は34％に　NHK世論調査",
    "summary": "NHKの12月の世論調査で、高市内閣を支持すると答えた人は51％で、11月の調査から2ポイント下がった。支持しないは2ポイント上がって34％だった。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
    "date": "2026-12-14T19:00"
-  },
-  {
-   "cat": "tech",
-   "title": "旅行予約サイト「じゃらん」、不審なアクセスで再びサービスを停止",
-   "summary": "旅行予約サイト「じゃらん」で不審なアクセスが確認され、サービスが再び停止された。詳しい影響は運営会社が調べている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91356",
-   "date": "2026-12-14T18:53"
   },
   {
    "cat": "economy",
@@ -218,14 +261,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91394",
    "date": "2026-12-14T18:00"
-  },
-  {
-   "cat": "tech",
-   "title": "メタのインスタグラムやフェイスブックで障害　一部で画像が投稿できない状態に",
-   "summary": "メタは、フェイスブックとインスタグラムの一部の利用者で画像をアップロードできないなどの障害が起きていると明らかにした。影響の範囲や復旧の見通しは伝えられていない。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91364",
-   "date": "2026-12-14T17:27"
   },
   {
    "cat": "politics",
@@ -328,14 +363,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91113"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-14T12:45",
-   "title": "中国で拘束のアステラス製薬社員、刑期終え帰国",
-   "summary": "3年前に北京で拘束され、スパイ活動をしたとして懲役3年6か月の判決を受けていたアステラス製薬の日本人男性社員が、刑期を終えて出所し、14日に日本へ帰国した。中国の日本大使館が明らかにした。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91081"
-  },
-  {
    "cat": "edu",
    "date": "2026-12-14T12:45",
    "title": "情報教育の時数確保「総授業時数は増やさず配分見直し」　文科相、基礎・基本は重視と説明",
@@ -435,14 +462,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de90986"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-14T04:53",
-   "title": "JR福塩線、倒木などで府中～上下間が始発から運転見合わせ",
-   "summary": "広島県府中市のJR福塩線は、倒木などの影響で府中駅と上下駅の間で始発から上下線の運転を見合わせている。JRは午後3時以降の再開を見込んでいる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91022"
-  },
-  {
    "cat": "sports",
    "title": "卓球世界ツアー・ファイナルズ、戸上隼輔は準優勝　年間王者に届かず",
    "summary": "卓球の世界ツアーの年間王者を決める大会で、男子シングルスの戸上隼輔が決勝に進んだが敗れ、準優勝となった。日本選手初の年間王者はならなかった。",
@@ -465,14 +484,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90964",
    "date": "2026-12-14T00:51"
-  },
-  {
-   "cat": "tech",
-   "title": "スマホの「消せない広告」への苦情が急増　JAROまとめ、背景にネット広告の収益構造",
-   "summary": "閉じ方が分かりにくいスマートフォンの広告など、いわゆる「消せない広告」への苦情が近年急増していることが日本広告審査機構（JARO）のまとめで分かった。意図的に分かりにくくしている広告もあり、ネット広告の収益の仕組みが背景にあるとされる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
-   "date": "2026-12-14T00:05"
   },
   {
    "cat": "ent",
@@ -509,36 +520,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
   },
   {
-   "cat": "tech",
-   "date": "2026-12-13T18:33",
-   "title": "ANA、不正アクセスの影響で会員サービス停止　系列の航空貨物も受付停止",
-   "summary": "全日空で会員向けサービスへの不正アクセスが確認され、ANAは会員ページを停止しました。影響は系列の航空貨物にも及び、受付を停止しています。情報流出の有無は調査中としています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90915"
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-13T18:25",
-   "title": "来年のえと「ひつじ」の巨大パネルお目見え　富山市の動物園",
-   "summary": "富山市の動物園に、来年のえとの「ひつじ」を描いた大きなパネルが設置されました。年末年始の来園者を迎える恒例の飾りです。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90905"
-  },
-  {
    "cat": "conflict",
    "title": "トランプ氏「プーチン氏は攻撃をやめる」　ザポリージャのバス攻撃で27人死亡の直後",
    "summary": "トランプ米大統領は12日、ロシアのプーチン大統領がウクライナでの攻撃のエスカレートをやめるとの見方を記者団に示した。直前にはザポリージャ州でバス2台が攻撃され少なくとも27人が死亡しており、米ロは年末年始と1月上旬の一時停戦や、双方1702人ずつの捕虜交換でも合意したとしている。",
    "source": "Euronews",
    "url": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
    "date": "2026-12-13T18:04"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-13T17:49",
-   "title": "相続人のいない財産の国庫帰属、1285億円　2年連続で1200億円超",
-   "summary": "相続する人がいないまま国のものになった財産が1285億円に上り、2年連続で1200億円を超えました。高齢化や単身世帯の増加が背景にあるとみられます。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787"
   },
   {
    "cat": "sports",
@@ -573,28 +560,12 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-13T15:00",
-   "title": "旅客船「飛鳥2」、修理を終えて横浜港に到着　乗客・乗員にけが人なし",
-   "summary": "12日夜に電気系統の不具合で自力航行ができなくなった旅客船「飛鳥2」は、修理を終えて13日午後に横浜港に到着した。乗客・乗員あわせて1300人余りにけが人はいなかった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90833"
-  },
-  {
    "cat": "local",
    "date": "2026-12-13T14:42",
    "title": "サンタ姿で高齢者に薪を無料配達　岩手・久慈の「サンタのまき配り」",
    "summary": "岩手県久慈市で、地域の団体がサンタクロースの格好で高齢者の家を回り、冬の暖房用の薪を無料で届けた。毎年この時期に行われている恒例の取り組み。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90826"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-13T13:14",
-   "title": "北陸3県の倒産、1～11月で247件　2014年以降で最多",
-   "summary": "民間の信用調査会社のまとめで、富山・石川・福井の北陸3県のことし1月から11月までの企業倒産は累計247件となった。2014年以降で最も多い水準となっている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90805"
   },
   {
    "cat": "medical",
@@ -611,14 +582,6 @@ window.NEWS = {
    "summary": "東京・足立区のアパートで20代の女性が死亡しているのが見つかった事件で、女性の体に刃物による傷など11か所があったことが警視庁への取材でわかった。警視庁は、女性の知人とみられる男性の死亡との関連を調べている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90786"
-  },
-  {
-   "cat": "medical",
-   "title": "ニワトリの飼い方で卵の味に違い　東京農工大などが分析",
-   "summary": "東京農工大学などの研究グループが、ニワトリの飼育方法によって卵の味の特徴に違いが出ることを調べた。飼育環境と食品の品質の関係を示す成果として注目される。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751",
-   "date": "2026-12-13T09:24"
   },
   {
    "cat": "medical",
@@ -660,14 +623,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90717",
    "top": true
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-13T04:54",
-   "title": "「賃上げ促進税制」、要件を厳格化したうえで継続へ",
-   "summary": "賃上げ促進税制は、要件を厳格化したうえで継続する方向となった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728"
   },
   {
    "cat": "ent",
@@ -745,28 +700,12 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540"
   },
   {
-   "cat": "tech",
-   "title": "ソースネクスト、約2252万件の会員情報流出で最終報告　内部APIが外部に露出",
-   "summary": "ソースネクストは不正アクセスによる会員情報流出の最終報告を公表した。社内専用のAPIが認証なしで外部から利用できる状態になっていたことが原因で、利用者には同じパスワードを使い回している他サービスでの変更を呼びかけている。",
-   "source": "アップルジン",
-   "url": "https://applech2.com/archives/20261212-sourcenext-unsecured-api-data-breach-security-fixes.html",
-   "date": "2026-12-12T09:39"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-12T07:14",
    "title": "米ロ首脳、ウクライナでの一時停戦で合意　年末年始など",
    "summary": "アメリカとロシアの首脳が、ウクライナでの一時停戦で合意した。年末年始などが対象とされる。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90508"
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-12T05:32",
-   "title": "宮城の山中で2人の遺体　女子大学生は行方不明後まもなく死亡か",
-   "summary": "宮城県の山中で見つかった2人の遺体のうち、女子大学生は行方不明になった後まもなく死亡したとみられることが分かった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90492"
   },
   {
    "cat": "tech",
