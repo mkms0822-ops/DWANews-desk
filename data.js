@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-14T23:51",
+ "updated": "2026-12-15T02:46",
  "markets": [
   {
    "name": "日経平均",
@@ -37,6 +37,16 @@ window.NEWS = {
    "text": "【速報】中国・甘粛省でM5.8の地震、死者61人・負傷116人　家屋6300戸超損壊",
    "url": "https://news.yahoo.co.jp/articles/c24bad82718c3ed9a68043c63b57d41f32c6f070",
    "pin": true
+  },
+  {
+   "date": "2026-12-15T02:39",
+   "text": "トランプ氏、プーチン氏とクリスマスの24〜26日の停戦を協議と説明　G20で",
+   "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
+  },
+  {
+   "date": "2026-12-15T02:39",
+   "text": "G20首脳会議が米マイアミで開幕　高市首相、過剰生産への協調対応を訴え",
+   "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
   },
   {
    "date": "2026-12-14T23:13",
@@ -92,19 +102,18 @@ window.NEWS = {
    "date": "2026-12-14T17:27",
    "text": "メタのインスタ・フェイスブックで障害　一部で画像投稿できず",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91364"
-  },
-  {
-   "date": "2026-12-14T15:53",
-   "text": "日経平均、終値1118円高の5万8683円　AI・半導体株に買い戻し",
-   "url": "https://www.media-ir.com/news/?p=191363"
-  },
-  {
-   "date": "2026-12-14T15:22",
-   "text": "ヨドバシカメラ、不正アクセスで顧客メールアドレス約1000万件流出",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91274"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "top": true,
+   "title": "G20首脳会議が米マイアミで開幕　高市首相、過剰生産への「協調対応」を各国に呼びかけ",
+   "summary": "トランプ大統領が議長を務めるG20首脳会議が14日（日本時間15日未明）、フロリダ州ドラルにあるトランプ氏所有のリゾートで始まった。高市首相は国名を挙げずに、不透明な補助金などによる過剰生産への協調した対応を求め、力による一方的な現状変更にも反対を表明。ロシアのプーチン大統領はビデオで参加し、トランプ氏はクリスマスの12月24〜26日の停戦をプーチン氏と話し合ったと述べた。",
+   "source": "AP（News4JAX）",
+   "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
+   "date": "2026-12-15T02:39"
+  },
   {
    "cat": "crime",
    "date": "2026-12-14T23:13",
@@ -290,8 +299,7 @@ window.NEWS = {
    "title": "食料品の消費税減税法が成立　参院本会議で「逆転可決」、来年4月から2年間1%に",
    "summary": "食料品の消費税率を来年4月から2年間、8%から1%に引き下げる消費税減税関連法が、参議院本会議で可決・成立した。参院の特別委員会では否決されていたが、本会議で賛成が上回り、委員会否決の法案が参院本会議で可決されるのは47年ぶりと報じられている。共同通信は9票差の可決と伝えた。",
    "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
-   "top": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070"
   },
   {
    "cat": "local",
@@ -449,14 +457,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91000",
    "date": "2026-12-14T03:37"
-  },
-  {
-   "cat": "politics",
-   "title": "G20首脳会議が米マイアミで開幕へ　AI・エネルギー・ウクライナ情勢が焦点",
-   "summary": "主要20か国・地域（G20）の首脳会議が14日、米フロリダ州マイアミで始まる。AIやエネルギーをめぐる議論に加え、ウクライナ情勢も外交上の焦点となる見通し。高市首相も出席する。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
-   "date": "2026-12-14T03:16"
   },
   {
    "cat": "sports",
