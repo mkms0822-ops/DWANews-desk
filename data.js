@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-14T14:49:15+09:00",
+ "updated": "2026-12-14T16:03:15+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,12 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-14T15:00",
+   "text": "【速報】「ルフィ」広域強盗のリーダー格に死刑判決　強盗致死の裁判員裁判で初　東京地裁",
+   "url": "https://news.yahoo.co.jp/articles/38899ebdf6dd599e7ab6d902b6602b81aad245cc",
+   "pin": true
+  },
+  {
    "date": "2026-12-14T14:40",
    "text": "中国・甘粛省でM5.8の地震、死者61人に　新華社など",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91148"
@@ -40,8 +46,7 @@ window.NEWS = {
   {
    "date": "2026-12-14T14:38",
    "text": "食料品の消費税減税法が成立　参院で47年ぶり「逆転可決」",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070",
-   "pin": true
+   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91070"
   },
   {
    "date": "2026-12-14T14:15",
@@ -84,11 +89,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90970"
   },
   {
-   "date": "2026-12-14T07:18",
-   "text": "「ルフィ」広域強盗事件、グループトップの渡邉被告にきょう判決",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90946"
-  },
-  {
    "date": "2026-12-14T06:56",
    "text": "ゼレンスキー氏「和平妨げるのはロシア」G20各国をけん制",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91010"
@@ -105,6 +105,15 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "crime",
+   "top": true,
+   "date": "2026-12-14T15:00",
+   "title": "【速報】「ルフィ」広域強盗のリーダー格に死刑判決　東京地裁、強盗致死の裁判員裁判で初",
+   "summary": "フィリピンを拠点に「ルフィ」を名乗って広域強盗を指示したとされるグループのリーダー格の被告（42）に対し、東京地裁は14日、求刑通り死刑を言い渡した。東京都狛江市で90歳の女性が死亡した強盗致死事件などで指示役として関与したと認定した。殺意のない強盗致死事件の裁判員裁判で死刑が言い渡されたのは初めて。弁護側は一部の事件について無罪や「手伝っただけ」と主張し、有期刑が相当としていた。",
+   "source": "テレビ朝日系（ANN、Yahoo!ニュース）・共同通信・時事通信",
+   "url": "https://news.yahoo.co.jp/articles/38899ebdf6dd599e7ab6d902b6602b81aad245cc"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-14T14:40",
@@ -236,15 +245,6 @@ window.NEWS = {
    "summary": "NHK大河ドラマ「豊臣兄弟!」が13日に最終回を迎えた。これに合わせて名古屋市が中村区で出演者によるトークショーと最終回のパブリックビューイングを開いた。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de90986"
-  },
-  {
-   "cat": "crime",
-   "top": true,
-   "date": "2026-12-14T06:00",
-   "title": "「ルフィ」広域強盗事件、特殊詐欺グループトップの渡邉優樹被告にきょう判決",
-   "summary": "「ルフィ」などと名乗る指示役による広域強盗事件で、強盗致死などの罪に問われている特殊詐欺グループのトップ、渡邉優樹被告に14日、判決が言い渡される。検察は死刑を求刑している。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90946"
   },
   {
    "cat": "disaster",
