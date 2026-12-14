@@ -1,5 +1,14 @@
 // DWAニュースデスク アーカイブ 2026-12（記事の日付が2026-12のもの）
-(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"]=[
+(window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
+ {
+  "cat": "economy",
+  "title": "日経平均が反発、前引けは1207円高の5万8771円　前週末の急落から買い戻し",
+  "summary": "週明け14日の東京株式市場で日経平均株価は大きく反発し、午前の終値は前週末比1207円04銭高の5万8771円65銭だった。前週末に2000円を超える急落となった反動で、幅広い銘柄に買い戻しが入った。",
+  "source": "株探",
+  "url": "https://kabutan.jp/news/marketnews/?b=n202612140406",
+  "date": "2026-12-14T11:30",
+  "archived": "2026-12-14"
+ },
  {
   "cat": "politics",
   "date": "2026-12-14T07:20",
