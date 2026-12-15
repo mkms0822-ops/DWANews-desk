@@ -1,13 +1,13 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-15T08:50",
+ "updated": "2026-12-15T11:47",
  "markets": [
   {
    "name": "日経平均",
-   "value": "58,683.56",
-   "change": "+1,118.95",
-   "up": true,
-   "note": "12/14 終値"
+   "value": "58,300.68",
+   "change": "-382.88",
+   "up": false,
+   "note": "12/15 前場終値"
   },
   {
    "name": "TOPIX",
@@ -18,17 +18,17 @@ window.NEWS = {
   },
   {
    "name": "ドル/円",
-   "value": "161.39",
-   "change": "-0.22",
-   "up": false,
-   "note": "12/12 NY引け"
+   "value": "161.68",
+   "change": "+0.29",
+   "up": true,
+   "note": "12/15 7:47"
   },
   {
    "name": "NYダウ",
-   "value": "48,993.88",
-   "change": "-154.71",
+   "value": "48,499.55",
+   "change": "-494.33",
    "up": false,
-   "note": "12/11 NY終値"
+   "note": "12/14 NY終値"
   }
  ],
  "breaking": [
@@ -39,6 +39,26 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/c24bad82718c3ed9a68043c63b57d41f32c6f070"
   },
   {
+   "date": "2026-12-15T11:30",
+   "text": "高市首相、G20でトランプ大統領と短時間接触",
+   "url": "https://www.jiji.com/jc/article?k=2026121500385&g=flash&m=rss"
+  },
+  {
+   "date": "2026-12-15T11:30",
+   "text": "日経平均、前場は382円安の5万8300円　反落",
+   "url": "https://zai.diamond.jp/articles/-/500766"
+  },
+  {
+   "date": "2026-12-15T09:53",
+   "text": "アマゾン保護訴えたブラジル先住民族指導者ラオニ氏死去、94歳",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91589"
+  },
+  {
+   "date": "2026-12-15T08:18",
+   "text": "新潟市の神社全焼は放火か　警察が防犯カメラ映像を公開",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91578"
+  },
+  {
    "date": "2026-12-15T08:04",
    "text": "ロシア、年末年始の一時停戦を発表　ウクライナ違反なら対抗措置と警告",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91575"
@@ -47,6 +67,11 @@ window.NEWS = {
    "date": "2026-12-15T06:59",
    "text": "安保3文書、非核三原則の当初案見直しを検討　自民党内の反発受け",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91544"
+  },
+  {
+   "date": "2026-12-15T06:30",
+   "text": "NYダウ494ドル安、4日続落　金融・ハイテク株が重し",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612150145"
   },
   {
    "date": "2026-12-15T06:15",
@@ -77,34 +102,49 @@ window.NEWS = {
    "date": "2026-12-15T02:39",
    "text": "トランプ氏、プーチン氏とクリスマスの24〜26日の停戦を協議と説明　G20で",
    "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/"
-  },
-  {
-   "date": "2026-12-14T23:13",
-   "text": "川崎でタクシーとバイク衝突、30代男性死亡　運転手を逮捕",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91521"
-  },
-  {
-   "date": "2026-12-14T22:26",
-   "text": "政府、核融合発電に5年で最大1兆円投資へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91509"
-  },
-  {
-   "date": "2026-12-14T22:22",
-   "text": "インド東部の炭鉱で爆発、1人死亡　約50人閉じ込めか",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91515"
-  },
-  {
-   "date": "2026-12-14T22:21",
-   "text": "イラン革命防衛隊、クウェートの米軍通信施設を無人機攻撃と発表",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91512"
-  },
-  {
-   "date": "2026-12-14T22:04",
-   "text": "磐越道の部活バス事故、運転手の鑑定留置終了　検察が処分判断へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91513"
   }
  ],
  "articles": [
+  {
+   "cat": "politics",
+   "date": "2026-12-15T11:30",
+   "title": "高市首相、G20の場でトランプ大統領と短時間接触",
+   "summary": "米マイアミのG20首脳会議に出席している高市首相が、トランプ大統領と短時間接触したと時事通信が速報した。個別会談の調整も模索しており、やりとりの詳しい内容は明らかになっていない。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026121500385&g=flash&m=rss"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-15T11:30",
+   "title": "日経平均、前場は382円安の5万8300円　前日の大幅高から反落",
+   "summary": "15日の東京株式市場で日経平均株価は反落し、午前の終値は前日比382円88銭安の5万8300円68銭だった。前日に1100円を超えて上昇した反動や米株安が重荷となった。",
+   "source": "ザイFX！",
+   "url": "https://zai.diamond.jp/articles/-/500766"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-15T09:59",
+   "title": "G20最終日に米中首脳が夕食会へ　関税休戦の期限は1月10日",
+   "summary": "G20の最終日、トランプ大統領と習近平国家主席が夕食を共にする予定で、日本時間16日朝にあたる。米中の関税休戦は来年1月10日に期限を迎え、延長の扱いが焦点となっている。",
+   "source": "OANDA",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261215_g20_miami_us_china_dinner/"
+  },
+  {
+   "cat": "sports",
+   "date": "2026-12-15T09:53",
+   "title": "アマゾン保護を訴えたブラジル先住民族指導者ラオニ氏が死去、94歳",
+   "summary": "アマゾンの熱帯雨林や先住民族の権利の保護を世界に訴えてきたブラジルの先住民族指導者ラオニ・メトゥクティレ氏が14日、94歳で亡くなった。ブラジル先住民族省などが明らかにした。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91589"
+  },
+  {
+   "cat": "crime",
+   "date": "2026-12-15T08:31",
+   "title": "リードが外れた犬が女性をかみ大けが　飼い主を逮捕、去年も通行人をかむ",
+   "summary": "リードが外れた飼い犬が通行中の女性をかみ、大けがをさせたとして警察が飼い主を逮捕した。この犬は去年も通行人をかんでいたという。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91576"
+  },
   {
    "cat": "crime",
    "title": "新潟市の神社全焼は放火の疑い　警察が防犯カメラの映像を公開",
@@ -154,6 +194,22 @@ window.NEWS = {
    "date": "2026-12-15T06:58"
   },
   {
+   "cat": "economy",
+   "date": "2026-12-15T06:30",
+   "title": "NYダウ、494ドル安で4日続落　金融・ハイテク株が重し",
+   "summary": "14日のニューヨーク株式市場でダウ平均は前週末比494.33ドル安と4営業日続けて値下がりした。銀行株やボーイングなどが売られた。",
+   "source": "株探",
+   "url": "https://kabutan.jp/news/marketnews/?b=n202612150145"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-15T06:19",
+   "title": "日伊首脳会談、イタリア側がEV優遇措置に強い懸念を伝えたか",
+   "summary": "G20に合わせて行われた日本とイタリアの首脳会談で、EVをめぐる優遇措置について懸念が伝えられたとみられる。NHKが報じた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91565"
+  },
+  {
    "cat": "politics",
    "title": "G20首脳会議がマイアミで開幕　議長のトランプ大統領「主に平和を話し合いたい」",
    "summary": "主要20か国の首脳会議が米フロリダ州マイアミで始まった。議長を務めるトランプ大統領は冒頭で平和を主なテーマに掲げ、ウクライナ情勢などへの取り組みに意欲を示した。高市首相も出席している。",
@@ -169,6 +225,14 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261215de91552",
    "date": "2026-12-15T06:08"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-15T05:59",
+   "title": "英政府、ロシア機関のサイバー攻撃関与は「ほぼ確実」として制裁",
+   "summary": "イギリス政府は、ロシアの機関がサイバー攻撃に関与したのはほぼ確実だとして制裁を科すと発表した。NHKが伝えた。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261215de91562"
   },
   {
    "cat": "intl",
@@ -306,14 +370,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071",
    "date": "2026-12-14T19:00"
-  },
-  {
-   "cat": "economy",
-   "title": "円相場が値下がり　日米の金利差が広がるとの見方で円売り",
-   "summary": "14日の東京外国為替市場では、日米の金利差が拡大するとの見方から円を売ってドルを買う動きが広がった。午後5時時点の円相場は11日と比べて41銭の円安ドル高だった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91433",
-   "date": "2026-12-14T18:07"
   },
   {
    "cat": "security",
@@ -490,14 +546,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90962"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-14T07:21",
-   "title": "安保3文書の改定、与党の議論が本格化へ　非核三原則などの扱いが焦点",
-   "summary": "安全保障関連3文書の改定に向けて、与党内の議論が本格化する見通しとなった。非核三原則の扱いなど意見が分かれる論点をどう集約するかが焦点となる。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90970"
-  },
-  {
    "cat": "conflict",
    "date": "2026-12-14T06:56",
    "title": "ゼレンスキー大統領「和平を妨げているのはロシア」　G20各国をけん制",
@@ -613,14 +661,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90861"
   },
   {
-   "cat": "crime",
-   "date": "2026-12-13T15:37",
-   "title": "京都駅南の「イオンモールKYOTO」で不審物騒ぎ　警察が一時避難誘導・周辺を規制",
-   "summary": "13日午後、京都市南区西九条鳥居口町の「イオンモールKYOTO」の敷地内で不審物が見つかった。警察と消防が出動して買い物客を避難させ、周辺の交通を規制して中身などの確認を進めている。現場はJR京都駅の南側で、日曜日の午後とあって多くの人が行き交い、一時騒然となった。不審物が何かは、午後4時の時点では明らかになっていない。",
-   "source": "関西テレビ（Yahoo!ニュース）・京都新聞・ABCニュース",
-   "url": "https://news.yahoo.co.jp/articles/a2b72cd16eb96b92d47e9f7472066061ba865f8b"
-  },
-  {
    "cat": "local",
    "date": "2026-12-13T14:42",
    "title": "サンタ姿で高齢者に薪を無料配達　岩手・久慈の「サンタのまき配り」",
@@ -651,14 +691,6 @@ window.NEWS = {
    "summary": "山形大学は、脳腫瘍のマウスの生存期間を延ばす実験に成功したと発表した。鍵になるのは「がん幹細胞」とされる。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261213de90741"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-13T07:44",
-   "title": "米大統領、ゼレンスキー大統領にロシア訪問を促す　英メディア報道",
-   "summary": "英メディアは、アメリカの大統領がウクライナのゼレンスキー大統領にロシアを訪問するよう促したと報じた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261213de90744"
   },
   {
    "cat": "conflict",
@@ -720,22 +752,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "conflict",
-   "date": "2026-12-12T21:49",
-   "title": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
-   "summary": "イランが、アメリカの支援提案を「侮辱だ」として拒否したと、アメリカのメディアが報じた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90696"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-12T20:01",
-   "title": "フィギュアGPファイナル　初出場の長岡・森口ペアは5位",
-   "summary": "フィギュアスケートのGPファイナルで、初出場の長岡・森口ペアは5位だった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261212de90681"
-  },
-  {
    "cat": "intl",
    "date": "2026-12-12T14:02",
    "title": "米のイスラム施設で銃撃、1人死亡　ヘイトクライムの可能性も",
@@ -743,22 +759,6 @@ window.NEWS = {
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-202612112de90560",
    "top": true
-  },
-  {
-   "cat": "crime",
-   "date": "2026-12-12T11:57",
-   "title": "宮城の山中に2人の遺体　静岡の大学生のスマホ見つからず",
-   "summary": "宮城県の山中で見つかった2人の遺体のうち、静岡県の大学生のスマートフォンが見つかっていないことが分かった。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90543"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-12T11:46",
-   "title": "サイバー攻撃で出荷停止のサントリー、代替システムで出荷再開",
-   "summary": "サイバー攻撃で出荷を停止していたサントリーが、代替のシステムで出荷を再開した。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-202612112de90540"
   },
   {
    "cat": "conflict",
