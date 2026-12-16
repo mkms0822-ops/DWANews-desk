@@ -1,13 +1,13 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-16T14:47:23+09:00",
+ "updated": "2026-12-16T17:51:15+09:00",
  "markets": [
   {
    "name": "日経平均",
-   "value": "58,103.99",
-   "change": "-94.22",
+   "value": "58,033.11",
+   "change": "-165.10",
    "up": false,
-   "note": "12/16 12:30現在"
+   "note": "12/16 終値"
   },
   {
    "name": "TOPIX",
@@ -33,9 +33,14 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-16T12:40",
-   "text": "日経平均、昼に下げ幅を急速に縮小　米中会談無難に終わり買い戻し",
-   "url": "https://fx.minkabu.jp/news/387267"
+   "date": "2026-12-16T15:54",
+   "text": "日経平均165円安の5万8033円で続落　後場に下げ幅縮小",
+   "url": "https://www.zaikei.co.jp/article/20261216/882690.html"
+  },
+  {
+   "date": "2026-12-16T15:30",
+   "text": "陸自3尉の「私的訓練」死亡、あす国会で質疑　野党が防衛相追及へ",
+   "url": "https://news.infoseek.co.jp/article/jiji_2026121600993/"
   },
   {
    "date": "2026-12-16T12:00",
@@ -105,20 +110,21 @@ window.NEWS = {
  ],
  "articles": [
   {
-   "cat": "economy",
-   "title": "日経平均、昼に下げ幅を急速に縮小　米中首脳会談が無難に終わり韓国・台湾株もプラス転換",
-   "summary": "前場に一時1300円超下げた日経平均は、昼休みの時間帯に下げ幅を大きく縮め、12時半時点で94円安の5万8103円となった。米中首脳会談が波乱なく終わったことを受け、アジア株も持ち直した。",
-   "source": "みんかぶ（MINKABU）",
-   "url": "https://fx.minkabu.jp/news/387267",
-   "date": "2026-12-16T12:40"
+   "cat": "music",
+   "sub": "jpop",
+   "date": "2026-12-16T16:00",
+   "title": "Billboard JAPAN総合首位はKEY TO LIT「KEY TERUYA2」　クリスマスソングも続々再浮上",
+   "summary": "12月16日公開のBillboard JAPAN総合ソング・チャートで、KEY TO LITのデビュー曲が初登場1位となった。CD売上が100万枚を超えて首位をけん引し、back numberやマライア・キャリー、山下達郎らのクリスマスソングも順位を上げている。",
+   "source": "Billboard JAPAN",
+   "url": "https://www.billboard-japan.com/d_news/detail/168495"
   },
   {
    "cat": "economy",
-   "title": "後場の日経平均は179円安で始まる　サンリオやファーストリテが下落",
-   "summary": "16日後場の東京株式市場は、日経平均が前日比179円安で取引を再開し、前場の大幅安から持ち直した水準で始まった。値がさ株の一角に売りが続いた。",
+   "date": "2026-12-16T15:54",
+   "title": "日経平均は165円安の5万8033円で続落　一時1300円超安から後場に下げ幅を縮小",
+   "summary": "16日の東京株式市場で日経平均株価は続落し、前日比165円10銭安の5万8033円11銭で取引を終えた。米国の物価指標を受けた利上げ警戒で朝方は5万7000円を割り込んだが、米中首脳会談が無難に終わったことなどから後場は買い戻しが進んだ。週末には日銀の金融政策決定会合を控えている。",
    "source": "財経新聞（フィスコ）",
-   "url": "https://www.zaikei.co.jp/article/20261216/882659.html",
-   "date": "2026-12-16T12:35"
+   "url": "https://www.zaikei.co.jp/article/20261216/882690.html"
   },
   {
    "cat": "edu",
@@ -155,12 +161,12 @@ window.NEWS = {
   },
   {
    "cat": "economy",
-   "top": true,
    "date": "2026-12-16T11:30",
    "title": "日経平均が続落、前場は713円安の5万7484円　一時1300円超下げ5万7000円割れ",
    "summary": "16日の東京株式市場は欧米株安や米国の利上げペース加速への警戒から幅広い銘柄が売られ、日経平均は取引開始直後に下げ幅が1300円を超えて約1カ月ぶりに5万7000円を割り込みました。午前の終値は前日比713円43銭安の5万7484円78銭、TOPIXも51ポイント余り下げました。",
    "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17136530"
+   "url": "https://news.ksb.co.jp/ann/article/17136530",
+   "top": true
   },
   {
    "cat": "tech",
@@ -275,14 +281,6 @@ window.NEWS = {
    "summary": "第99回米アカデミー賞のノミネート候補を絞り込むショートリストが発表され、濱口竜介監督の「急に具合が悪くなる」が国際長編映画賞と撮影賞の2部門に入りました。山崎貴監督の「ゴジラ-0.0（マイナスゼロ）」も視覚効果賞の候補に残りました。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026121600433&g=int"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-16T08:22",
-   "title": "グーグルが音楽生成AI「Lyria 4」を発表　鼻歌から最長5分の曲を生成",
-   "summary": "グーグルは音楽生成AI「Lyria 4」を発表しました。鼻歌や歌声を入力して最長5分の高音質な曲を作れるほか、歌詞や楽器など一部だけを直したり、日本語を含む歌詞を翻訳したりできます。",
-   "source": "ITmedia NEWS",
-   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/"
   },
   {
    "cat": "economy",
@@ -428,13 +426,45 @@ window.NEWS = {
    "date": "2026-12-16"
   },
   {
+   "cat": "security",
+   "date": "2026-12-16",
+   "title": "陸自3尉の「私的訓練」死亡、17日に国会で質疑　野党が小泉防衛相を追及へ",
+   "summary": "陸上自衛隊の3等陸尉が「私的な訓練」と称する集まりに参加した後に死亡した問題で、17日に国会で質疑が行われることになった。野党は防衛省の報告の遅れや実態把握のあり方について小泉防衛相を追及する構えだ。",
+   "source": "時事通信（Infoseekニュース）",
+   "url": "https://news.infoseek.co.jp/article/jiji_2026121600993/"
+  },
+  {
    "cat": "politics",
-   "date": "2026-12-15T22:15",
-   "title": "民主改革の会・小川代表、立憲民主党との結集「早ければ年内、遅くとも統一選後」",
-   "summary": "民主改革の会の小川代表は議員総会で、立憲民主党との結集を早ければ年内、遅くとも来春の統一地方選挙後に実現したいと述べた。所属議員に結束した行動を呼びかけた。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261215de92147",
-   "top": false
+   "date": "2026-12-16",
+   "title": "政治資金の見直し法案が参院委で審議入り　与党は衆院定数削減法案の採決を急ぐ",
+   "summary": "立憲民主党と公明党が提出した政治資金の見直しに関する法案が、参議院の委員会で審議入りした。一方、与党は会期末を前に衆院議員の定数削減法案の成立を急いでおり、与野党の攻防が続いている。",
+   "source": "時事通信",
+   "url": "https://www.jiji.com/jc/article?k=2026121600203&g=pol"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-16",
+   "title": "ロシアの組織がAIで偽求人、ウクライナの戦場へ勧誘　Anthropic・OpenAI・Metaが対処",
+   "summary": "ロシアの組織が生成AIを使って偽の求人を作り、外国人をウクライナの戦場へ勧誘していたことが分かった。AI各社は関連するアカウントの停止などの対策を取ったと明らかにした。",
+   "source": "ITmedia NEWS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/"
+  },
+  {
+   "cat": "tech",
+   "date": "2026-12-16",
+   "title": "漏えいした個人情報はどこへ　ダークウェブで日本のデータが流通、攻撃は悪質化と専門家",
+   "summary": "不正アクセスなどで流出した日本の個人情報が、ダークウェブ上で売買されている実態について専門家が解説した。盗んだデータを使った攻撃の手口がより悪質になっているとして、企業や利用者に注意を呼びかけている。",
+   "source": "ITmedia NEWS",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/"
+  },
+  {
+   "cat": "ent",
+   "sub": "gossip",
+   "date": "2026-12-16",
+   "title": "「ラブキン2」白鳥大珠、交際中の永尾まりやとの結婚に言及「そのうち良い報告を」",
+   "summary": "モデルで俳優の白鳥大珠が、交際を公表している永尾まりやとの結婚について触れ、近いうちに報告したい考えを示した。",
+   "source": "モデルプレス",
+   "url": "https://mdpr.jp/news/detail/4895049"
   },
   {
    "cat": "economy",
@@ -487,15 +517,6 @@ window.NEWS = {
    "summary": "政府は近く改定する安全保障関連3文書で、焦点の原子力潜水艦導入について「検討の上、速やかに結論を得る」と書き込む方針を固めました。防衛力整備計画には、長距離ミサイルの垂直発射装置を備えた新型潜水艦の建造費などとして約1兆3000億円を計上します。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026121501162&g=pol"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-15T18:10",
-   "title": "JPRSのサーバー証明書の一部が19日から失効へ　「さくらのSSL」は18日までに差し替えを",
-   "summary": "JPRSが発行したサーバー証明書の一部が12月19日から順次失効する。発行時のシリアル番号の生成方法が業界基準を満たしていなかったためで、さくらインターネットは利用者に18日までの証明書の差し替えを呼びかけている。",
-   "source": "ITmedia エンタープライズ",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news039.html",
-   "top": false
   },
   {
    "cat": "disaster",
@@ -574,15 +595,6 @@ window.NEWS = {
    "date": "2026-12-15T16:03"
   },
   {
-   "cat": "ent",
-   "sub": "tv",
-   "title": "TWICEナヨンが「2026 KBS芸能大賞」の司会に　26日に生放送",
-   "summary": "12月26日の『2026 KBS芸能大賞』で、TWICEのナヨンがシン・ドンヨプ、ソン・シギョンとともに司会を務める。40周年の節目となる今回は予告映像も公開された。",
-   "source": "Kstyle",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287583",
-   "date": "2026-12-15T15:47"
-  },
-  {
    "cat": "crime",
    "title": "大分の18歳女性殺害・遺棄事件、59歳の男に拘禁刑19年の判決",
    "summary": "大分市で18歳の女性を殺害し遺体を山中に捨てた罪などに問われた男に、大分地裁の裁判員裁判は求刑どおり拘禁刑19年を言い渡した。判決は、被告に反省の態度が見られないと指摘した。",
@@ -639,14 +651,6 @@ window.NEWS = {
    "source": "ORICON NEWS",
    "url": "https://www.oricon.co.jp/news/2493756/full/",
    "date": "2026-12-15T10:02"
-  },
-  {
-   "cat": "security",
-   "title": "北朝鮮、核態勢の見直しを表明　日米韓の「軍事的脅威」を主張",
-   "summary": "北朝鮮は日米韓の軍事的な脅威が高まっているとして、核抑止力や自衛態勢の目標を見直す方針を示し、年末の党の重要会議で取り上げるとした。直前には日本の長射程兵器の配備先を攻撃目標にすると表明しており、日本への威嚇を強めている。",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3667338",
-   "date": "2026-12-15T09:43"
   },
   {
    "cat": "local",
@@ -875,44 +879,44 @@ window.NEWS = {
   "music": [
    {
     "title": "Billboard JAPAN Hot 100（総合ソング）",
-    "period": "2026年12月9日公開",
+    "period": "2026年12月16日公開（集計 12月7日〜13日）",
     "source": "Billboard JAPAN",
-    "url": "https://www.billboard-japan.com/charts/detail?a=hot100",
+    "url": "https://www.billboard-japan.com/d_news/detail/168495",
     "items": [
      [
       1,
-      "君ロス",
-      "乃木坂46"
+      "KEY TERUYA2 ～キテルヤツ～",
+      "KEY TO LIT"
      ],
      [
       2,
-      "Yes! 東京",
+      "Yes! 東京 (feat. 超特急,M!LK,SUPER★DRAGON,Sakurashimeji,ONE N' ONLY,原因は自分にある。,BUDDiiS,ICEx,Lienel)",
       "EBiDAN"
      ],
      [
       3,
-      "Rock & Roll Pretty",
-      "ME:I"
+      "人生 味変や!",
+      "NMB48"
      ],
      [
       4,
-      "Echoes",
-      "FANTASTICS from EXILE TRIBE"
+      "相思想愛",
+      "DXTEEN"
      ],
      [
       5,
-      "Dance on Christmas",
-      "BE:FIRST"
-     ],
-     [
-      6,
       "結び",
       "Ayumu Imazu"
      ],
      [
+      6,
+      "LOVE緊急事態",
+      "不破湊"
+     ],
+     [
       7,
-      "しわあわせ",
-      "Vaundy"
+      "You're Under Arrest",
+      "ILLIT"
      ],
      [
       8,
@@ -921,13 +925,13 @@ window.NEWS = {
      ],
      [
       9,
-      "You're Under Arrest",
-      "ILLIT"
+      "告白",
+      "Ayumu Imazu"
      ],
      [
       10,
-      "SODA SODA",
-      "TWS"
+      "しわあわせ",
+      "Vaundy"
      ]
     ]
    },
