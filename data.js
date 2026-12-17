@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-18T02:52:20+09:00",
+ "updated": "2026-12-18T05:45:53+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,10 +33,9 @@ window.NEWS = {
  ],
  "breaking": [
   {
-   "date": "2026-12-17",
-   "text": "【速報】陸自3尉「私的訓練」死亡事件、OBと現役隊員の「指導役」5人を傷害容疑で逮捕　長野県警",
-   "url": "https://news.yahoo.co.jp/articles/68cf3183691101be67b00cffff9199281f602fb0",
-   "pin": true
+   "date": "2026-12-18T05:30",
+   "text": "福島県で18日は暴風警戒、冬型強まり鉄道の運休や遅れのおそれ",
+   "url": "https://news.yahoo.co.jp/articles/e432b087b70ed8cb40ea70e4614a5c5d1011f6da"
   },
   {
    "date": "2026-12-17T23:11",
@@ -57,6 +56,11 @@ window.NEWS = {
    "date": "2026-12-17T17:30",
    "text": "東京・上野で取引中の金2キロ盗まれる　約4000万円相当、男2人逃走",
    "url": "https://www.daily.co.jp/society/national/2026/12/17/0021147246.shtml"
+  },
+  {
+   "date": "2026-12-17T16:03",
+   "text": "トランプ氏、エプスタイン文書追加公開法案に拒否権「明らかに違憲」",
+   "url": "https://www.afpbb.com/articles/-/3667905"
   },
   {
    "date": "2026-12-17T15:31",
@@ -90,21 +94,24 @@ window.NEWS = {
   },
   {
    "date": "2026-12-17",
+   "text": "【速報】陸自3尉「私的訓練」死亡事件、OBと現役隊員の「指導役」5人を傷害容疑で逮捕　長野県警",
+   "url": "https://news.yahoo.co.jp/articles/68cf3183691101be67b00cffff9199281f602fb0"
+  },
+  {
+   "date": "2026-12-17",
    "text": "フィリピンのサラ・ドゥテルテ副大統領に弾劾評決、罷免へ",
    "url": "https://news.yahoo.co.jp/articles/16d369644a5dae0b93394f449ca50be822dc7ed6"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "大阪・浪速区でワゴン車が6台に衝突、11人重軽傷　運転手は逃走",
-   "url": "https://news.yahoo.co.jp/articles/f2126160e3190b4bcdec34013b653fa53f17a7b1"
-  },
-  {
-   "date": "2026-12-17",
-   "text": "安保3文書、自民・維新が実務者合意　18日に閣議決定へ　原潜は来年度めど結論",
-   "url": "https://news.yahoo.co.jp/articles/cfa24ada86e556774f7ed42313e9148ead881086"
   }
  ],
  "articles": [
+  {
+   "cat": "disaster",
+   "date": "2026-12-18",
+   "title": "福島県で18日は暴風に警戒　冬型の気圧配置が強まり鉄道の運休や遅れも",
+   "summary": "強い冬型の気圧配置の影響で、福島県内は18日に風が強まる見込みで、暴風への警戒が呼びかけられている。鉄道の運休や遅れが出るおそれがあり、交通情報の確認が必要だ。",
+   "source": "福島テレビ（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/e432b087b70ed8cb40ea70e4614a5c5d1011f6da"
+  },
   {
    "cat": "economy",
    "title": "NY円が1ドル161円台前半に上昇　日銀の18日利上げ観測で円買い戻し",
@@ -145,6 +152,14 @@ window.NEWS = {
    "source": "ORICON NEWS",
    "url": "https://www.oricon.co.jp/news/2500529/full/",
    "date": "2026-12-17T17:20"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-17T16:03",
+   "title": "トランプ大統領、エプスタイン文書の追加公開法案に拒否権　「明らかに違憲」と主張",
+   "summary": "トランプ米大統領は16日、故ジェフリー・エプスタイン元被告の捜査資料の追加公開を求める法案に拒否権を行使した。法案が自動成立する直前の対応で、ホワイトハウスは声明で法案を違憲とし、被害者や証人を傷つけると説明した。",
+   "source": "AFPBB News",
+   "url": "https://www.afpbb.com/articles/-/3667905"
   },
   {
    "cat": "economy",
@@ -417,14 +432,6 @@ window.NEWS = {
    "summary": "グーグルはデスクトップ版「Gemini」アプリの新機能を発表し、Mac版でパソコン操作を自動で行う「computer use」を日本の無料ユーザーにも英語で提供し始めました。米国向けにはアップル純正アプリとの連携も追加します。",
    "source": "ITmedia NEWS",
    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/"
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-16T11:15",
-   "title": "11月の貿易収支は1兆2166億円の赤字　7カ月連続",
-   "summary": "財務省が発表した11月の貿易統計で、輸出から輸入を差し引いた貿易収支は1兆2166億円の赤字となり、7カ月連続の赤字でした。価格の高い米国産原油の輸入が増えていることなどが影響しています。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92212"
   },
   {
    "cat": "politics",
