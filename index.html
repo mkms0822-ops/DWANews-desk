@@ -443,6 +443,20 @@ footer p{margin:0 0 6px;max-width:70em}
 .wx-tsunami-warning{background:#b91c1c;color:#fff}
 .wx-tsunami-watch{background:#b45309;color:#fff}
 .wx-tsunami-checking{background:#92400e;color:#fff}
+/* 後発地震注意情報・南海トラフ地震臨時情報などの発表中バナー（メニュー下・警報の上）。data.js の advisories で管理 */
+#adv-banner{background:#fef3c7;color:#3b2300;border-top:4px solid #d97706;border-bottom:1px solid #f0c36a}
+#adv-banner .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:10px;padding-bottom:10px}
+.adv-tag{flex:none;background:#b45309;color:#fff;font-weight:800;font-size:14px;padding:3px 10px;border-radius:4px;letter-spacing:.04em}
+.adv-title{font-size:18px;font-weight:800;margin:0}
+.adv-body{flex:1 1 100%;font-size:15px;line-height:1.7;margin:0}
+.adv-meta{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:2px 18px;font-size:14px;margin:0}
+.adv-meta b{font-weight:800}
+.adv-links{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px}
+.adv-links a{font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;background:#b45309;color:#fff;text-decoration:none}
+.adv-links a.sub{background:#fff;color:#7c2d12;border:1px solid #d97706}
+.adv-links a:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+@media (prefers-color-scheme:dark){#adv-banner{background:#3a2a06;color:#fde68a;border-bottom-color:#78510f}.adv-links a.sub{background:transparent;color:#fde68a;border-color:#d97706}}
+@media (max-width:600px){.adv-title{font-size:16px}.adv-body{font-size:14px}.adv-trig{display:none}}
 /* 気象警報の有無を表示するタブ（バナー下。タップすると警報・注意報タブへ移行） */
 .wx-warn-status{display:flex;align-items:center;gap:8px;box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px;padding:12px 16px;border:2px solid;border-radius:12px;background:#f3f4f6;color:#374151;font:inherit;font-weight:700;font-size:16px;line-height:1.5;text-align:left;cursor:pointer}
 .wx-warn-status:hover{filter:brightness(1.06)}
@@ -552,6 +566,7 @@ footer p{margin:0 0 6px;max-width:70em}
   <button type="button" class="wxbtn" id="wxbtn" aria-pressed="false" title="各地の天気予報を見る">☀ 天気予報</button>
   <form class="search" role="search" id="sf"><label for="q" class="sr" style="position:absolute;left:-9999px">記事を検索</label><input id="q" type="search" placeholder="キーワードで検索" autocomplete="off"></form>
 </div></nav>
+<div id="adv-banner" hidden></div>
 <div id="quake-banner" hidden></div>
 <div id="tsunami-banner" hidden></div>
 <button type="button" id="warn-status" class="wx-warn-status wx-warn-status-unknown">気象警報・注意報の確認ができません</button>
@@ -3234,8 +3249,14 @@ if(window.DWA&&DWA.onQuake)DWA.onQuake(L=>{const k=JSON.stringify(L);if(k===rebu
 const tp=document.getElementById("tp"),tk=document.getElementById("tick");
 tp.addEventListener("click",()=>{const p=tk.classList.toggle("paused");tp.setAttribute("aria-pressed",p);tp.textContent=p?"再生":"一時停止"});
 function showHead(){document.getElementById("upd").textContent=fmt(D.updated);document.getElementById("upd2").textContent=fmt(D.updated);
-document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc(m.name)}</span><b>${esc(m.value)}</b><span class="${m.up?"u":"d"}">${m.up?"▲":"▼"} ${esc(m.change)}</span><small>${esc(m.note)}</small></li>`).join("");}
-showHead();
+document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc(m.name)}</span><b>${esc(m.value)}</b><span class="${m.up?"u":"d"}">${m.up?"▲":"▼"} ${esc(m.change)}</span><small>${esc(m.note)}</small></li>`).join("");renderAdv();}
+/* 後発地震注意情報などの発表中バナー：D.advisories のうち、終了していない（ended なし・until 前）ものを表示 */
+function renderAdv(){const b=document.getElementById("adv-banner");if(!b)return;const now=Date.now();
+ const L=(D.advisories||[]).filter(a=>a&&!a.ended&&(!a.until||now<new Date(a.until+"+09:00").getTime()));
+ if(!L.length){b.hidden=true;b.innerHTML="";return}
+ b.innerHTML=L.map(a=>`<div class="wrap" role="region" aria-label="${esc(a.type)}"><span class="adv-tag">発表中</span><p class="adv-title">${esc(a.type)}</p>${a.text?`<p class="adv-body">${esc(a.text)}</p>`:""}<p class="adv-meta">${a.issued?`<span><b>発表</b> ${esc(fmt(a.issued))}</span>`:""}${a.period?`<span><b>期間</b> ${esc(a.period)}</span>`:""}${a.area?`<span><b>対象</b> ${esc(a.area)}</span>`:""}${a.trigger?`<span class="adv-trig"><b>きっかけ</b> ${esc(a.trigger)}</span>`:""}</p><div class="adv-links">${a.url?`<a href="${esc(a.url)}">取るべき行動・詳しい解説</a>`:""}${a.src?`<a class="sub" href="${esc(a.src)}" target="_blank" rel="noopener noreferrer">気象庁の発表 ↗</a>`:""}</div></div>`).join("");
+ b.hidden=false}
+showHead();setInterval(renderAdv,60*1000);
 
 const tabs=document.getElementById("tabs");
 const cur=()=>{const h=location.hash.slice(1);return h==="archive"||h==="posts"?h:CATS.some(c=>c.id===h)?h:"all"};
