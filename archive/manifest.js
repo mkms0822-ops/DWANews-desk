@@ -1,5 +1,5 @@
 window.ARCHIVE_INDEX = {
- "updated": "2026-12-19T00:17:33+09:00",
+ "updated": "2026-12-19T00:18:47+09:00",
  "total": 812,
  "months": [
   {
