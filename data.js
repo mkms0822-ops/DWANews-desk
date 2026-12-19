@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-19T23:52:27+09:00",
+ "updated": "2026-12-20T02:53:46+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,21 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-19T22:43",
+   "text": "ホルムズ海峡でタンカー2隻が爆発・炎上　イラン側は「機雷に接触」と主張",
+   "url": "https://www.ibtimes.co.in/two-oil-tankers-explode-strait-hormuz-iran-warns-ships-against-using-unauthorised-routes-909288"
+  },
+  {
+   "date": "2026-12-19T21:09",
+   "text": "ロシアがウクライナ中部を弾道ミサイルなどで攻撃、1人死亡・7人負傷",
+   "url": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+  },
+  {
+   "date": "2026-12-19T21:09",
+   "text": "米上院、イランとの戦争の経緯を公聴会で検証へ　次期外交委員長が見通し",
+   "url": "https://mezha.net/eng/news/mezha-6d636a651f7ee6a3fe1c0f0f_coons_expects_senate"
+  },
+  {
    "date": "2026-12-19T20:45",
    "text": "東京・杉並区のアパートで火事、71歳の女性死亡　周囲の建物にも延焼",
    "url": "https://news.yahoo.co.jp/articles/56dbadd22a58a580ebe46332ee142daa5451681a"
@@ -51,11 +66,6 @@ window.NEWS = {
    "date": "2026-12-19T18:06",
    "text": "20日から21日は関東で大雪に警戒、都心も積雪のおそれ　高速道路の通行止めも",
    "url": "https://news.ksb.co.jp/ann/article/17147651"
-  },
-  {
-   "date": "2026-12-19T17:37",
-   "text": "大阪・岸和田の公園で車の事故、女性死亡・女児がマンホール転落　男を逮捕",
-   "url": "https://news.ksb.co.jp/ann/article/17147609"
   },
   {
    "date": "2026-12-19T17:18",
@@ -88,16 +98,6 @@ window.NEWS = {
    "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204"
   },
   {
-   "date": "2026-12-19T09:26",
-   "text": "トランプ氏、韓国に在韓米軍の負担増を要求　米朝会談は「来年のどこかで」",
-   "url": "https://news.ksb.co.jp/ann/article/17146933"
-  },
-  {
-   "date": "2026-12-19T07:11",
-   "text": "NYダウ終値は600ドル高の4万9574ドル、3日続伸",
-   "url": "https://myforex.com/ja/news/dzh261219055.html"
-  },
-  {
    "date": "2026-12-19T00:15",
    "text": "気象庁が「北海道・三陸沖後発地震注意情報」を発表　備えの再確認と避難の準備を",
    "url": "https://news.bousai0111.online/kohatsu-20261219.html",
@@ -105,6 +105,48 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "conflict",
+   "date": "2026-12-19T22:43",
+   "title": "ホルムズ海峡でタンカー2隻が爆発・炎上　イラン革命防衛隊は機雷に接触したと主張",
+   "summary": "イラン革命防衛隊の海軍は19日、ホルムズ海峡でタンカー2隻が機雷に触れて爆発したと発表した。承認されていない航路を通っていたためだと主張し、2隻は放棄されたまま燃え続けているとしている。イラン側の発表で、ロイター通信は独自に確認できていないという。",
+   "source": "IBTimes India（英語）",
+   "url": "https://www.ibtimes.co.in/two-oil-tankers-explode-strait-hormuz-iran-warns-ships-against-using-unauthorised-routes-909288"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-19T21:09",
+   "title": "ロシアが弾道ミサイルなどでウクライナ中部を攻撃、チェルカースィ州で1人死亡・7人負傷",
+   "summary": "ロシア軍は19日未明、ウクライナ中部のチェルカースィ州を弾道ミサイルとジェット推進の無人機で攻撃した。州知事によると、65歳の男性が死亡し、7人がけがをした。同じ夜には南部ザポリージャ州も攻撃を受け、1人が死亡、子どもを含む3人が負傷した。",
+   "source": "Euronews（英語）",
+   "url": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-19T21:09",
+   "title": "米上院、イランとの戦争に至った経緯を公聴会で検証へ　次期外交委員長の見通し",
+   "summary": "来年1月に米上院外交委員長に就く民主党のクーンズ議員が、トランプ大統領がイランとの戦争に踏み切った経緯について公聴会が開かれるとの見通しを示した。民主党は11月の中間選挙で上下両院の多数を獲得している。ただ、直ちに調査や弾劾の手続きに入ることには慎重な姿勢だという。",
+   "source": "Mezha（英語、ロイターの報道を引用）",
+   "url": "https://mezha.net/eng/news/mezha-6d636a651f7ee6a3fe1c0f0f_coons_expects_senate"
+  },
+  {
+   "cat": "ent",
+   "sub": "movie",
+   "date": "2026-12-20T01:08",
+   "title": "『アベンジャーズ／ドゥームズデイ』、北米の初日興収が1億8000万ドルで歴代最高に",
+   "summary": "北米で公開された『アベンジャーズ／ドゥームズデイ』の初日興収が、先行上映の分を含めて1億8000万ドルに達した。金曜日だけでも1億500万ドルで、1億ドルを超えたのは初めて。週末3日間でも、『スパイダーマン：ブランド・ニュー・デイ』の3億6000万ドルの記録を上回る見込みと伝えられている。",
+   "source": "TheWrap（英語）",
+   "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-100-million-plus-box-office-friday/"
+  },
+  {
+   "cat": "ent",
+   "sub": "gossip",
+   "date": "2026-12-19T20:02",
+   "title": "「相性はいいよね」エビランドが番組で結婚を発表　みなみかわが婚姻届の証人に",
+   "summary": "お笑いコンビ「相性はいいよね」のエビランドが、19日放送のTBS『芸人総選挙2026』で結婚することを明かした。『キングオブコント2026』で5位以内なら結婚するよう、みなみかわに言われており、結果は4位だった。スタジオに持ち込んだ婚姻届には、みなみかわが証人として署名した。",
+   "source": "ORICON NEWS",
+   "url": "https://www.oricon.co.jp/news/2500999/full/"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-19",
@@ -189,14 +231,6 @@ window.NEWS = {
   },
   {
    "cat": "conflict",
-   "title": "ウクライナのザルジニー駐英大使が辞表を提出　ゼレンスキー氏の有力な政敵",
-   "summary": "前の軍総司令官で、ゼレンスキー大統領の有力なライバルとみられているザルジニー駐英大使が辞表を提出しました。顧問が18日に明らかにしたもので、大統領府はまだ辞表を受け取っていないとしています。",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668182",
-   "date": "2026-12-19T11:07"
-  },
-  {
-   "cat": "conflict",
    "title": "イスラエル首相、軍のガザ駐留は「非常に長期間」続くとの見通し　ガザ市では子ども2人死亡",
    "summary": "イスラエルのアイゼンコット首相は18日、ハマスを打倒できていないとして、軍のガザ地区からの撤退は当面ないとの見方を示しました。同じ日、ガザ市東部では13歳と15歳の子ども2人が死亡し、軍は不審な活動を標的にしたと説明しています。",
    "source": "AFPBB News",
@@ -218,14 +252,6 @@ window.NEWS = {
    "summary": "イスラエルのメディアは18日、アイゼンコット首相がイスラム組織ハマスに4カ月以内の武装解除を求める方針だと伝えた。応じない場合は、ガザ市の制圧を含む大規模な軍事作戦に踏み切る可能性があるという。イスラエル軍は当面、ガザ地区への部隊の配置を続けるとしている。",
    "source": "時事通信",
    "url": "https://www.jiji.com/jc/article?k=2026121900267&g=int&m=rss"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-18T12:01",
-   "title": "イランが24時間でタンカー8隻以上を攻撃と報道　開戦以降で最多、原油は4％高",
-   "summary": "イランが中東各地で24時間に少なくとも8隻の石油タンカーを攻撃したと、ロイター通信が海事安全関係者の話として報じた。2月の開戦以降、1日としては最も多い。17日の原油先物は北海ブレントが約4％上がり、1バレル89ドル66セントで取引を終えた。",
-   "source": "財経新聞",
-   "url": "https://www.zaikei.co.jp/article/20261218/883123.html"
   },
   {
    "cat": "conflict",
@@ -480,15 +506,6 @@ window.NEWS = {
   },
   {
    "cat": "ent",
-   "sub": "tv",
-   "date": "2026-12-18T05:00",
-   "title": "沢尻エリカが20年ぶりに地上波の音楽番組で歌唱へ　28日放送『今年イチバン聴いた歌』",
-   "summary": "沢尻エリカが、28日放送の日本テレビ系『発表！今年イチバン聴いた歌』に出演し、地上波の音楽番組で20年ぶりに歌声を披露する。橋本環奈は、自身が主演し来年1月に始まる『ZIP！』朝ドラの主題歌をテレビで初めて歌う。MCは岡田准一と上白石萌音。",
-   "source": "ORICON NEWS",
-   "url": "https://www.oricon.co.jp/news/2500563/full/"
-  },
-  {
-   "cat": "ent",
    "sub": "sns",
    "date": "2026-12-17T10:37",
    "title": "『相棒』亀山薫が最後の事件、寺脇康文がインスタで「さらばだー！」と別れのあいさつ",
@@ -496,15 +513,6 @@ window.NEWS = {
    "source": "ORICON NEWS",
    "url": "https://www.oricon.co.jp/news/2500321/full/",
    "top": true
-  },
-  {
-   "cat": "ent",
-   "sub": "movie",
-   "date": "2026-12-14",
-   "title": "週末映画ランキング：「VIVANT」が2週連続1位、「劇場版 薬屋のひとりごと」が初登場2位",
-   "summary": "12月11〜13日の全国映画動員ランキング（興行通信社調べ）で、「VIVANT」が2週連続で首位となった。初登場の「劇場版 薬屋のひとりごと 亡妃の秘宝」が2位、「超宇宙刑事ギャバン インフィニティＶＳライヤ」が9位に入った。",
-   "source": "映画ナタリー",
-   "url": "https://natalie.mu/eiga/news/702705"
   },
   {
    "cat": "intl",
@@ -710,14 +718,6 @@ window.NEWS = {
    "summary": "国民民主党の玉木代表は、衆議院の定数削減法案を今の国会で成立させるには、首相が出席する予算委員会の集中審議や党首討論などに政府・与党が応じるべきだと述べた。衆院の制度に関わる法案を参院で強行採決することは避けるべきだとも主張した。",
    "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
    "url": "https://news.ksb.co.jp/ann/article/17147557"
-  },
-  {
-   "cat": "politics",
-   "title": "米国務省、永住権のないソマリア難民を強制送還の対象に",
-   "summary": "アメリカ国務省は18日、永住権を持たずに国内で暮らすソマリア難民が強制送還の対象になり得ると明らかにしました。国土安全保障省は、数千人のソマリア国籍者について国外退去の手続きを始められるようになるとしています。",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668190",
-   "date": "2026-12-19T12:04"
   },
   {
    "cat": "politics",
