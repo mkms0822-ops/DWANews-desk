@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-20T02:53:46+09:00",
+ "updated": "2026-12-20T05:55:15+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,16 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-20T04:47",
+   "text": "フーシ派、サウジの紅海側の港を攻撃すると警告　船舶などに退避求める",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
+  },
+  {
+   "date": "2026-12-20T04:46",
+   "text": "関東で大雪のおそれ、特急「あずさ」「かいじ」は20日午後4時以降に順次運休",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
+  },
+  {
    "date": "2026-12-19T22:43",
    "text": "ホルムズ海峡でタンカー2隻が爆発・炎上　イラン側は「機雷に接触」と主張",
    "url": "https://www.ibtimes.co.in/two-oil-tankers-explode-strait-hormuz-iran-warns-ships-against-using-unauthorised-routes-909288"
@@ -63,11 +73,6 @@ window.NEWS = {
    "url": "https://news.ksb.co.jp/ann/article/17147650"
   },
   {
-   "date": "2026-12-19T18:06",
-   "text": "20日から21日は関東で大雪に警戒、都心も積雪のおそれ　高速道路の通行止めも",
-   "url": "https://news.ksb.co.jp/ann/article/17147651"
-  },
-  {
    "date": "2026-12-19T17:18",
    "text": "横浜・関内駅近くで逆走車が女性はね逃走、女性死亡　ひき逃げで捜査",
    "url": "https://news.ksb.co.jp/ann/article/17147580"
@@ -93,11 +98,6 @@ window.NEWS = {
    "url": "https://meduza.io/news/2026/12/19/bespilotniki-atakovali-tri-torgovyh-sudna-u-beregov-rumynii-buharest-nazval-udary-bezotvetstvennoy-eskalatsiey"
   },
   {
-   "date": "2026-12-19T12:06",
-   "text": "北朝鮮で党の重要会議始まる　金正恩総書記が出席、核戦力強化など協議へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204"
-  },
-  {
    "date": "2026-12-19T00:15",
    "text": "気象庁が「北海道・三陸沖後発地震注意情報」を発表　備えの再確認と避難の準備を",
    "url": "https://news.bousai0111.online/kohatsu-20261219.html",
@@ -105,6 +105,38 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "conflict",
+   "date": "2026-12-20T04:47",
+   "title": "フーシ派、サウジの紅海側の港を攻撃すると警告　連合軍のラスイサ港での作戦を受け",
+   "summary": "イエメンの武装組織フーシ派は19日、サウジアラビアの紅海沿岸の港を攻撃対象にすると警告し、港の関係者や船舶に退避を求めた。サウジ主導の連合軍が、フーシ派の支配するラスイサ港で船3隻に対して作戦を行ったことへの反発だ。連合軍は、3隻が許可なく入港し、国連の検査を避けて物資を運んでいたと主張している。",
+   "source": "ロイター（Yahoo! News、英語）",
+   "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-19T18:06",
+   "title": "ガザ中部でイスラエル軍の攻撃、夫婦と娘の3人が死亡　病院が発表",
+   "summary": "パレスチナのガザ地区中部で19日、イスラエル軍の攻撃により、男性とその妻、娘の3人が死亡したと現地の病院が明らかにした。イスラエル軍は、イスラム組織ハマスの戦闘員を狙った攻撃だったと説明している。",
+   "source": "The New Arab（英語）",
+   "url": "https://www.newarab.com/news/israeli-gaza-strikes-kill-4-houthis-target-saudi-power-stations"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-19",
+   "title": "独など8か国の外相がベルリンで会合、ホルムズ海峡などの安全な航行を要求",
+   "summary": "ドイツが18日、フランス、英国、イタリア、エジプト、パキスタン、サウジアラビア、トルコの外相をベルリンに招いて会合を開いた。ホルムズ海峡とバブ・エル・マンデブ海峡で、船が妨げられずに安全に通れるよう求めた。イランとの外交の道も探るとしており、次回は2027年初めにエジプトで開く予定。",
+   "source": "Gulf News（英語）",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-20T04:46",
+   "title": "雪の影響で特急「あずさ」「かいじ」が20日午後4時以降に順次運休　青梅線も一部区間で",
+   "summary": "関東甲信の大雪の予想を受け、JR東日本は中央線の特急「あずさ」と「かいじ」を20日午後4時以降、順次運休する。青梅線の青梅駅と奥多摩駅の間も、上下線で午後6時ごろから運転を取りやめる。出かける前に最新の運行情報の確認を。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
+  },
   {
    "cat": "conflict",
    "date": "2026-12-19T22:43",
@@ -231,27 +263,11 @@ window.NEWS = {
   },
   {
    "cat": "conflict",
-   "title": "イスラエル首相、軍のガザ駐留は「非常に長期間」続くとの見通し　ガザ市では子ども2人死亡",
-   "summary": "イスラエルのアイゼンコット首相は18日、ハマスを打倒できていないとして、軍のガザ地区からの撤退は当面ないとの見方を示しました。同じ日、ガザ市東部では13歳と15歳の子ども2人が死亡し、軍は不審な活動を標的にしたと説明しています。",
-   "source": "AFPBB News",
-   "url": "https://www.afpbb.com/articles/-/3668181",
-   "date": "2026-12-19T11:04"
-  },
-  {
-   "cat": "conflict",
    "date": "2026-12-19T03:06",
    "title": "ゼレンスキー氏、年末年始の停戦を1月8日以降も延長するよう米に提案",
    "summary": "ウクライナのゼレンスキー大統領は18日、ロシアと合意した一時停戦を1月8日以降も延ばすよう、仲介役のトランプ大統領に提案したと明らかにした。米国が仲介する協議を、再びUAEのアブダビで開くことも提案した。合意済みの停戦は12月24〜26日、12月31日〜1月2日、1月6〜8日の3回。",
    "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
    "url": "https://news.ksb.co.jp/ann/article/17146589"
-  },
-  {
-   "cat": "conflict",
-   "date": "2026-12-19",
-   "title": "イスラエル、ハマスの武装解除に4カ月の期限を設ける方針　応じなければガザ市制圧もと報道",
-   "summary": "イスラエルのメディアは18日、アイゼンコット首相がイスラム組織ハマスに4カ月以内の武装解除を求める方針だと伝えた。応じない場合は、ガザ市の制圧を含む大規模な軍事作戦に踏み切る可能性があるという。イスラエル軍は当面、ガザ地区への部隊の配置を続けるとしている。",
-   "source": "時事通信",
-   "url": "https://www.jiji.com/jc/article?k=2026121900267&g=int&m=rss"
   },
   {
    "cat": "conflict",
@@ -326,14 +342,6 @@ window.NEWS = {
    "summary": "愛媛県の佐田岬沖に今月11日に墜落した本田航空の小型機が、19日午前、サルベージ船のクレーンで海底から引き揚げられた。機体からは17日に訓練生と教官の計3人が救出されたが、死亡が確認されている。海上保安庁が業務上過失致死などの疑いで調べている。",
    "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
    "url": "https://news.ksb.co.jp/ann/article/17147632"
-  },
-  {
-   "cat": "disaster",
-   "title": "熊本で建物火災が相次ぎ3人死亡　人吉市と荒尾市で木造家屋が全焼",
-   "summary": "18日夕方から19日未明にかけて、熊本県内で建物の火災が相次ぎました。人吉市の木造家屋で1人、荒尾市の2階建て住宅で2人の遺体が見つかり、警察が身元の確認を進めています。",
-   "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17147251",
-   "date": "2026-12-19T12:20"
   },
   {
    "cat": "disaster",
@@ -702,14 +710,6 @@ window.NEWS = {
    "source": "Billboard（Yahoo!エンタメ）",
    "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-want-christmas-no-175733444.html",
    "date": "2026-12-15"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-19T18:10",
-   "title": "自民党福岡県連、疑惑が解消されない県議は公認しない方針　次の県議選",
-   "summary": "自民党福岡県連は19日の執行部会で、県議会をめぐる問題について、疑惑が解消されない議員は若手を含めて次の県議選で公認しない方針を示した。対象は正副議長の経験がない3期以下の県議で、4期以上については疑惑の解明を待って判断するとしている。",
-   "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17147649"
   },
   {
    "cat": "politics",
