@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-24T20:48:00+09:00",
+ "updated": "2026-12-24T23:45:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -173,7 +173,8 @@ window.NEWS = {
    "title": "総務省、NTTドコモを厳重注意　11月に全国規模の通信障害が3件",
    "summary": "総務省は、11月に全国規模の通信障害が3回相次いだとしてNTTドコモを厳重注意し、再発防止を求めた。3件とも法律上の「重大な事故」に当たり、緊急通報をめぐる誤った案内も問題視した。",
    "source": "CNET Japan（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/91ec68b2e2f02ceb7c8f797de5c7178dc7ac7e32"
+   "url": "https://news.yahoo.co.jp/articles/91ec68b2e2f02ceb7c8f797de5c7178dc7ac7e32",
+   "top": true
   },
   {
    "cat": "politics",
