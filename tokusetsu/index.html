@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2245">
+<title>災害特設ページ｜DWA防災情報センター</title>
+<meta name="description" content="大きな災害が起きたときに、いま取ってほしい行動・避難所・ライフライン・支援の情報をまとめるDWA防災情報センターの災害特設ページです。">
+<link rel="canonical" href="https://bousai0111.info/tokusetsu/">
+<meta property="og:title" content="災害特設ページ｜DWA防災情報センター">
+<meta property="og:description" content="いま取ってほしい行動・避難所・ライフライン・支援の情報をまとめています。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="tokusetsu.css">
+<script src="tokusetsu.js"></script>
+</head>
+<body>
+<header class="bar"><div class="w">
+  <a class="home" id="home" href="../">← トップへ戻る</a>
+  <div class="tools">
+    <button type="button" data-fs aria-label="文字の大きさを変える">文字サイズ</button>
+    <button type="button" data-reload>最新に更新</button>
+  </div>
+</div></header>
+<div id="notice" role="status" aria-live="polite"></div>
+<main class="w" id="page">
+  <p class="load">特設ページの情報を読み込んでいます…</p>
+  <noscript><p>このページの表示にはJavaScriptが必要です。最新の情報は<a href="https://www.jma.go.jp/">気象庁</a>とお住まいの市町村の発表をご確認ください。</p></noscript>
+</main>
+<footer><div class="w">
+  <p>このページはDWA防災情報センター（長岡京市認定 市民活動団体）が、公的機関の発表や報道をもとにまとめたもので、公的機関の発表ではありません。避難の判断は、お住まいの市町村の避難情報と気象庁の発表を優先してください。</p>
+  <p class="sites" id="sites"></p>
+</div></footer>
+<script>DWATokusetsu.page();</script>
+</body>
+</html>

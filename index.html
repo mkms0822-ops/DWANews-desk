@@ -566,6 +566,9 @@ footer p{margin:0 0 6px;max-width:70em}
   <button type="button" class="wxbtn" id="wxbtn" aria-pressed="false" title="各地の天気予報を見る">☀ 天気予報</button>
   <form class="search" role="search" id="sf"><label for="q" class="sr" style="position:absolute;left:-9999px">記事を検索</label><input id="q" type="search" placeholder="キーワードで検索" autocomplete="off"></form>
 </div></nav>
+<!-- 災害特設ページの帯：開設中だけ自動で出る（tokusetsu/data.json） -->
+<div id="dwa-tokusetsu"></div>
+<script src="tokusetsu/tokusetsu.js" defer></script>
 <div id="adv-banner" hidden></div>
 <div id="quake-banner" hidden></div>
 <div id="tsunami-banner" hidden></div>
@@ -3355,6 +3358,7 @@ function renderArchive(main){
 const A="https://claude.ai/artifact/";
 const TOOLS=[
  {g:"参加する・お知らせ",c:"crime",items:[
+  ["📢 災害特設ページ","tokusetsu/","大きな災害のときに、行動・避難所・支援の情報をまとめて掲載"],
   ["DWA 犯罪抑止プロジェクト（特設ページ）","project.html","闇バイト・詐欺・住まい・ネットの防犯と相談先"],
   ["記事を投稿する","post.html","Googleアカウントでログインして、地域の取り組みや情報を投稿"],
   ["読者投稿を読む","#posts","編集部が確認して掲載した読者の記事"],
