@@ -1,6 +1,15 @@
 (window.ARCHIVE_MONTHS=window.ARCHIVE_MONTHS||{})["2026-12"] = [
  {
   "cat": "disaster",
+  "date": "2026-12-25T12:39",
+  "title": "近畿は26〜27日に北部で警報級の大雪　平地も積雪のおそれ、大阪市で初雪か",
+  "summary": "近畿では26日から27日午前にかけて広く雪となり、27日正午までの24時間に北部と中部の山地で70センチの降雪が予想されています。兵庫県では警報級の大雪の可能性が高く、大阪市でも初雪となる見込みです。",
+  "source": "日本気象協会 tenki.jp",
+  "url": "https://tenki.jp/lite/forecaster/m_shimofuku/2026/12/25/41768.html",
+  "archived": "2026-12-26"
+ },
+ {
+  "cat": "disaster",
   "title": "25日は九州から北海道の広い範囲で雨や雪、東京や仙台は気温が急降下　北日本は荒れた天気に",
   "summary": "日本気象協会によると、25日は九州から北海道にかけて広く雨や雪となり、北日本では風も強まる見込み。最高気温は前日より大幅に下がる所が多く、東京や仙台も寒いクリスマスになりそうだ。",
   "source": "日本気象協会tenki.jp（Yahoo!ニュース）",
@@ -25,6 +34,15 @@
   "source": "MBC南日本放送（Yahoo!ニュース）",
   "url": "https://news.yahoo.co.jp/articles/de7dcf7087d625b073969c8a85fbd39db2c2ae7d",
   "archived": "2026-12-25"
+ },
+ {
+  "cat": "disaster",
+  "date": "2026-12-25",
+  "title": "山陰で26〜27日に平地でも大雪のおそれ　初雪がいきなりドカ雪になる可能性も",
+  "summary": "日本海で発生するJPCZの影響で、山陰地方では26日から27日にかけて平地でも大雪となるおそれがあります。初雪がまとまった積雪になる可能性もあり、車の立ち往生や路面の凍結に注意が必要です。冬用タイヤの装着や外出の見直しなど早めの準備を。",
+  "source": "TSKさんいん中央テレビ（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/342b576e6c0b2c21ee60b4a4ce09eed9efda1ba0",
+  "archived": "2026-12-26"
  },
  {
   "cat": "disaster",
@@ -288,6 +306,15 @@
   "url": "https://news.ksb.co.jp/ann/article/17159313",
   "date": "2026-12-24T09:50",
   "archived": "2026-12-25"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-24T06:14",
+  "title": "ロシアとウクライナ、48時間のクリスマス一時停戦が始まる　直前まで大規模攻撃の応酬",
+  "summary": "米国の仲介で合意したクリスマスに合わせた一時停戦が、日本時間24日午前6時すぎに始まった。期間は26日朝までの48時間で、開始直前まで双方が大規模な攻撃を続けていたため、合意が守られるかが焦点となる。",
+  "source": "TBS NEWS DIG（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/80c0aa6f8cd285a22e31edade429850b5a5a2bed",
+  "archived": "2026-12-26"
  },
  {
   "cat": "economy",
