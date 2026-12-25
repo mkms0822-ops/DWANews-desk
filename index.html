@@ -456,6 +456,12 @@ footer p{margin:0 0 6px;max-width:70em}
 .adv-links a.sub{background:#fff;color:#7c2d12;border:1px solid #d97706}
 .adv-links a:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
 @media (prefers-color-scheme:dark){#adv-banner{background:#3a2a06;color:#fde68a;border-bottom-color:#78510f}.adv-links a.sub{background:transparent;color:#fde68a;border-color:#d97706}}
+/* 終了した注意情報のリマインド帯（advisories の kind:"reminder"）。黄色で表示 */
+#adv-banner.rem{background:#fff59d;color:#332b00;border-top-color:#fbc02d;border-bottom-color:#f2d64b}
+#adv-banner.rem .adv-tag{background:#f9a825;color:#1a1a1a}
+#adv-banner.rem .adv-links a{background:#8a6d00;color:#fff}
+#adv-banner.rem .adv-links a.sub{background:#fff;color:#5c4700;border-color:#c9a400}
+@media (prefers-color-scheme:dark){#adv-banner.rem{background:#3d3500;color:#fff59d;border-bottom-color:#7a6a00}#adv-banner.rem .adv-links a.sub{background:transparent;color:#fff59d}}
 @media (max-width:600px){.adv-title{font-size:16px}.adv-body{font-size:14px}.adv-trig{display:none}}
 /* 気象警報の有無を表示するタブ（バナー下。タップすると警報・注意報タブへ移行） */
 .wx-warn-status{display:flex;align-items:center;gap:8px;box-sizing:border-box;width:calc(100% - 32px);margin:10px 16px;padding:12px 16px;border:2px solid;border-radius:12px;background:#f3f4f6;color:#374151;font:inherit;font-weight:700;font-size:16px;line-height:1.5;text-align:left;cursor:pointer}
@@ -3257,8 +3263,8 @@ document.getElementById("mkt").innerHTML=(D.markets||[]).map(m=>`<li><span>${esc
 function renderAdv(){const b=document.getElementById("adv-banner");if(!b)return;const now=Date.now();
  const L=(D.advisories||[]).filter(a=>a&&!a.ended&&(!a.until||now<new Date(a.until+"+09:00").getTime()));
  if(!L.length){b.hidden=true;b.innerHTML="";return}
- b.innerHTML=L.map(a=>`<div class="wrap" role="region" aria-label="${esc(a.type)}"><span class="adv-tag">発表中</span><p class="adv-title">${esc(a.type)}</p>${a.text?`<p class="adv-body">${esc(a.text)}</p>`:""}<p class="adv-meta">${a.issued?`<span><b>発表</b> ${esc(fmt(a.issued))}</span>`:""}${a.period?`<span><b>期間</b> ${esc(a.period)}</span>`:""}${a.area?`<span><b>対象</b> ${esc(a.area)}</span>`:""}${a.trigger?`<span class="adv-trig"><b>きっかけ</b> ${esc(a.trigger)}</span>`:""}</p><div class="adv-links">${a.url?`<a href="${esc(a.url)}">取るべき行動・詳しい解説</a>`:""}${a.src?`<a class="sub" href="${esc(a.src)}" target="_blank" rel="noopener noreferrer">気象庁の発表 ↗</a>`:""}</div></div>`).join("");
- b.hidden=false}
+ b.innerHTML=L.map(a=>`<div class="wrap" role="region" aria-label="${esc(a.type)}"><span class="adv-tag">${a.kind==="reminder"?"リマインド":"発表中"}</span><p class="adv-title">${esc(a.type)}</p>${a.text?`<p class="adv-body">${esc(a.text)}</p>`:""}<p class="adv-meta">${a.issued?`<span><b>発表</b> ${esc(fmt(a.issued))}</span>`:""}${a.period?`<span><b>期間</b> ${esc(a.period)}</span>`:""}${a.area?`<span><b>対象</b> ${esc(a.area)}</span>`:""}${a.trigger?`<span class="adv-trig"><b>きっかけ</b> ${esc(a.trigger)}</span>`:""}</p><div class="adv-links">${a.url?`<a href="${esc(a.url)}">取るべき行動・詳しい解説</a>`:""}${a.src?`<a class="sub" href="${esc(a.src)}" target="_blank" rel="noopener noreferrer">気象庁の発表 ↗</a>`:""}</div></div>`).join("");
+ b.classList.toggle("rem",L.every(a=>a.kind==="reminder"));b.hidden=false}
 showHead();setInterval(renderAdv,60*1000);
 
 const tabs=document.getElementById("tabs");
