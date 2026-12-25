@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-25T08:47:00+09:00",
+ "updated": "2026-12-25T11:50:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,16 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-25T09:26",
+   "text": "来年度予算案を閣議決定　151.6兆円で3年連続過去最大、新規国債39.5兆円",
+   "url": "https://news.yahoo.co.jp/articles/b5075e6728271df75679f8cc1cbef0c591f2dc60"
+  },
+  {
+   "date": "2026-12-25T08:30",
+   "text": "12月の東京23区物価3.1%上昇　1年6か月ぶり3%台、エネルギー押し上げ",
+   "url": "https://news.ksb.co.jp/ann/article/17163298"
+  },
   {
    "date": "2026-12-25T08:30",
    "text": "11月の有効求人倍率1.20倍、わずかに上昇　半導体関連で人員確保",
@@ -88,16 +98,6 @@ window.NEWS = {
    "url": "https://news.ksb.co.jp/ann/article/17162205"
   },
   {
-   "date": "2026-12-24T21:22",
-   "text": "簗前農相の陣営関係者を捜査　衆院選で公選法違反の疑い",
-   "url": "https://news.yahoo.co.jp/articles/72d17dd15d99f1dcf8b32bc0500bac60b8e32abf"
-  },
-  {
-   "date": "2026-12-24T21:22",
-   "text": "京成押上線の脱線事故、25日か26日中の運転再開めざす　押上〜青砥間は見合わせ",
-   "url": "https://news.ksb.co.jp/ann/article/17162186"
-  },
-  {
    "date": "2026-12-19T00:15",
    "text": "気象庁が「北海道・三陸沖後発地震注意情報」を発表　備えの再確認と避難の準備を",
    "url": "https://news.bousai0111.online/kohatsu-20261219.html",
@@ -118,6 +118,23 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "economy",
+   "top": true,
+   "date": "2026-12-25T09:26",
+   "title": "来年度予算案を閣議決定、一般会計151.6兆円で3年連続の過去最大　新規国債は39.5兆円",
+   "summary": "政府は25日、来年度の予算案を閣議決定した。一般会計の総額は151兆6000億円台と3年連続で過去最大となり、新たな国債の発行額は39兆5000億円とした。予算案は年明けの通常国会に提出される。",
+   "source": "テレビ朝日系（ANN）（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/b5075e6728271df75679f8cc1cbef0c591f2dc60"
+  },
+  {
+   "cat": "ai",
+   "date": "2026-12-25T09:07",
+   "title": "アンソロピック、社内で稼働するAIのチームが数十万規模に　人間による監視の難しさが課題に",
+   "summary": "米AI企業アンソロピックで、社内業務を担うAIエージェントのチームが数十万規模で稼働していることが伝えられた。人間がその動きを監視し続けることが難しくなっている点が課題として挙げられている。",
+   "source": "NHK",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284"
+  },
   {
    "cat": "economy",
    "title": "11月の有効求人倍率は1.20倍、前月からわずかに上昇　半導体関連で人員確保の動き",
@@ -216,6 +233,14 @@ window.NEWS = {
    "source": "日テレNEWS NNN（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/b50b535f9621279c32a4a2e415f3e2e63be6c987",
    "date": "2026-12-25T00:46"
+  },
+  {
+   "cat": "economy",
+   "date": "2026-12-25",
+   "title": "12月の東京23区の消費者物価指数は3.1%上昇、1年6か月ぶりに3%台",
+   "summary": "総務省が発表した12月の東京23区の消費者物価指数（生鮮食品を除く）は前年同月比3.1%上昇し、伸び率は11月から拡大した。電気・ガス代などエネルギー価格の上昇が押し上げた。",
+   "source": "テレビ朝日系（ANN）（KSB瀬戸内海放送）",
+   "url": "https://news.ksb.co.jp/ann/article/17163298"
   },
   {
    "cat": "disaster",
@@ -715,15 +740,6 @@ window.NEWS = {
    "top": true
   },
   {
-   "cat": "economy",
-   "top": true,
-   "date": "2026-12-23T13:29",
-   "title": "来年度予算案は過去最大の151.7兆円程度に　高市首相が表明、税収は100兆円に迫る見通し",
-   "summary": "高市首相は2027年度予算案の一般会計総額が151兆7000億円程度になると明らかにした。今年度当初から30兆円近く増え、過去最大となる。企業業績の好調で税収は100兆円に迫る見込みで、国債発行額は39兆5000億円に抑えるとしている。",
-   "source": "TBS NEWS DIG（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/e37215f961ee3cc5ffddaef8010e179d489361b9"
-  },
-  {
    "cat": "local",
    "top": true,
    "date": "2026-12-23T12:47",
@@ -740,14 +756,6 @@ window.NEWS = {
    "source": "ロイター（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/2d2c9cafdb50bad48995a22c8c68bae77a1a1c1e",
    "top": true
-  },
-  {
-   "cat": "economy",
-   "date": "2026-12-23T11:15",
-   "title": "浜岡原発のデータ改ざん問題、規制委が中部電力に最も重い「重大な事態」と正式決定　再稼働審査は当面行わず",
-   "summary": "中部電力浜岡原発のデータ改ざん問題で、原子力規制委員会は不正の深刻度を最も重い「重大な事態」と位置づける処分を正式に決めた。約2000時間の追加検査を行い、再稼働に向けた審査は当面実施しない。",
-   "source": "テレ朝NEWS（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17156041"
   },
   {
    "cat": "sports",
@@ -773,14 +781,6 @@ window.NEWS = {
    "summary": "大みそかの「第77回NHK紅白歌合戦」のオープニング企画が発表された。時代や国境を越える歌をつなぐスペシャルメドレーで、2011年に史上最年少で出場した芦田愛菜が「マル・マル・モリ・モリ！」を披露するほか、二宮和也らも歌唱に加わる。",
    "source": "ORICON NEWS（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/7bac0991ce78bc076b34da16b3f422e17fd8bb8e"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-23T08:00",
-   "title": "大和総研、課長も課員もAIエージェントの「Quality-AI課」を新設　初回報告を9営業日短縮",
-   "summary": "大和総研は品質管理部門に、複数のAIエージェントが課長役・課員役などを担う組織「Quality-AI課」を設けた。月次のプロジェクト評価のうち資料確認から報告書作成までを移し、開発部門への初回報告は12営業日目から3営業日目に早まった。最終判断などは人の課が担う。",
-   "source": "ITmedia エンタープライズ",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html"
   },
   {
    "cat": "conflict",
