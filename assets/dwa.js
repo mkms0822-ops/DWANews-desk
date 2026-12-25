@@ -36,8 +36,26 @@
 <input id="${id}" type="email" name="email" autocomplete="email" inputmode="email" placeholder="例：taro@example.com" required>
 <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
 <button type="submit">登録する</button></form><p class="msg" aria-live="polite"></p>
-<p class="subn">配信の停止は、届くメールの末尾のリンクからいつでもできます。</p>`;
+<p class="subn">配信の停止は、届くメールの末尾のリンクからいつでもできます。</p>
+<details class="unsw"><summary>配信を停止する</summary>
+<p>登録したメールアドレスを入れて「停止の手続き」を押すと、配信停止用のリンクをメールでお送りします。リンクを開き「配信を停止する」を押すと停止します。</p>
+<form novalidate><label for="${id}u" class="hp">登録したメールアドレス</label>
+<input id="${id}u" type="email" name="email" autocomplete="email" inputmode="email" placeholder="登録したメールアドレス" required>
+<input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+<button type="submit">停止の手続き</button></form><p class="msg" aria-live="polite"></p></details>`;
     const f = el.querySelector("form"), m = el.querySelector(".msg"), b = f.querySelector("button");
+    const uf = el.querySelector(".unsw form"), um = el.querySelector(".unsw .msg"), ub = uf.querySelector("button");
+    uf.addEventListener("submit", async e => {
+      e.preventDefault();
+      const email = uf.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { um.className = "msg ng"; um.textContent = "メールアドレスを正しく入力してください。"; uf.email.focus(); return; }
+      ub.disabled = true; um.className = "msg"; um.textContent = "送信中…";
+      try {
+        const j = await post({ action: "unsubscribe", email, website: uf.website.value });
+        um.className = "msg ok"; um.textContent = (j.message || "配信停止の手続きメールを送信しました。") + "（届かない場合は迷惑メールフォルダもご確認ください）"; uf.reset();
+      } catch (err) { um.className = "msg ng"; um.textContent = /不明な操作/.test(err.message) ? "配信停止の受付は準備中です。届いたメールの末尾のリンクから停止してください。" : err.message; }
+      ub.disabled = false;
+    });
     f.addEventListener("submit", async e => {
       e.preventDefault();
       const email = f.email.value.trim();
