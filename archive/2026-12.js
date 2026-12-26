@@ -99,6 +99,15 @@
   "archived": "2026-12-27"
  },
  {
+  "cat": "disaster",
+  "title": "福岡で初雪を観測、平年より10日遅く　26日夜から九州北部で大雪のおそれ",
+  "summary": "福岡管区気象台が福岡で初雪を観測したと発表した。平年より10日、去年より1日遅い観測。強い寒気の影響で、九州北部では26日夜から平地でも大雪となるおそれがあり、路面の凍結や交通への影響に注意が必要。",
+  "source": "FNN（tenki.jp）",
+  "url": "https://tenki.jp/news/fnn/36514a83-22ec-4151-abc4-c982578891fd.html",
+  "date": "2026-12-26",
+  "archived": "2026-12-27"
+ },
+ {
   "cat": "politics",
   "date": "2026-12-25T18:30",
   "title": "高市首相が予算案の閣議決定後に記者団の質問に応じる　質疑は約10分、臨時国会閉幕時の正式会見はなし",
@@ -379,6 +388,15 @@
   "url": "https://news.yahoo.co.jp/articles/a1ac47619a6b4a19420f8367857eac54826909d3",
   "date": "2026-12-24T17:59",
   "archived": "2026-12-25"
+ },
+ {
+  "cat": "crime",
+  "date": "2026-12-24T16:36",
+  "title": "国勢調査で富山市の人口を水増しか　市企画調整課の職員ら21人を統計法違反容疑で書類送検",
+  "summary": "2025年の国勢調査をめぐり、富山県警は富山市の人口を水増ししたとして、当時の企画調整課長ら21人を統計法違反の疑いで書類送検した。",
+  "source": "朝日新聞（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/209736015020b41674764b365364b8cff7414549",
+  "archived": "2026-12-27"
  },
  {
   "cat": "tech",
@@ -779,6 +797,15 @@
   "url": "https://news.yahoo.co.jp/articles/b3697078835e06ff42c00268b4afc99fbdd463f6",
   "date": "2026-12-24",
   "archived": "2026-12-25"
+ },
+ {
+  "cat": "conflict",
+  "date": "2026-12-24",
+  "title": "フィンランドが飛行物体を撃墜、領空侵犯の疑いで調査　ロシアとの国境地域",
+  "summary": "フィンランドは自国の領空で飛行物体を撃墜し、領空侵犯の疑いがあるとして調査を始めました。同国の大統領は、ロシアの巡航ミサイルだった可能性に言及しています。NATO加盟国の領空での出来事として、周辺国も警戒を強めています。",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+  "archived": "2026-12-27"
  },
  {
   "cat": "crime",
