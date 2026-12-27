@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-27T23:46:00+09:00",
+ "updated": "2026-12-28T02:46:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -78,11 +78,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/2c0ddd0a9d42e93b9f7cdf1e94ba97c70434cd24"
   },
   {
-   "date": "2026-12-27T06:43",
-   "text": "東海北陸の日本海側で27日夜遅くにかけ大雪　岐阜県の一部に大雪警報",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98380"
-  },
-  {
    "date": "2026-12-27",
    "text": "27日も北陸〜九州北部で積雪増加　大雪による車の立ち往生に警戒",
    "url": "https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88"
@@ -99,8 +94,13 @@ window.NEWS = {
   },
   {
    "date": "2026-12-27",
-   "text": "全日本フィギュア女子、中井亜美が初優勝　島田麻央は3位で連勝止まる",
-   "url": "https://www.tv-tokyo.co.jp/sports/articles/2026/12/044700.html"
+   "text": "イスラエルでネタニヤフ前首相支持派デモが暴徒化　約100人逮捕、警察官31人けが",
+   "url": "https://news.yahoo.co.jp/articles/5abda0b71f94fc2b00c63e7957ec4a53a927065e"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "北陸は28日にかけ大雪続く　福井の山地30センチ予想、朝の交通障害に注意",
+   "url": "https://news.yahoo.co.jp/articles/a23fedb305512d85cb36c05e9ab23924d78c5cea"
   }
  ],
  "advisories": [
@@ -194,14 +194,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/2c0ddd0a9d42e93b9f7cdf1e94ba97c70434cd24"
   },
   {
-   "cat": "disaster",
-   "date": "2026-12-27T06:43",
-   "title": "東海北陸の日本海側で27日夜遅くにかけ大雪、岐阜県の一部に大雪警報",
-   "summary": "強い寒気の影響で、東海北陸では日本海側を中心に大雪となっている。岐阜県には大雪警報が出ている地域があり、気象台は27日夜遅くまで車の立ち往生など交通への影響に警戒するよう呼びかけている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98380"
-  },
-  {
    "cat": "medical",
    "title": "27日夜は月が木星に、28日は火星に接近　2夜連続の天体ショー",
    "summary": "日本気象協会によると、27日夜は月と木星が、28日夜は月と火星が並んで見えます。寒波の影響で日本海側は雲が多いものの、太平洋側を中心に観察できる所がありそうです。",
@@ -267,6 +259,22 @@ window.NEWS = {
    "summary": "大阪で行われた全日本選手権の男子フリーで、ショートプログラム首位の三浦佳生が逃げ切り、初の日本一に輝いた。2位は中田璃士、3位は佐藤駿で、大会は世界選手権代表の最終選考を兼ねている。",
    "source": "毎日新聞（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/815c964613ae304237b6de4cc9939713edd2f907"
+  },
+  {
+   "cat": "politics",
+   "date": "2026-12-27",
+   "title": "イスラエルでネタニヤフ前首相の支持者によるデモが暴徒化、約100人を逮捕　警察官31人以上けが",
+   "summary": "イスラエルでネタニヤフ前首相を支持する人たちのデモが暴徒化し、警察が約100人を逮捕しました。警察官少なくとも31人がけがをしたと伝えられています。",
+   "source": "ロイター（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/5abda0b71f94fc2b00c63e7957ec4a53a927065e"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-27",
+   "title": "北陸地方は28日にかけて大雪続く　富山の山間部25センチ、福井の山地30センチの予想",
+   "summary": "北陸地方では28日にかけて雪が続き、24時間降雪量は富山の平地で15センチ、山間部で25センチ、福井の山地で30センチと予想されています。朝の交通障害や路面の凍結、なだれに注意が必要です。",
+   "source": "チューリップテレビ（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/a23fedb305512d85cb36c05e9ab23924d78c5cea"
   },
   {
    "cat": "conflict",
