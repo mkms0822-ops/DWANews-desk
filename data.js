@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-28T02:46:00+09:00",
+ "updated": "2026-12-28T05:47:00+09:00",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,16 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-28",
+   "text": "ロシア領にウクライナ製弾道ミサイル　停戦明けで長距離攻撃の応酬再開",
+   "url": "https://373news.com/news/national/detail/2026122801000068"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "28日は年末寒波のピーク　東・西日本でも警報級の大雪おそれ、帰省直撃",
+   "url": "https://topics.smt.docomo.ne.jp/article/tenkijp/nation/tenkijp-31925"
+  },
+  {
    "date": "2026-12-27T21:54",
    "text": "北海道岩内町の新聞販売店火災、死者4人に　なお1人と連絡取れず",
    "url": "https://news.ksb.co.jp/ann/article/17168419"
@@ -63,11 +73,6 @@ window.NEWS = {
    "url": "https://www.afpbb.com/articles/-/3669294"
   },
   {
-   "date": "2026-12-27T11:00",
-   "text": "北陸道が事故で金津IC－加賀IC通行止め　JR小浜線は全線運休",
-   "url": "https://news.yahoo.co.jp/articles/77e55021ab2b9b5182da89b725236ff2cf968b83"
-  },
-  {
    "date": "2026-12-27T10:33",
    "text": "寒波が帰省ラッシュ直撃　新千歳空港で足止め、札幌の積雪65センチ",
    "url": "https://news.ksb.co.jp/ann/article/17167858"
@@ -76,11 +81,6 @@ window.NEWS = {
    "date": "2026-12-27T07:00",
    "text": "北陸・北日本で大雪警戒続く　東京都心はけさ今季初の冬日、路面凍結に注意",
    "url": "https://news.yahoo.co.jp/articles/2c0ddd0a9d42e93b9f7cdf1e94ba97c70434cd24"
-  },
-  {
-   "date": "2026-12-27",
-   "text": "27日も北陸〜九州北部で積雪増加　大雪による車の立ち往生に警戒",
-   "url": "https://news.yahoo.co.jp/articles/8f754128f215f5f32fe5bf27faf84e6c1f545f88"
   },
   {
    "date": "2026-12-27",
@@ -118,6 +118,14 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "conflict",
+   "title": "ロシア領にウクライナ製の弾道ミサイル　停戦明けで双方の長距離攻撃の応酬が再開",
+   "summary": "ウクライナが自国製の弾道ミサイルでロシア領内を攻撃したと伝えられた。クリスマス停戦の終了後、ロシアによるキーウなどへの攻撃に続き、双方の長距離攻撃の応酬が再び始まった形だ。",
+   "source": "共同通信（南日本新聞）",
+   "url": "https://373news.com/news/national/detail/2026122801000068",
+   "date": "2026-12-28"
+  },
   {
    "cat": "crime",
    "top": true,
@@ -277,20 +285,45 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/a23fedb305512d85cb36c05e9ab23924d78c5cea"
   },
   {
+   "cat": "disaster",
+   "title": "28日は年末寒波のピーク　東・西日本でも警報級の大雪のおそれ、帰省ラッシュを直撃",
+   "summary": "強い冬型の気圧配置で、28日は年末寒波のピークとなる見込み。日本海側に加えて東日本や西日本でも警報級の大雪となるおそれがあり、帰省の移動では交通障害や路面凍結に警戒が必要だ。",
+   "source": "tenki.jp（dメニューニュース）",
+   "url": "https://topics.smt.docomo.ne.jp/article/tenkijp/nation/tenkijp-31925",
+   "date": "2026-12-27"
+  },
+  {
+   "cat": "politics",
+   "title": "皇室典範改正、参院の正副議長らによる事前協議の議事録作らず",
+   "summary": "皇室典範の改正をめぐり、参議院の正副議長ら4者が行った事前の協議について、議事録が作成されていなかったことが分かった。共同通信が報じた。",
+   "source": "共同通信（南日本新聞）",
+   "url": "https://373news.com/news/national/detail/2026122701000672",
+   "date": "2026-12-27"
+  },
+  {
+   "cat": "sports",
+   "title": "天皇杯サッカー、元日の決勝は鹿島対G大阪　ともに6度目の優勝めざす",
+   "summary": "サッカーの天皇杯全日本選手権は準決勝が行われ、鹿島アントラーズとガンバ大阪が決勝に進んだ。元日の決勝では、どちらが勝っても6度目の優勝となる。",
+   "source": "共同通信（南日本新聞）",
+   "url": "https://373news.com/news/national/detail/2026122701000345",
+   "date": "2026-12-27"
+  },
+  {
+   "cat": "ent",
+   "sub": "gossip",
+   "title": "峯岸みなみ、第2子の妊娠を報告　「家族が増える日を心待ちに」",
+   "summary": "元AKB48の峯岸みなみが第2子を妊娠していることを公表した。家族が増える日を楽しみにしているとコメントしている。",
+   "source": "ORICON NEWS（Infoseekニュース）",
+   "url": "https://news.infoseek.co.jp/article/oricon_2502846/",
+   "date": "2026-12-27"
+  },
+  {
    "cat": "conflict",
    "date": "2026-12-26T16:56",
    "title": "クリスマス停戦明けにロシアが攻撃再開、キーウで11人以上負傷　ザポリージャでは1人死亡",
    "summary": "ロシアとウクライナのクリスマス停戦が終わった直後、ロシアがキーウを弾道ミサイルで攻撃し、市当局によると少なくとも11人がけがをした。南部ザポリージャでは高齢の女性1人が死亡したとされ、停戦期間中の違反をめぐっても双方が非難し合っている。",
    "source": "AFPBB News",
    "url": "https://www.afpbb.com/articles/-/3669261"
-  },
-  {
-   "cat": "disaster",
-   "date": "2026-12-26T16:00",
-   "title": "北海道は今夜にかけて強い冬型続く　ピーク過ぎも猛ふぶきや高波に警戒",
-   "summary": "札幌管区気象台は26日午後4時の更新で、今夜にかけて強い冬型の気圧配置が続くと発表しました。荒天のピークは過ぎたものの、猛ふぶきによる交通障害や高波への警戒を呼びかけています。",
-   "source": "STVニュース北海道（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/46ef30bcb5f38462e631c562152831a550e2a0d1"
   },
   {
    "cat": "disaster",
@@ -358,12 +391,21 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/2c8cb7743c7673ba910f6fccf5dc060563784cef"
   },
   {
-   "cat": "politics",
-   "date": "2026-12-26",
-   "title": "福岡県議会、自民会派を離脱した原口・松本両県議への辞職勧告決議案を提出へ",
-   "summary": "福岡県議会で、自民党県議団の「5人衆」と呼ばれた幹部のうち原口剣生、松本国寛の両県議に対する辞職勧告決議案が提出される見通しとなった。両県議はすでに会派を離脱しているが、金銭授受の疑惑については否定している。",
-   "source": "TNCテレビ西日本（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/ac069e48ac527d98d188c70f677a409fe038bb43"
+   "cat": "economy",
+   "title": "再開発の補助金、当初計画より3千億円増　資材高騰で6割の事業が計画延長",
+   "summary": "全国の市街地再開発事業への補助金が、資材価格の高騰などで当初の見込みより約3千億円増えていることが分かった。約6割の事業で計画期間が延長されている。共同通信の集計による。",
+   "source": "共同通信（南日本新聞）",
+   "url": "https://373news.com/news/national/detail/2026122601000501",
+   "date": "2026-12-26"
+  },
+  {
+   "cat": "ent",
+   "sub": "sns",
+   "title": "NEWS加藤シゲアキが活動再開を発表　27日から復帰、ファンと関係者に感謝",
+   "summary": "NEWSの加藤シゲアキが、12月27日から活動を再開すると発表した。休養中に支えてくれたファンや関係者への感謝をつづっている。",
+   "source": "モデルプレス（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/1871cc7bb32c20df0eb75dd4740d177f99ded231",
+   "date": "2026-12-26"
   },
   {
    "cat": "economy",
@@ -414,14 +456,6 @@ window.NEWS = {
    "summary": "米AI企業アンソロピックで、社内業務を担うAIエージェントのチームが数十万規模で稼働していることが伝えられた。人間がその動きを監視し続けることが難しくなっている点が課題として挙げられている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97284"
-  },
-  {
-   "cat": "economy",
-   "title": "11月の有効求人倍率は1.20倍、前月からわずかに上昇　半導体関連で人員確保の動き",
-   "summary": "厚生労働省は、11月の有効求人倍率が前の月からわずかに上がり1.20倍だったと発表した。半導体関連の企業などで人手を確保する動きが続いている。",
-   "source": "テレ朝NEWS（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17162892",
-   "date": "2026-12-25T08:30"
   },
   {
    "cat": "edu",
@@ -482,15 +516,6 @@ window.NEWS = {
    "date": "2026-12-25T00:46"
   },
   {
-   "cat": "ent",
-   "sub": "tv",
-   "date": "2026-12-25",
-   "title": "嵐、クリスマスに一夜限りの特別CMを放映　ツアーファイナルの5人の姿を「Happiness」に乗せて",
-   "summary": "嵐がクリスマスの夜に一夜限りの特別CMを放映した。ツアーファイナルでの5人の姿を代表曲「Happiness」に乗せた映像で、ファンの間で話題になっている。",
-   "source": "オリコン（Infoseekニュース）",
-   "url": "https://news.infoseek.co.jp/article/oricon_2502669/"
-  },
-  {
    "cat": "tech",
    "date": "2026-12-25",
    "title": "マイナポータル関連システムに不正アクセス、約30万人分の情報漏えいの可能性",
@@ -513,14 +538,6 @@ window.NEWS = {
    "summary": "関西2府4県のインフルエンザの患者数は減少したものの、人の移動や集まりが増える年末年始に向けて注意が必要だとして、手洗いや換気などの対策が呼びかけられている。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97454"
-  },
-  {
-   "cat": "sports",
-   "date": "2026-12-25",
-   "title": "阪神、村上・才木・森下の3選手の契約更改交渉が越年へ　球団「2月1日までに」",
-   "summary": "阪神は村上頌樹投手、才木浩人投手、森下翔太外野手の3選手について、契約更改の交渉が年をまたぐことになりました。球団はキャンプが始まる2月1日までにまとまればよいとの考えを示しています。",
-   "source": "デイリースポーツ",
-   "url": "https://daily.co.jp/tigers/2026/12/25/0021170504.shtml"
   },
   {
    "cat": "security",
@@ -596,14 +613,6 @@ window.NEWS = {
    "source": "オリコン（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/5a9004acf080f53bae46332d1a82bdba250971a6",
    "date": "2026-12-24T22:00"
-  },
-  {
-   "cat": "sports",
-   "title": "オリックス・中嶋聡SDが来季からCBOに就任　監督としてパ・リーグ3連覇",
-   "summary": "オリックスの前監督で、シニアディレクターを務める中嶋聡氏が来季からチーフベースボールオフィサー（CBO）に就くことが分かった。2021年から監督としてリーグ3連覇に導いた。",
-   "source": "日刊スポーツ（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/7b3062f3f5150caa384fe7f004c0c75d90960799",
-   "date": "2026-12-24T21:45"
   },
   {
    "cat": "economy",
@@ -696,14 +705,6 @@ window.NEWS = {
   },
   {
    "cat": "sports",
-   "title": "巨人、阿部慎之助前監督の球団復帰を発表　編成部門の「エグゼクティブディレクター」に",
-   "summary": "巨人は24日、前監督の阿部慎之助氏が2027年1月1日付で編成部門のエグゼクティブディレクターとして球団に復帰すると発表した。",
-   "source": "スポーツ報知（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/33cb506c59504bd1be639e36e19bf412e9d7d4b5",
-   "date": "2026-12-24T12:51"
-  },
-  {
-   "cat": "sports",
    "title": "阪神・中野拓夢が5年総額20億円の大型契約　「タイガース一筋で」",
    "summary": "来季中に国内FA権を取得する見込みの阪神・中野拓夢内野手が、5年総額20億円（推定）で契約した。今季は143試合に出場し打率2割8分7厘で、リーグ連覇に貢献した。会見では生涯阪神でプレーする考えを示した。",
    "source": "日刊スポーツ（Yahoo!ニュース）",
@@ -717,15 +718,6 @@ window.NEWS = {
    "source": "埼玉新聞（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/cf402c9dc2c0c7cd8158a23aa4bbd152d3d92428",
    "date": "2026-12-24T10:02"
-  },
-  {
-   "cat": "ent",
-   "sub": "sns",
-   "date": "2026-12-24T10:01",
-   "title": "原沙知絵、30年所属の事務所を退所し独立　インスタグラムで報告",
-   "summary": "俳優の原沙知絵さんが自身のインスタグラムで、約30年所属した事務所を離れて独立すると報告した。今後は国内外を問わず作品に携わりたいとしている。",
-   "source": "オリコン（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/22e51db11c7fbcbe0032d8ff40048df699db64f7"
   },
   {
    "cat": "sports",
@@ -1264,37 +1256,37 @@ window.NEWS = {
    },
    {
     "title": "全米映画 週末興収ランキング",
-    "period": "2026年12月18日〜20日（推計）",
-    "source": "ScreenRant（Deadline調べ）",
-    "url": "https://screenrant.com/domestic-box-office-chart-report-dune-part-three-avengers-doomsday/",
+    "period": "2026年12月25日〜27日（推計）",
+    "source": "TheWrap",
+    "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/",
     "items": [
      [
       1,
       "アベンジャーズ／ドゥームズデイ",
-      "3億6500万ドル（初登場）"
+      "1億2200万ドル"
      ],
      [
       2,
-      "デューン 砂の惑星PART3",
-      "7800万ドル（初登場）"
+      "ジュマンジ：オープン・ワールド（原題）",
+      "5600万ドル（初登場）"
      ],
      [
       3,
-      "ハンガー・ゲーム サンライズ・オン・ザ・リーピング（原題）",
-      "600万ドル"
+      "デューン 砂の惑星PART3",
+      "3660万ドル"
      ],
      [
       4,
-      "Zero A.D.: Birth of Christ（原題）",
-      "320万ドル"
+      "Werwulf（原題）",
+      "1800万ドル（初登場）"
      ],
      [
       5,
-      "ミート・ザ・ペアレンツ フィアンセの襲来",
-      "270万ドル"
+      "The Angry Birds Movie 3（原題）",
+      "1070万ドル（初登場）"
      ]
     ],
-    "note": "金額は日曜朝時点の推計で、確定値ではありません"
+    "note": "金額は12月26日（土）時点の見込みを含む推計で、確定値ではありません"
    }
   ]
  }
