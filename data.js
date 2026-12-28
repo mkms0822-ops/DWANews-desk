@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-28T20:46",
+ "updated": "2026-12-28T23:45",
  "markets": [
   {
    "name": "日経平均",
@@ -82,16 +82,6 @@ window.NEWS = {
    "date": "2026-12-28",
    "text": "年末の道路影響、30日にかけ広範囲で大きいおそれ　帰省・旅行は最新情報確認を",
    "url": "https://tenki.jp/forecaster/s_ono/2026/12/28/41799.html"
-  },
-  {
-   "date": "2026-12-27T21:54",
-   "text": "北海道岩内町の新聞販売店火災、死者4人に　なお1人と連絡取れず",
-   "url": "https://news.ksb.co.jp/ann/article/17168419"
-  },
-  {
-   "date": "2026-12-27T21:00",
-   "text": "全日本フィギュア男子、三浦佳生が初優勝　2位中田璃士、3位佐藤駿",
-   "url": "https://news.yahoo.co.jp/articles/815c964613ae304237b6de4cc9939713edd2f907"
   }
  ],
  "advisories": [
