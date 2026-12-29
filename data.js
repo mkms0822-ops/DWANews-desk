@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-29T20:46",
+ "updated": "2026-12-29T23:45",
  "markets": [
   {
    "name": "日経平均",
@@ -91,16 +91,6 @@ window.NEWS = {
    "date": "2026-12-29T05:09",
    "text": "キューバが米国との国交断絶を表明　米は攻撃を「直接の脅威」への対処と主張",
    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152"
-  },
-  {
-   "date": "2026-12-28T23:22",
-   "text": "トランプ氏「キューバ指導部は対話の用意」　体制転換への言及は避ける",
-   "url": "https://www.zaikei.co.jp/article/20261228/884756.html"
-  },
-  {
-   "date": "2026-12-28T23:09",
-   "text": "NY円、162円台後半に下落　キューバ攻撃で「有事のドル買い」",
-   "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122801001661/"
   }
  ],
  "advisories": [
