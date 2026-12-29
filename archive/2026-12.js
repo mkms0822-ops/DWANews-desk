@@ -18,6 +18,15 @@
   "archived": "2026-12-29"
  },
  {
+  "cat": "sports",
+  "title": "全日本U-12サッカー、決勝はRB大宮対川崎フロンターレ　29日朝に鹿児島で",
+  "summary": "小学生年代の日本一を決める全日本U-12サッカー選手権は28日に鹿児島市の白波スタジアムで準決勝があり、RB大宮が延長戦の末に甲府を2-0で破って初の決勝進出を決めました。川崎フロンターレは広島とのPK戦を制し、決勝は29日午前9時30分から行われます。",
+  "source": "とれまがニュース",
+  "url": "https://news.toremaga.com/sports/race/4434586.html",
+  "date": "2026-12-29T03:32",
+  "archived": "2026-12-30"
+ },
+ {
   "cat": "economy",
   "title": "米国株、連休明けは反落で始まる　対中半導体規制とキューバ情勢が重荷",
   "summary": "連休明け28日の米国株式市場は主要指数がそろって下落して始まり、ダウ平均は取引開始直後に前営業日比136ドル安の5万0403ドルとなりました。先端半導体の対中輸出規制の強化やキューバ攻撃による地政学的な緊張が、AI関連株などの売りにつながっています。",
@@ -106,6 +115,15 @@
   "url": "https://news.infoseek.co.jp/article/28reutersJAPAN_KBN3XX1RI/",
   "date": "2026-12-28",
   "archived": "2026-12-29"
+ },
+ {
+  "cat": "disaster",
+  "title": "年明け以降、再び大雪のおそれ　Uターンの時期と重なる可能性",
+  "summary": "年末寒波が峠を越えた後も、年明けには再び強い寒気が流れ込み、日本海側を中心に大雪となるおそれがある。Uターンラッシュと重なる可能性があり、移動の予定がある人は最新の気象情報や交通情報の確認が必要だ。",
+  "source": "デイリースポーツ（共同通信）",
+  "url": "https://www.daily.co.jp/society/national/2026/12/28/0021181497.shtml",
+  "date": "2026-12-28",
+  "archived": "2026-12-30"
  },
  {
   "cat": "crime",
@@ -268,6 +286,15 @@
   "source": "テレビ朝日系（ANN）（Yahoo!ニュース）",
   "url": "https://news.yahoo.co.jp/articles/c388c85e54e6a17a2c62ae02f23e02e1d6b2561b",
   "archived": "2026-12-29"
+ },
+ {
+  "cat": "medical",
+  "title": "27日夜は月が木星に、28日は火星に接近　2夜連続の天体ショー",
+  "summary": "日本気象協会によると、27日夜は月と木星が、28日夜は月と火星が並んで見えます。寒波の影響で日本海側は雲が多いものの、太平洋側を中心に観察できる所がありそうです。",
+  "source": "tenki.jp（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/672216d71d77048e0e2c03f244a2946356700463",
+  "date": "2026-12-27",
+  "archived": "2026-12-30"
  },
  {
   "cat": "conflict",
@@ -583,6 +610,16 @@
   "source": "日本気象協会 tenki.jp",
   "url": "https://tenki.jp/lite/forecaster/m_shimofuku/2026/12/25/41768.html",
   "archived": "2026-12-26"
+ },
+ {
+  "cat": "ent",
+  "sub": "tv",
+  "date": "2026-12-25T12:01",
+  "title": "「Mステ SUPER LIVE 2026」きょう放送、60組の出演時間を発表　幕張メッセから6時間40分の生放送",
+  "summary": "テレビ朝日の「Mステ SUPER LIVE 2026」が25日午後4時半から生放送される。幕張メッセに総勢60組が出演し、Snow ManやMrs. GREEN APPLE、SixTONESなどが登場、STARTO所属アーティストのメドレーやこの日限りのコラボもある。",
+  "source": "ORICON NEWS",
+  "url": "https://www.oricon.co.jp/news/2502364/",
+  "archived": "2026-12-30"
  },
  {
   "cat": "conflict",
