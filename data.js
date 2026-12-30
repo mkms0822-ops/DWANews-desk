@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-31T02:46",
+ "updated": "2026-12-31T05:46",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,11 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-31T01:16",
+   "text": "米旅客機、攻撃後初めてキューバ上空を通過　FAAが飛行制限を一部緩和",
+   "url": "https://jp.investing.com/news/economy-news/article-1800902"
+  },
+  {
    "date": "2026-12-30T22:00",
    "text": "ミセスがレコード大賞、「Brand New」で史上初の4連覇",
    "url": "https://news.yahoo.co.jp/articles/80e885af03f13e05f0a11ff278ad891fab0af1e9"
@@ -56,6 +61,11 @@ window.NEWS = {
    "date": "2026-12-30T18:50",
    "text": "日本郵政、楽天G株の下落で718億円の特別損失を計上へ",
    "url": "https://news.yahoo.co.jp/articles/91e2b51575833a37ad2af69c3cc401a095ac53a1"
+  },
+  {
+   "date": "2026-12-30T17:00",
+   "text": "大みそかは全国的に雨や雪　年明けは寒波で日本海側に大雪のおそれ",
+   "url": "https://news.yahoo.co.jp/articles/30a7cf6f0e65fe0777ee520fd745581412e625c9"
   },
   {
    "date": "2026-12-30T16:00",
@@ -83,11 +93,6 @@ window.NEWS = {
    "url": "https://www.zaikei.co.jp/article/20261230/884995.html"
   },
   {
-   "date": "2026-12-30T04:07",
-   "text": "米のキューバ攻撃で安保理緊急会合　国連事務総長「国際法違反」",
-   "url": "https://news.ksb.co.jp/ann/article/17172523"
-  },
-  {
    "date": "2026-12-30",
    "text": "米、キューバに追加攻撃の可能性を警告　ルビオ国務長官が指導部と接触",
    "url": "https://www.tokyo-np.co.jp/article/538286"
@@ -96,11 +101,6 @@ window.NEWS = {
    "date": "2026-12-30",
    "text": "大阪・生野区の住宅密集地で火災、8棟焼け2人死亡",
    "url": "https://news.yahoo.co.jp/articles/8cedd6fb7937d17f30ff7826dfb6ec257984b569"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "JR北海道、31日〜1月3日に札幌圏で間引き運転　特急は計画運休",
-   "url": "https://news.yahoo.co.jp/articles/35b9dda7b1725a59f25d65cc0dd708debb4f7760"
   }
  ],
  "advisories": [
@@ -118,6 +118,14 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "conflict",
+   "date": "2026-12-31T01:16",
+   "title": "米航空会社の旅客機、攻撃後初めてキューバ上空を通過　FAAが飛行制限を一部緩和",
+   "summary": "アメリカン航空グループの旅客機2機がマイアミからジャマイカへ向かう途中、キューバ中部の上空を飛行した。米軍によるハバナ攻撃後、米航空会社がキューバ領空を使うのは初めて。米連邦航空局（FAA）は大半の空域で制限を緩めたが、グアンタナモ基地を含む東部は引き続き避けるよう求めており、欧州航空安全機関は1月4日までキューバ全空域の回避を勧告している。",
+   "source": "Investing.com（ロイター）",
+   "url": "https://jp.investing.com/news/economy-news/article-1800902"
+  },
   {
    "cat": "music",
    "sub": "scene",
@@ -176,6 +184,14 @@ window.NEWS = {
    "summary": "国内大手5銀行が2027年1月に適用する住宅ローン金利を発表し、10年固定型の最優遇金利は三菱UFJ銀行など3行が前月から引き下げました。最近の長期金利の低下を反映したものです。",
    "source": "共同通信（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/8048b8205cc6701a3fb2e945df1a5f675856ac93"
+  },
+  {
+   "cat": "disaster",
+   "date": "2026-12-30T17:00",
+   "title": "大みそかは全国的に雨や雪、太平洋側で強まる所も　年明けは寒波で日本海側に大雪のおそれ",
+   "summary": "31日は低気圧の影響で広い範囲で雨となり、太平洋側では雨脚が強まる所がある見込み。年明けは強い寒気が流れ込み、日本海側を中心に雪の影響が長引くおそれがあるため、帰省やUターンの際は最新の気象情報を確認したい。",
+   "source": "ウェザーマップ（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/30a7cf6f0e65fe0777ee520fd745581412e625c9"
   },
   {
    "cat": "disaster",
@@ -346,6 +362,22 @@ window.NEWS = {
    "source": "HBCニュース北海道（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/35b9dda7b1725a59f25d65cc0dd708debb4f7760",
    "date": "2026-12-30"
+  },
+  {
+   "cat": "conflict",
+   "date": "2026-12-30",
+   "title": "ローマ教皇レオ14世、米国とキューバに対話を呼びかけ　空爆後初めての発言",
+   "summary": "ローマ教皇レオ14世が、米軍によるキューバ攻撃の後で初めてこの問題に触れ、両国に対話による解決を呼びかけた。欧州各地では攻撃に抗議するデモも起きている。",
+   "source": "Infoseekニュース",
+   "url": "https://news.infoseek.co.jp/article/crossdig_3190873/"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-30",
+   "title": "大みそかの関西、鉄道5社が終夜運転を見送り　JR西日本は午前3時ごろまで",
+   "summary": "31日夜から元日にかけて、関西の大手鉄道5社は終夜運転を行わない。JR西日本は午前3時ごろまで臨時列車を走らせ、朝まで運転するのは2社にとどまる。初詣に出かける人は終電時刻の確認が必要だ。",
+   "source": "Lmaga.jp（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/3eb7da335eb67bb8d72e9c6d2e7109b55ddf77a6"
   },
   {
    "cat": "tech",
