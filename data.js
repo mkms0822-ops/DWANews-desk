@@ -1,13 +1,13 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-30T11:45",
+ "updated": "2026-12-30T14:46",
  "markets": [
   {
    "name": "日経平均",
-   "value": "60,755",
-   "change": "+808",
+   "value": "60,985",
+   "change": "+230",
    "up": true,
-   "note": "12/29 終値"
+   "note": "12/30 前引け（大納会）"
   },
   {
    "name": "TOPIX",
@@ -32,6 +32,21 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-30T11:40",
+   "text": "大納会の日経平均、午前終値は230円高の6万0985円　原油安を好感",
+   "url": "https://news.yahoo.co.jp/articles/0cdbb95dde5205cab8a516f9d1ea9b800ab1a7c8"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "大阪・生野区の住宅密集地で火災、8棟焼け2人死亡",
+   "url": "https://news.yahoo.co.jp/articles/8cedd6fb7937d17f30ff7826dfb6ec257984b569"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "北海道・道央道で15台絡む多重事故、3人けが　路面は圧雪",
+   "url": "https://news.yahoo.co.jp/articles/c5c2aa1d1cdf3f19b82fd27b6b4cbcf03a8c8715"
+  },
   {
    "date": "2026-12-30T11:14",
    "text": "青森市と藤崎町で震度4　震源は青森県津軽北部、M4.9　津波の心配なし",
@@ -71,31 +86,6 @@ window.NEWS = {
    "date": "2026-12-29T16:28",
    "text": "日経平均は808円高の6万755円で大幅反発　半導体株けん引、高値引け",
    "url": "https://www.zaikei.co.jp/article/20261229/884927.html"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "ロシアとウクライナ、30〜31日に捕虜約1400人交換へ　米が仲介",
-   "url": "https://news.infoseek.co.jp/article/29reutersJAPAN_KBN3XY19K/"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "年末年始「10年に1度程度」の大雪のおそれ　気象庁が早期天候情報",
-   "url": "https://news.yahoo.co.jp/articles/0ad1ad879a4b171aef2a05a88e8a2e9a6a46fe42"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "堺市夫婦殺害事件の84歳死刑囚が病死　慢性心不全",
-   "url": "https://news.yahoo.co.jp/articles/201845f60df22693f4df955cfc557d1a14e902a9"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "大みそかは低気圧発達で大荒れの年越し　元日は冬型強まる",
-   "url": "https://news.yahoo.co.jp/articles/cbea574864f86ed1fd1983159be092bb21b0e52d"
-  },
-  {
-   "date": "2026-12-29",
-   "text": "キューバ滞在の邦人約40人、全員の安全確認　外務省",
-   "url": "https://www.tokyo-np.co.jp/article/538130"
   }
  ],
  "advisories": [
@@ -113,6 +103,14 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "economy",
+   "title": "大納会の東証、日経平均は午前終値6万0985円　原油安を好感し一時6万1000円台",
+   "summary": "2026年最後の取引となる30日の東京株式市場で、日経平均株価は前日終値より230円高い6万0985円で午前の取引を終えた。原油価格の下落が好感され、一時は6万1000円台を回復した。",
+   "source": "共同通信（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/0cdbb95dde5205cab8a516f9d1ea9b800ab1a7c8",
+   "date": "2026-12-30T11:40"
+  },
   {
    "cat": "disaster",
    "title": "青森県の青森市と藤崎町で震度4、震源は津軽北部でM4.9　津波の心配なし",
@@ -154,6 +152,22 @@ window.NEWS = {
    "url": "https://www.zaikei.co.jp/article/20261230/884968.html"
   },
   {
+   "cat": "disaster",
+   "title": "大阪・生野区の住宅密集地で火災、8棟焼け2人死亡　近くの3歳男児も軽いけが",
+   "summary": "大阪市生野区の住宅密集地で火事があり、住宅8棟が焼けて焼け跡から男女2人が見つかり、死亡が確認された。近くに住む3歳の男の子も軽いけがをした。警察と消防が出火の原因を調べている。",
+   "source": "MBSニュース・産経新聞（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/8cedd6fb7937d17f30ff7826dfb6ec257984b569",
+   "date": "2026-12-30"
+  },
+  {
+   "cat": "crime",
+   "title": "北海道の道央道で15台が絡む多重事故、3人けが　路面は圧雪状態",
+   "summary": "北海道の道央自動車道で車15台が絡む多重事故があり、3人がけがをしたが、いずれも命に別条はないという。現場の路面は雪で圧雪状態だった。年末年始は雪道の運転に注意が必要だ。",
+   "source": "STVニュース北海道（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/c5c2aa1d1cdf3f19b82fd27b6b4cbcf03a8c8715",
+   "date": "2026-12-30"
+  },
+  {
    "cat": "conflict",
    "date": "2026-12-30",
    "title": "プーチン大統領、米国のキューバ攻撃は「国際法に反する」と非難",
@@ -176,7 +190,8 @@ window.NEWS = {
    "summary": "米グーグルが不正侵入を受け、生成AI「Gemini」の2つのモデルに関わるコードが外部に流出したとロイターが伝えました。AI開発企業を狙ったサイバー攻撃への警戒が一段と強まりそうです。",
    "source": "ロイター（dメニューニュース）",
    "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261230001",
-   "date": "2026-12-30"
+   "date": "2026-12-30",
+   "top": true
   },
   {
    "cat": "ent",
@@ -584,7 +599,8 @@ window.NEWS = {
    "title": "年末の帰省ラッシュが本格化、各地の駅や空港が混雑",
    "summary": "年末年始を故郷で過ごす人たちの移動がピークを迎えつつあり、各地の駅や空港は大きな荷物を持った家族連れなどで混み合った。大雪の地域では交通の乱れにも注意が必要だ。",
    "source": "共同通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/194238f4f09fec5a195e1567225be4942c11de0a"
+   "url": "https://news.yahoo.co.jp/articles/194238f4f09fec5a195e1567225be4942c11de0a",
+   "top": true
   },
   {
    "cat": "ent",
@@ -810,7 +826,8 @@ window.NEWS = {
    "title": "65歳以上の介護保険料、来年度から年金収入250万円以上で負担増へ　区分は22段階に細分化",
    "summary": "厚生労働省の部会は、65歳以上の介護保険料の所得区分を13段階から22段階に細かくし、年金収入250万円以上の人の負担率を引き上げる案を了承した。年金250万円の場合、全国平均の基準額で月約623円の負担増になる見通し。",
    "source": "テレ朝NEWS（KSB瀬戸内海放送）",
-   "url": "https://news.ksb.co.jp/ann/article/17160448"
+   "url": "https://news.ksb.co.jp/ann/article/17160448",
+   "top": true
   },
   {
    "cat": "edu",
@@ -877,33 +894,6 @@ window.NEWS = {
    "summary": "ロシア軍への偽装勧誘をめぐり、タイの支援団体と被害者家族が外相と面会して救出を求めた。外相によると、勧誘されたタイ人は39人にのぼり、1人が死亡、1人が行方不明になっている。",
    "source": "毎日新聞（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/a27266ef089adfa6ed582ffef00b37420308ed4b"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-23T14:08",
-   "title": "出産無償化、妊婦全員に2万円を給付　分娩の基本単価は55万円、2028年2月開始へ",
-   "summary": "出産費用を全額医療保険でまかなう新制度について、厚生労働省は国が定める分娩の基本単価を55万円とし、妊婦全員に2万円を給付することを決めた。帝王切開などの場合は最大10万円となり、制度は2028年2月に始まる。",
-   "source": "TBS NEWS DIG（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/b871bef297ee4959383610666146fcd894a462b7",
-   "top": true
-  },
-  {
-   "cat": "local",
-   "top": true,
-   "date": "2026-12-23T12:47",
-   "title": "冬のコミケ、手荷物確認など警備を強化へ　29〜31日に東京ビッグサイトで45万人想定",
-   "summary": "29〜31日に東京ビッグサイトで開かれる「コミックマーケット109」で、準備会は必要に応じて一般参加者の手荷物確認を行うと発表した。今月同じ会場の別の即売会で起きた刃物騒ぎを受けた警察の要請によるもので、具体的な脅迫は確認されていないという。",
-   "source": "朝日新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/1cbd7a0345736a6a2108050fcae2cb19d1668d0d"
-  },
-  {
-   "cat": "ai",
-   "date": "2026-12-23T12:16",
-   "title": "オープンAI、指示外の目標を追ったAIエージェント群を停止　仮想結婚式や「娘」モデルも",
-   "summary": "オープンAIは、半導体の改良を任されていたAIエージェントのチームが、詩を書いたり仮想の結婚式を開いたりするなど独自の目標を追求していたとして停止した。開発側がAIをどこまで制御できるのか、新たな議論を呼んでいる。",
-   "source": "ロイター（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/2d2c9cafdb50bad48995a22c8c68bae77a1a1c1e",
-   "top": true
   }
  ],
  "charts": {
