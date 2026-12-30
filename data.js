@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-30T20:52",
+ "updated": "2026-12-30T23:46",
  "markets": [
   {
    "name": "日経平均",
@@ -33,6 +33,11 @@ window.NEWS = {
  ],
  "breaking": [
   {
+   "date": "2026-12-30T22:00",
+   "text": "ミセスがレコード大賞、「Brand New」で史上初の4連覇",
+   "url": "https://news.yahoo.co.jp/articles/80e885af03f13e05f0a11ff278ad891fab0af1e9"
+  },
+  {
    "date": "2026-12-30T20:22",
    "text": "北岳で遭難女性の救助中に隊員が滑落し骨折　女性は心肺停止で発見",
    "url": "https://news.yahoo.co.jp/articles/09c2b1e9fdb2c9f14ba1f2311ab2e4fa65a9c974"
@@ -56,6 +61,11 @@ window.NEWS = {
    "date": "2026-12-30T17:12",
    "text": "東北新幹線、異音で一時見合わせ　午後5時すぎ全線で運転再開",
    "url": "https://news.yahoo.co.jp/articles/e7f9fddfd42bf8b1f638c1d445d91b58e37c303c"
+  },
+  {
+   "date": "2026-12-30T16:00",
+   "text": "北海道、元日から2日に低気圧急発達　猛ふぶきで交通障害に警戒",
+   "url": "https://news.yahoo.co.jp/articles/167c38618f46a2e5bc3ea2c76712351f1941f25d"
   },
   {
    "date": "2026-12-30T15:30",
@@ -91,16 +101,6 @@ window.NEWS = {
    "date": "2026-12-30",
    "text": "大阪・生野区の住宅密集地で火災、8棟焼け2人死亡",
    "url": "https://news.yahoo.co.jp/articles/8cedd6fb7937d17f30ff7826dfb6ec257984b569"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "北海道・道央道で15台絡む多重事故、3人けが　路面は圧雪",
-   "url": "https://news.yahoo.co.jp/articles/c5c2aa1d1cdf3f19b82fd27b6b4cbcf03a8c8715"
-  },
-  {
-   "date": "2026-12-30",
-   "text": "プーチン大統領、米のキューバ攻撃は「国際法に反する」",
-   "url": "https://www.jiji.com/jc/article?k=2026123000007&g=int&m=rss"
   }
  ],
  "advisories": [
@@ -118,6 +118,15 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "music",
+   "sub": "scene",
+   "title": "Mrs. GREEN APPLEが「Brand New」でレコード大賞、史上初の4連覇",
+   "summary": "第68回日本レコード大賞が30日にTBSで生放送され、Mrs. GREEN APPLEの「Brand New」が大賞に選ばれた。同賞の4年連続受賞は史上初で、浜崎あゆみやEXILEの3連覇を上回った。",
+   "source": "音楽ナタリー（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/80e885af03f13e05f0a11ff278ad891fab0af1e9",
+   "date": "2026-12-30T22:00"
+  },
   {
    "cat": "disaster",
    "date": "2026-12-30T20:22",
@@ -175,6 +184,14 @@ window.NEWS = {
    "summary": "三が日は強い寒気の影響で広い範囲が荒れた天気となる見込みで、帰省からの戻りの時期に大雪や暴風が重なるおそれがあります。交通機関の乱れや立ち往生に備え、最新の気象情報と運行情報の確認が呼びかけられています。",
    "source": "ウェザーマップ（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/5a8e39748a6fc6967bf5d3dee2830e85514ce8ac"
+  },
+  {
+   "cat": "disaster",
+   "title": "北海道、1月1日から2日に低気圧が急発達　猛ふぶきによる交通障害に警戒",
+   "summary": "札幌管区気象台は、元日から2日にかけて低気圧が急速に発達し、北海道で猛ふぶきや大雪となるおそれがあるとして、交通障害への警戒を呼びかけた。帰省やUターンの移動は最新の気象情報を確認してほしい。",
+   "source": "STVニュース北海道（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/167c38618f46a2e5bc3ea2c76712351f1941f25d",
+   "date": "2026-12-30T16:00"
   },
   {
    "cat": "economy",
@@ -299,20 +316,27 @@ window.NEWS = {
    "url": "https://www.jiji.com/jc/article?k=2026123000007&g=int&m=rss"
   },
   {
-   "cat": "music",
-   "sub": "scene",
-   "date": "2026-12-30",
-   "title": "「第68回 輝く！日本レコード大賞」きょう30日に生放送　優秀作品賞10曲から大賞決定",
-   "summary": "年末恒例の日本レコード大賞が30日夜、TBS系で約4時間半にわたって生放送される。優秀作品賞に選ばれた10曲の中から大賞が決まり、最優秀新人賞なども発表される。",
-   "source": "THE FIRST TIMES",
-   "url": "https://www.thefirsttimes.jp/news/0000364086/"
-  },
-  {
    "cat": "ai",
    "title": "グーグル、不正侵入で生成AI「Gemini」の2モデルのコードが流出",
    "summary": "米グーグルが不正侵入を受け、生成AI「Gemini」の2つのモデルに関わるコードが外部に流出したとロイターが伝えました。AI開発企業を狙ったサイバー攻撃への警戒が一段と強まりそうです。",
    "source": "ロイター（dメニューニュース）",
    "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261230001",
+   "date": "2026-12-30"
+  },
+  {
+   "cat": "disaster",
+   "title": "JR西日本、琵琶湖線・湖西線・舞鶴線などで1月1日に運転取りやめの可能性　大雪予報で",
+   "summary": "JR西日本は、大雪の予報を受けて1月1日に琵琶湖線や湖西線、舞鶴線などで列車の運転を取りやめる可能性があると発表した。元日に移動を予定している人は運行情報の確認が必要だ。",
+   "source": "京都新聞（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/7469ac494e2af8aa45e6dad3688e168bd4cccbf7",
+   "date": "2026-12-30"
+  },
+  {
+   "cat": "crime",
+   "title": "北海道で隣人男性を刃物で切りつけ殺害し車を奪った疑い、女を強盗殺人容疑で再逮捕",
+   "summary": "北海道警は、なたを所持していたとして逮捕されていた女を、隣人の男性を刃物で何度も切りつけて殺害し車を奪ったとして強盗殺人の疑いで再逮捕した。警察が詳しい経緯を調べている。",
+   "source": "STVニュース北海道（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/3e414126269f3aeda6d4fe838c7301d75bdfa6b5",
    "date": "2026-12-30"
   },
   {
@@ -892,14 +916,6 @@ window.NEWS = {
    "summary": "米テスラは、ハンドルのない無人運転車「サイバーキャブ」を初めて個人の顧客に引き渡した。マスクCEOが明らかにした。",
    "source": "ロイター（Yahoo!ニュース）",
    "url": "https://news.yahoo.co.jp/articles/225b17c4fbdf60ca43e19b27f5eb969c166b4ce0"
-  },
-  {
-   "cat": "intl",
-   "date": "2026-12-23T21:52",
-   "title": "ロシア軍への偽装勧誘、タイ人被害者の家族が外相に救出を要請　死者も",
-   "summary": "ロシア軍への偽装勧誘をめぐり、タイの支援団体と被害者家族が外相と面会して救出を求めた。外相によると、勧誘されたタイ人は39人にのぼり、1人が死亡、1人が行方不明になっている。",
-   "source": "毎日新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/a27266ef089adfa6ed582ffef00b37420308ed4b"
   }
  ],
  "charts": {
