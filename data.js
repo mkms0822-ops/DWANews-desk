@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-31T14:45",
+ "updated": "2026-12-31T17:45",
  "markets": [
   {
    "name": "日経平均",
@@ -96,11 +96,6 @@ window.NEWS = {
    "date": "2026-12-30T18:50",
    "text": "日本郵政、楽天G株の下落で718億円の特別損失を計上へ",
    "url": "https://news.yahoo.co.jp/articles/91e2b51575833a37ad2af69c3cc401a095ac53a1"
-  },
-  {
-   "date": "2026-12-30T17:00",
-   "text": "大みそかは全国的に雨や雪　年明けは寒波で日本海側に大雪のおそれ",
-   "url": "https://news.yahoo.co.jp/articles/30a7cf6f0e65fe0777ee520fd745581412e625c9"
   }
  ],
  "advisories": [
@@ -165,6 +160,31 @@ window.NEWS = {
    "summary": "アメリカン航空グループの旅客機2機がマイアミからジャマイカへ向かう途中、キューバ中部の上空を飛行した。米軍によるハバナ攻撃後、米航空会社がキューバ領空を使うのは初めて。米連邦航空局（FAA）は大半の空域で制限を緩めたが、グアンタナモ基地を含む東部は引き続き避けるよう求めており、欧州航空安全機関は1月4日までキューバ全空域の回避を勧告している。",
    "source": "Investing.com（ロイター）",
    "url": "https://jp.investing.com/news/economy-news/article-1800902"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-31",
+   "title": "岩手の老舗そば店、大みそかに年越しそば6000食を用意　昼時から長い行列",
+   "summary": "大みそかを迎え、岩手県内の老舗そば店には年越しそばを求める客が詰めかけ、昼時には長い行列ができました。店は例年並みの約6000食を準備して対応しています。",
+   "source": "テレビ岩手ニュース（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/6b4252a308d8ae065c988a307916436f5a6c40b2"
+  },
+  {
+   "cat": "local",
+   "date": "2026-12-31",
+   "title": "岡山のデパートで正月用品の買い出し、大みそかの売り場がにぎわう",
+   "summary": "大みそかの岡山市のデパートでは、おせち料理の食材や正月用品を買い求める客で売り場が混み合いました。年越しを前に、家族連れらが最後の準備に追われています。",
+   "source": "OHK岡山放送（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/63311f59b3bf7ba829575864cd13af646395a2fb"
+  },
+  {
+   "cat": "ent",
+   "sub": "tv",
+   "date": "2026-12-31",
+   "title": "テレ東の大みそかは今年も『孤独のグルメ』、10年連続で固定放送",
+   "summary": "他局が大型特番を並べる大みそかに、テレビ東京は今年も『孤独のグルメ』のスペシャルを放送します。10年連続となる編成の狙いについて、同局への取材をもとに伝えています。",
+   "source": "ORICON NEWS（南日本新聞 373news）",
+   "url": "https://373news.com/news/national/oricon/detail/2502906"
   },
   {
    "cat": "conflict",
@@ -441,7 +461,8 @@ window.NEWS = {
    "title": "小学館に不正アクセス、「小学館ID」など約228万人分の個人情報が漏えいの可能性",
    "summary": "小学館は29日、自社が運営する「小学館ID」などのシステムに不正アクセスがあり、約228万人分の個人情報が漏えいした可能性があると発表しました。",
    "source": "朝日新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5"
+   "url": "https://news.yahoo.co.jp/articles/f8ff508a70ebe7e3e588ebaf05fd7daf066fcab5",
+   "top": true
   },
   {
    "cat": "ent",
@@ -883,31 +904,6 @@ window.NEWS = {
    "url": "https://news.yahoo.co.jp/articles/3955ae3d93bf8fccd146f6679ffd45549e61bacb",
    "date": "2026-12-24T19:00",
    "top": true
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-24T17:23",
-   "title": "総務省、NTTドコモを厳重注意　11月に全国規模の通信障害が3件",
-   "summary": "総務省は、11月に全国規模の通信障害が3回相次いだとしてNTTドコモを厳重注意し、再発防止を求めた。3件とも法律上の「重大な事故」に当たり、緊急通報をめぐる誤った案内も問題視した。",
-   "source": "CNET Japan（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/91ec68b2e2f02ceb7c8f797de5c7178dc7ac7e32",
-   "top": true
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-24T17:22",
-   "title": "民主改革の会、年内で事実上の解党へ　小川代表が会見、所属議員14人が離党届",
-   "summary": "民主改革の会の小川淳也代表が記者会見し、今年いっぱいで党を事実上解党する考えを示した。所属議員14人から離党届が出されたことも明らかにした。",
-   "source": "TBS NEWS DIG（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/55ee23053e5e06658b36dc379b04c7d525fbf46b"
-  },
-  {
-   "cat": "local",
-   "date": "2026-12-24T15:42",
-   "title": "ジブリパークに「ナウシカ」の世界の屋内施設　愛知県が第3期構想、イメージ画を公開",
-   "summary": "愛知県は、ジブリパークの第3期の基本構想をまとめ、映画「風の谷のナウシカ」の世界観を表した屋内施設を整備すると発表した。スタジオジブリなどと基本合意書も結んだ。",
-   "source": "オリコン（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/1b44856bf5082588a1cf37b57b66815510de6aff"
   }
  ],
  "charts": {
