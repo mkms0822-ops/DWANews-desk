@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2026-12-31T23:46",
+ "updated": "2027-01-01T02:45",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,11 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2026-12-31T23:46",
+   "text": "第77回紅白歌合戦は白組が3年連続優勝　大トリはMrs. GREEN APPLE",
+   "url": "https://mdpr.jp/music/detail/4903967"
+  },
   {
    "date": "2026-12-31T17:12",
    "text": "大みそかの各地、年越しそばに行列　渋谷はハチ公像を囲い混雑対策",
@@ -66,26 +71,6 @@ window.NEWS = {
    "date": "2026-12-31T05:40",
    "text": "草津白根山の本白根山、噴火警戒レベル2に引き上げ　火口から約1キロで噴石注意",
    "url": "https://news.ksb.co.jp/ann/article/17173803"
-  },
-  {
-   "date": "2026-12-31T01:16",
-   "text": "米旅客機、攻撃後初めてキューバ上空を通過　FAAが飛行制限を一部緩和",
-   "url": "https://jp.investing.com/news/economy-news/article-1800902"
-  },
-  {
-   "date": "2026-12-31",
-   "text": "米ロ首脳がキューバ情勢を協議　プーチン氏が攻撃への見解伝える",
-   "url": "https://www.jiji.com/jc/article?k=2026123100115&g=int&m=rss"
-  },
-  {
-   "date": "2026-12-31",
-   "text": "大みそかは広く雨、元日は日本海側で冬の嵐　年明けは寒波",
-   "url": "https://news.yahoo.co.jp/articles/f77a026ba0b70aed29d6ccf7d8a2345a69905e46"
-  },
-  {
-   "date": "2026-12-31",
-   "text": "香港の駅に不審物を放置した疑い、日本人留学生を逮捕",
-   "url": "https://www.jiji.com/jc/article?k=2026123100287&g=int&m=rss"
   }
  ],
  "advisories": [
@@ -103,6 +88,15 @@ window.NEWS = {
   }
  ],
  "articles": [
+  {
+   "cat": "music",
+   "sub": "scene",
+   "date": "2026-12-31T23:46",
+   "title": "第77回紅白歌合戦は白組が3年連続優勝　大トリはMrs. GREEN APPLE",
+   "summary": "大みそかの第77回NHK紅白歌合戦は白組が勝ち、3年連続・通算43回目の優勝となった。ゲスト審査員、会場審査員、視聴者審査員のいずれも白組の票が上回り、紅組の大トリはMISIA、全体の大トリはMrs. GREEN APPLEが務めた。",
+   "source": "モデルプレス",
+   "url": "https://mdpr.jp/music/detail/4903967"
+  },
   {
    "cat": "local",
    "date": "2026-12-31T17:12",
@@ -838,54 +832,6 @@ window.NEWS = {
    "source": "音楽ナタリー",
    "url": "https://natalie.mu/music/news/704716",
    "date": "2026-12-25T04:00"
-  },
-  {
-   "cat": "ai",
-   "title": "オランダの裁判所、メタのAI搭載スマートグラスの販売を禁止　プライバシー保護が不十分と判断",
-   "summary": "オランダの裁判所は24日、米メタのAI機能付きスマートグラスについて、周囲の人のプライバシーを守る仕組みが足りないとして国内での販売禁止を命じた。AI機器と個人情報の扱いをめぐる議論に影響しそうだ。",
-   "source": "日テレNEWS NNN（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/b50b535f9621279c32a4a2e415f3e2e63be6c987",
-   "date": "2026-12-25T00:46"
-  },
-  {
-   "cat": "tech",
-   "date": "2026-12-25",
-   "title": "マイナポータル関連システムに不正アクセス、約30万人分の情報漏えいの可能性",
-   "summary": "行政手続きのオンライン窓口「マイナポータル」の関連システムが不正アクセスを受け、申請途中で中断したデータなど約30万人分の個人情報が漏えいした可能性があると発表された。マイナンバーが含まれるのは約9000人分とされる。",
-   "source": "ITmedia エンタープライズ",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html"
-  },
-  {
-   "cat": "tech",
-   "title": "高市首相、政府システムの「耐量子暗号」への移行を指示　2031年までの切り替えめざす",
-   "summary": "AIの発達でネットのセキュリティーの弱点が相次いで指摘される中、高市首相は政府の情報システムを次世代の暗号技術に切り替えるよう関係閣僚に指示した。量子コンピューターによる解読リスクに備え、2031年までの移行をめざして工程表をまとめる。",
-   "source": "時事通信（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/5afa6ae72f027b2e51b8c2d7e41828d45eaf1a1d",
-   "date": "2026-12-25"
-  },
-  {
-   "cat": "medical",
-   "date": "2026-12-25",
-   "title": "関西2府4県のインフルエンザ患者は減少　年末年始に向け引き続き対策を",
-   "summary": "関西2府4県のインフルエンザの患者数は減少したものの、人の移動や集まりが増える年末年始に向けて注意が必要だとして、手洗いや換気などの対策が呼びかけられている。",
-   "source": "NHK",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97454"
-  },
-  {
-   "cat": "security",
-   "date": "2026-12-25",
-   "title": "高市首相、小泉防衛相を続投させる意向　陸自3尉死亡事件の全容解明を評価",
-   "summary": "高市首相は、陸上自衛隊の3尉が死亡した事件をめぐり、小泉防衛相を続投させる考えを示しました。防衛相が全容解明に懸命に取り組んでいると述べています。",
-   "source": "産経新聞（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/5d9ace6658f1bf4f8c05733dbe8ea0e060cc6dfb"
-  },
-  {
-   "cat": "politics",
-   "date": "2026-12-25",
-   "title": "ロシア、日本人ら16人の入国を永久禁止　日本の制裁への「報復」と主張",
-   "summary": "ロシア外務省は、日本の対ロシア制裁への報復措置として、日本人ら16人の入国を無期限で禁止すると発表しました。日ロ関係の冷え込みが続いています。",
-   "source": "テレビ朝日系（ANN）（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/3493e10efd47f65e6f5f7779f0086328ea745eb6"
   }
  ],
  "charts": {
