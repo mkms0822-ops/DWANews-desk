@@ -1,6 +1,6 @@
 // DWAニュースデスク データファイル（定期タスクがこのファイルだけを書き換えます）
 window.NEWS = {
- "updated": "2027-01-01T23:46",
+ "updated": "2027-01-02T02:50",
  "markets": [
   {
    "name": "日経平均",
@@ -32,6 +32,16 @@ window.NEWS = {
   }
  ],
  "breaking": [
+  {
+   "date": "2027-01-02",
+   "text": "JR北海道、暴風雪で2日は特急など386本運休　3日も運休・間引き予定",
+   "url": "https://news.yahoo.co.jp/articles/b9dcfc55a1677924f887e2e542d090d51063fb6f"
+  },
+  {
+   "date": "2027-01-01T21:30",
+   "text": "イラン、キューバへの兵器供与を「全くのうそ」と否定　米の主張に反論",
+   "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/"
+  },
   {
    "date": "2027-01-01T23:29",
    "text": "渋谷センター街の貴金属買取店に2人組強盗　1000万円相当の金製品奪い逃走",
@@ -91,16 +101,6 @@ window.NEWS = {
    "date": "2027-01-01T08:21",
    "text": "横浜市南区で住宅火災、男女3人死亡　京急弘明寺駅近くの住宅密集地",
    "url": "https://news.ksb.co.jp/ann/article/17174699"
-  },
-  {
-   "date": "2027-01-01T05:51",
-   "text": "元日に寒波襲来　北陸で最大80センチの降雪予想、太平洋側も暴風に警戒",
-   "url": "https://news.ksb.co.jp/ann/article/17174647"
-  },
-  {
-   "date": "2027-01-01T00:00",
-   "text": "高市首相が年頭所感「経済成長の果実を実感できる日本に」",
-   "url": "https://news.ksb.co.jp/ann/article/17174476"
   }
  ],
  "advisories": [
@@ -119,6 +119,14 @@ window.NEWS = {
  ],
  "articles": [
   {
+   "cat": "disaster",
+   "title": "JR北海道、大荒れの天気で2日は特急など386本を運休　3日も間引き運転や運休の予定",
+   "summary": "北海道で暴風雪が予想されるため、JR北海道は2日に特急を含む386本の運休を決めた。3日も間引き運転や運休を予定しており、利用者に最新の運行情報を確認するよう呼びかけている。",
+   "source": "HBCニュース北海道（Yahoo!ニュース）",
+   "url": "https://news.yahoo.co.jp/articles/b9dcfc55a1677924f887e2e542d090d51063fb6f",
+   "date": "2027-01-02"
+  },
+  {
    "cat": "crime",
    "date": "2027-01-01T23:29",
    "title": "渋谷センター街の貴金属買取店に2人組強盗、金のネックレスなど1000万円相当奪われる",
@@ -133,6 +141,14 @@ window.NEWS = {
    "summary": "気象庁は1日午後9時すぎ、北海道の宗谷地方で2日未明から数年に一度の猛吹雪になるおそれがあると発表しました。重大な災害が差し迫っているとして、不要不急の外出を控えるよう呼びかけています。視界が利かなくなる吹雪や吹きだまりによる立ち往生に厳重な注意が必要です。",
    "source": "テレ朝NEWS（KSB瀬戸内海放送）",
    "url": "https://news.ksb.co.jp/ann/article/17175504"
+  },
+  {
+   "cat": "conflict",
+   "title": "イラン、キューバへの兵器供与を否定　米側の主張を「全くのうそ」と反論",
+   "summary": "イラン外務省の報道官は、キューバに攻撃用ドローンなどの兵器を送ったとする米国の主張を否定した。米軍は先週ハバナの海軍造船所を攻撃し、トランプ大統領はドローンなどの技術が「イラン由来の可能性がある」と述べていた。",
+   "source": "CBS News（AFP）",
+   "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+   "date": "2027-01-01T21:30"
   },
   {
    "cat": "conflict",
@@ -223,7 +239,8 @@ window.NEWS = {
    "title": "元日に声優の結婚発表相次ぐ　Lynnと河瀬茉希がそれぞれ正午に報告",
    "summary": "声優のLynnさんと河瀬茉希さんが元日の正午、それぞれ結婚を発表しました。元日は芸能界でも結婚や出産などの報告が相次いでいます。",
    "source": "デイリースポーツ online",
-   "url": "https://www.daily.co.jp/gossip/2027/01/01/0021191416.shtml"
+   "url": "https://www.daily.co.jp/gossip/2027/01/01/0021191416.shtml",
+   "top": true
   },
   {
    "cat": "crime",
@@ -771,16 +788,6 @@ window.NEWS = {
    "summary": "陸上自衛隊の隊員が「私的な訓練」に参加した後に死亡した事件を受け、防衛省は特別防衛監察の最終結果を待たずに、実施できる再発防止策から順に取り組む方針です。部隊の管理や報告体制の見直しが焦点になります。",
    "source": "NHK",
    "url": "https://news.web.nhk/newsweb/na/nd-20261225de97912"
-  },
-  {
-   "cat": "ent",
-   "sub": "sns",
-   "title": "NEWS加藤シゲアキが活動再開を発表　27日から復帰、ファンと関係者に感謝",
-   "summary": "NEWSの加藤シゲアキが、12月27日から活動を再開すると発表した。休養中に支えてくれたファンや関係者への感謝をつづっている。",
-   "source": "モデルプレス（Yahoo!ニュース）",
-   "url": "https://news.yahoo.co.jp/articles/1871cc7bb32c20df0eb75dd4740d177f99ded231",
-   "date": "2026-12-26",
-   "top": true
   }
  ],
  "charts": {
