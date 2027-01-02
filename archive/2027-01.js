@@ -124,5 +124,24 @@
   "source": "三重テレビ放送（Yahoo!ニュース）",
   "url": "https://news.yahoo.co.jp/articles/b0a1333cea2a7058c1a1ba16e3324705b9334460",
   "archived": "2027-01-01"
+ },
+ {
+  "cat": "ent",
+  "sub": "gossip",
+  "date": "2027-01-01",
+  "title": "元日に芸能界で結婚発表相次ぐ　齋藤飛鳥、森崎ウィンら",
+  "summary": "2027年の元日、元乃木坂46の齋藤飛鳥さんや俳優の森崎ウィンさんらが相次いで結婚を発表しました。テレビ東京の竹崎由佳アナウンサーと声優の榎木淳弥さんも結婚を報告しています。",
+  "source": "スポーツ報知（Infoseekニュース）",
+  "url": "https://news.infoseek.co.jp/article/hochi_20270101-OHT1T51066/",
+  "archived": "2027-01-02"
+ },
+ {
+  "cat": "disaster",
+  "date": "2027-01-01",
+  "title": "北海道各地に暴風雪警報、増毛町では20メートル先も見えない視界不良に",
+  "summary": "北海道では元日から各地に暴風雪警報が出され、留萌地方の増毛町では20メートル先も見通せないほどの視界不良となりました。JR北海道は2日の特急など386本の運休を決めています。",
+  "source": "HTB北海道ニュース（Yahoo!ニュース）",
+  "url": "https://news.yahoo.co.jp/articles/dceba6a21b2cc0cd328a451ff11b5f3c6b875c9b",
+  "archived": "2027-01-02"
  }
 ];
